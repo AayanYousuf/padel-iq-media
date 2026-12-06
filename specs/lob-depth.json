@@ -1,0 +1,695 @@
+{
+ "id": "lob-depth",
+ "format": "story",
+ "duration": 18.9,
+ "fps": 30,
+ "music": "chill",
+ "seed": 7,
+ "source": "Red Bull padel lob guide; LTA padel lob tips; The Padel School",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3,
+      15.8
+     ]
+    ],
+    "ring": true,
+    "skin": 1
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7,
+      16.4
+     ]
+    ],
+    "ring": true,
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3,
+      8.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7,
+      8.4
+     ]
+    ],
+    "skin": 1
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3,
+    15.8,
+    1,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.2,
+   "parts": [
+    [
+     "WHY DO YOUR LOBS",
+     "#fff"
+    ]
+   ],
+   "y": 610,
+   "size": 125
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.2,
+   "parts": [
+    [
+     "GET ",
+     "#fff"
+    ],
+    [
+     "SMASHED?",
+     "#ff6b6b"
+    ]
+   ],
+   "y": 770,
+   "size": 150
+  },
+  {
+   "t0": 0.7,
+   "t1": 2.2,
+   "parts": [
+    [
+     "ONE FIX WINS YOU THE NET",
+     "#fff"
+    ]
+   ],
+   "y": 900,
+   "size": 50
+  },
+  {
+   "t0": 8.7,
+   "t1": 9.4,
+   "parts": [
+    [
+     "NOW AIM ",
+     "#fff"
+    ],
+    [
+     "HERE",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1100,
+   "size": 150
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.2,
+   "t1": 8.7,
+   "tag": {
+    "text": "WRONG",
+    "color": "#ff6b6b"
+   },
+   "accent": "#ff6b6b",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3,
+       15.8
+      ]
+     ],
+     "ring": true,
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7,
+       16.4
+      ]
+     ],
+     "ring": true,
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3,
+       8.4
+      ],
+      [
+       1.3,
+       3,
+       8.4
+      ],
+      [
+       2.2,
+       3.8,
+       6.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       8.4
+      ]
+     ],
+     "skin": 1
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3,
+     15.8,
+     1,
+     0
+    ],
+    [
+     0.3,
+     3,
+     15.8,
+     1,
+     5.5
+    ],
+    [
+     1.9,
+     4,
+     6,
+     0.15,
+     0
+    ],
+    [
+     2.3,
+     4,
+     5.9,
+     2.4,
+     0
+    ],
+    [
+     2.9,
+     6,
+     15,
+     0.1,
+     0
+    ],
+    [
+     6.5,
+     6,
+     15,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.8,
+     "t1": 6.5,
+     "pts": [
+      [
+       0.3,
+       3.05
+      ],
+      [
+       9.7,
+       3.05
+      ],
+      [
+       9.7,
+       9.7
+      ],
+      [
+       0.3,
+       9.7
+      ]
+     ],
+     "color": "#ff6b6b"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 1.8,
+     "t1": 6.5,
+     "at": [
+      5,
+      6.4
+     ],
+     "dy": -20,
+     "text": "SHORT",
+     "color": "#ff6b6b",
+     "w": 230,
+     "h": 76
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 1,
+     "parts": [
+      [
+       "YOUR LOB LANDS ",
+       "#fff"
+      ],
+      [
+       "SHORT",
+       "#ff6b6b"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2,
+     "parts": [
+      [
+       "IT SITS IN THE ",
+       "#fff"
+      ],
+      [
+       "SERVICE BOX",
+       "#ff6b6b"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3,
+     "parts": [
+      [
+       "A FREE ",
+       "#fff"
+      ],
+      [
+       "SMASH",
+       "#ff6b6b"
+      ],
+      [
+       " FOR THEM",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.2,
+    "text": "SMASHED",
+    "color": "#ff4d4d",
+    "y": 690
+   }
+  },
+  {
+   "t0": 9.4,
+   "t1": 15.9,
+   "tag": {
+    "text": "RIGHT",
+    "color": "#d6f23a"
+   },
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3,
+       15.8
+      ],
+      [
+       2.2,
+       3,
+       15.8
+      ],
+      [
+       3.6,
+       3.2,
+       11.8
+      ]
+     ],
+     "ring": true,
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7,
+       16.4
+      ],
+      [
+       2.4,
+       7,
+       16.4
+      ],
+      [
+       3.8,
+       6.8,
+       11.8
+      ]
+     ],
+     "ring": true,
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3,
+       8.4
+      ],
+      [
+       0.9,
+       3,
+       8.4
+      ],
+      [
+       2.6,
+       3.6,
+       2.6
+      ]
+     ],
+     "skin": 0,
+     "turn": [
+      [
+       0.9,
+       3.2
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       8.4
+      ],
+      [
+       1.1,
+       7,
+       8.4
+      ],
+      [
+       2.8,
+       5.6,
+       3.2
+      ]
+     ],
+     "skin": 1,
+     "turn": [
+      [
+       0.9,
+       3.2
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3,
+     15.8,
+     1,
+     0
+    ],
+    [
+     0.3,
+     3,
+     15.8,
+     1,
+     6.5
+    ],
+    [
+     2.1,
+     4,
+     1.4,
+     0.15,
+     1.6
+    ],
+    [
+     2.8,
+     4,
+     0.15,
+     0.15,
+     0.5
+    ],
+    [
+     3.6,
+     4.6,
+     1.1,
+     0.12,
+     0
+    ],
+    [
+     6.5,
+     4.6,
+     1.1,
+     0.12,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 6.5,
+     "pts": [
+      [
+       0.3,
+       0.2
+      ],
+      [
+       9.7,
+       0.2
+      ],
+      [
+       9.7,
+       2.2
+      ],
+      [
+       0.3,
+       2.2
+      ]
+     ],
+     "color": "#d6f23a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 6.5,
+     "at": [
+      5,
+      1.2
+     ],
+     "dy": -6,
+     "text": "LAST 2 M",
+     "color": "#d6f23a",
+     "w": 300,
+     "h": 70
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 1,
+     "parts": [
+      [
+       "AIM FOR THE ",
+       "#fff"
+      ],
+      [
+       "LAST 2 METRES",
+       "#d6f23a"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2.4,
+     "parts": [
+      [
+       "THEY TURN AND ",
+       "#fff"
+      ],
+      [
+       "CHASE",
+       "#d6f23a"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.6,
+     "parts": [
+      [
+       "YOU TAKE THE ",
+       "#fff"
+      ],
+      [
+       "NET",
+       "#d6f23a"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 4,
+    "text": "NET WON",
+    "color": "#7dff9a",
+    "y": 690
+   }
+  }
+ ],
+ "end": {
+  "t0": 15.9,
+  "lines": [
+   {
+    "parts": [
+     [
+      "DEEP LOB, ",
+      "#fff"
+     ],
+     [
+      "NET WON",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 125
+   },
+   {
+    "parts": [
+     [
+      "AIM FOR THE LAST 2 METRES",
+      "#fff"
+     ]
+    ],
+    "y": 1070,
+    "size": 56
+   },
+   {
+    "parts": [
+     [
+      "SMARTER PADEL, ONE LESSON AT A TIME",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   2.5,
+   "pop"
+  ],
+  [
+   4.1,
+   "thud"
+  ],
+  [
+   4.5,
+   "thud"
+  ],
+  [
+   5.25,
+   "whoosh"
+  ],
+  [
+   5.4,
+   "thud"
+  ],
+  [
+   9.7,
+   "pop"
+  ],
+  [
+   11.5,
+   "thud"
+  ],
+  [
+   12.2,
+   "thud"
+  ],
+  [
+   13.25,
+   "whoosh"
+  ],
+  [
+   13.4,
+   "chime"
+  ],
+  [
+   15.9,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Why do your lobs keep getting smashed?"
+  ],
+  [
+   3.2,
+   "A short lob lands in the service box and hands them a free smash."
+  ],
+  [
+   9.6,
+   "Aim for the last two metres before the back glass."
+  ],
+  [
+   12.4,
+   "They turn and chase, and you take the net."
+  ],
+  [
+   16.2,
+   "Deep lob, net won."
+  ]
+ ]
+}
