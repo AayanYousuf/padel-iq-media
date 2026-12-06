@@ -10,7 +10,7 @@ def render(spec_path, outdir, stills=None):
         b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
         errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
         pg.add_init_script("window.RENDER=1;window.SPEC=" + json.dumps(spec) + ";")
-        pg.goto("file://" + str(ROOT / "engine" / "engine.html")); pg.wait_for_function("window.READY", timeout=20000)
+        pg.goto("file://" + str(ROOT / "engine" / spec.get("engine", "engine.html"))); pg.wait_for_function("window.READY", timeout=20000)
         for i, t in enumerate(times):
             d = pg.evaluate("(ms)=>{draw(ms);return document.querySelector('canvas').toDataURL('image/png')}", t * 1000)
             name = f"still_{t:.1f}.png" if stills else f"{i:04d}.png"
