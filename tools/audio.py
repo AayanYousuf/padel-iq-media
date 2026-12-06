@@ -55,7 +55,9 @@ def tts(text, path):
     """Try Microsoft Edge neural voice (no key, needs internet); fall back to espeak-ng (robotic) if unavailable."""
     voice = os.environ.get("PADEL_VOICE", "en-GB-RyanNeural")
     try:
-        import edge_tts
+        import edge_tts, ssl, edge_tts.communicate as _ec
+        _ca = os.environ.get("CCR_CA", "/root/.ccr/ca-bundle.crt")
+        if os.path.exists(_ca): _ec.SSL_CTX = ssl.create_default_context(cafile=_ca)
         asyncio.run(edge_tts.Communicate(text, voice, rate="+4%").save(path)); return "edge-tts"
     except Exception as e:
         if os.environ.get("PADEL_ALLOW_ROBOTIC") == "1" and shutil.which("espeak-ng"):
