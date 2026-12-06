@@ -1,0 +1,182 @@
+[
+ {
+  "id": "bandeja-vs-vibora",
+  "format": "choice",
+  "idea": "Which overhead to choose: bandeja or vibora, based on lob height and depth",
+  "search": "padel bandeja vs vibora when to use"
+ },
+ {
+  "id": "return-position",
+  "format": "story",
+  "idea": "Where to stand to return serve and why",
+  "search": "padel return of serve positioning"
+ },
+ {
+  "id": "serve-target",
+  "format": "rules",
+  "idea": "Serve placement: where it makes the return harder",
+  "search": "padel serve tactics placement"
+ },
+ {
+  "id": "net-after-return",
+  "format": "story",
+  "idea": "Return then move forward together to take the net",
+  "search": "padel return then move to net tactics"
+ },
+ {
+  "id": "chiquita",
+  "format": "rules",
+  "idea": "The chiquita: low soft ball at the feet to win the net",
+  "search": "padel chiquita how and when"
+ },
+ {
+  "id": "two-up-two-back",
+  "format": "myth",
+  "idea": "Why both players at the back gives away the net",
+  "search": "padel doubles positioning both back"
+ },
+ {
+  "id": "smash-bounce",
+  "format": "choice",
+  "idea": "Let the lob bounce and play off the glass, or hit it on the volley",
+  "search": "padel deep lob let it bounce bajada"
+ },
+ {
+  "id": "stay-level",
+  "format": "story",
+  "idea": "Move level with your partner, not one ahead of the other",
+  "search": "padel moving as a pair"
+ },
+ {
+  "id": "pulled-wide",
+  "format": "story",
+  "idea": "When your partner is pulled wide, close the middle",
+  "search": "padel covering the middle when partner wide"
+ },
+ {
+  "id": "hit-to-feet",
+  "format": "rules",
+  "idea": "Aim at the net players' feet",
+  "search": "padel volley targets feet net players"
+ },
+ {
+  "id": "cross-or-line",
+  "format": "choice",
+  "idea": "Cross court or down the line when under pressure",
+  "search": "padel cross court vs down the line"
+ },
+ {
+  "id": "lob-when",
+  "format": "quiz",
+  "idea": "When to lob instead of driving",
+  "search": "padel when to lob"
+ },
+ {
+  "id": "slow-the-ball",
+  "format": "rules",
+  "idea": "Slow the game down when they are attacking",
+  "search": "padel changing the pace defend"
+ },
+ {
+  "id": "use-the-glass",
+  "format": "rules",
+  "idea": "Using the back glass to defend",
+  "search": "padel defending off the back wall"
+ },
+ {
+  "id": "diagonal-poach",
+  "format": "quiz",
+  "idea": "Ball crosses from the corner: who takes it, diagonal or parallel player",
+  "search": "padel diagonal player middle ball"
+ },
+ {
+  "id": "golden-point",
+  "format": "quiz",
+  "idea": "Golden point: choosing who receives and why",
+  "search": "padel golden point who receives rules"
+ },
+ {
+  "id": "volley-depth",
+  "format": "rules",
+  "idea": "Deep volleys keep the net",
+  "search": "padel volley depth tactics"
+ },
+ {
+  "id": "short-ball-attack",
+  "format": "choice",
+  "idea": "Short ball: attack or reset",
+  "search": "padel short ball decision"
+ },
+ {
+  "id": "communication",
+  "format": "rules",
+  "idea": "Calls that stop both players leaving a ball",
+  "search": "padel communication calls doubles"
+ },
+ {
+  "id": "score-pressure",
+  "format": "myth",
+  "idea": "Playing big points: keep the same plan",
+  "search": "padel pressure points tactics"
+ },
+ {
+  "id": "third-ball",
+  "format": "story",
+  "idea": "After the return, the third ball decides who owns the net",
+  "search": "padel third ball tactics"
+ },
+ {
+  "id": "lob-cross",
+  "format": "rules",
+  "idea": "Cross court lobs give more margin",
+  "search": "padel cross court lob margin"
+ },
+ {
+  "id": "glass-exit",
+  "format": "quiz",
+  "idea": "Which balls you can let go out and which you must play",
+  "search": "padel rules ball off glass out"
+ },
+ {
+  "id": "serve-and-net",
+  "format": "myth",
+  "idea": "Serve and volley is not a padel default",
+  "search": "padel serve and volley tactics"
+ },
+ {
+  "id": "wall-return",
+  "format": "choice",
+  "idea": "Salida de pared: play off the wall or take it early",
+  "search": "padel salida de pared"
+ },
+ {
+  "id": "partner-side",
+  "format": "quiz",
+  "idea": "Which side suits which player: forehand or backhand side",
+  "search": "padel right side left side roles"
+ },
+ {
+  "id": "smash-direction",
+  "format": "rules",
+  "idea": "Smash targets: where it is safest to finish",
+  "search": "padel smash tactics direction"
+ },
+ {
+  "id": "defend-the-smash",
+  "format": "story",
+  "idea": "Defending a smash: stay calm, play it low and deep",
+  "search": "padel defending smash"
+ },
+ {
+  "id": "point-construction",
+  "format": "rules",
+  "idea": "Build the point: defend, neutralise, attack",
+  "search": "padel point construction"
+ },
+ {
+  "id": "warmup-habits",
+  "format": "drill",
+  "idea": "A 3 minute warm up routine before a match",
+  "search": "padel warm up routine"
+ }
+]
