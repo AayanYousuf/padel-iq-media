@@ -12,16 +12,33 @@ Videos are hosted in this repository. Public URL pattern:
 
 ## Daily routine
 1. `bash tools/setup.sh`. If it fails twice, write `out/FAILED.md` explaining why and stop.
-2. Read `posted.json` and `topics.json`. Choose **3 topics** not posted in the last 60 days. Give them **3 different formats** from `FORMATS.md`, and avoid the format used in the same slot yesterday. You may invent topics beyond `topics.json` if they are good padel tactics.
+2. Read `posted.json`, `topics.json` and `learnings.md`. Choose **3 topics** not posted in the last 60 days. Give them **3 different looks** from the style menu below, and avoid the look used in the same slot yesterday. You may invent topics beyond `topics.json` if they are good padel tactics. Every day, at least one video is voiced and at least one is music only.
 3. Research each topic with web search. Use at least two independent padel coaching or federation sources (Red Bull padel guides, LTA padel, The Padel School, Premier Padel coaches, club coaching sites). Only teach what two sources support. If sources disagree, say the rule is a default and say what changes it, or drop the topic. Write the source names into the spec `source` field. Never copy another account's script, wording or video. Original lessons only.
 4. Write one spec per video in `specs/<date>-<id>.json` following `FORMATS.md`. Include `voice`, `sfx` and a `music` preset (vary the preset across the day).
 5. Preview: `python tools/build.py specs/X.json out/X.mp4 --preview`, then look at the stills. Fix overlaps, off-screen text and wrong geometry. Then the full build without `--preview`. If the build says VOICE_UNAVAILABLE, rebuild with `--no-voice` (never ship the robotic fallback).
 6. Check each final video: duration under 20 seconds, 1080 by 1920, audio present (`ffprobe`), three frames viewed.
 7. Publish: copy MP4s to `videos/YYYY-MM-DD/<id>.mp4`, commit and push to `main`. Confirm each raw URL returns HTTP 200 with `curl -sI`.
 8. Schedule with the Buffer `create_post` tool, one post per channel per video, `mode: customScheduled`, `schedulingType: automatic`. Use `get_account` for the timezone and current time. Spread the day, never post all three together: video 1 at 08:00 (morning), video 2 at 13:00 (afternoon), video 3 at 19:00 (evening), UK time. Put the video you expect to perform best (a quiz or a story with the strongest hook) in the 19:00 slot, because UK data shows Instagram and TikTok engagement peaking in the evening and Facebook in the afternoon to evening. Keep at least three hours between videos. Never schedule in the past: if the run starts after a slot, move that video to the next free slot. Instagram metadata `{"instagram":{"type":"reel","shouldShareToFeed":true}}`, Facebook `{"facebook":{"type":"reel"}}`, TikTok `{"tiktok":{"title":"<hook, under 90 characters>"}}`. If a `REVIEW_MODE` file exists in the repo root, save drafts instead of scheduling.
-9. Append each video to `posted.json` (`date,id,format,topic,slot,source,hook`), commit and push. Finish with a five line summary.
+9. Append each video to `posted.json` (`date,id,look,topic,slot,source,hook`), commit and push. Finish with a five line summary.
 10. Weekly review, on Sundays only. Call `get_aggregated_post_metrics` for the last 7 days per channel and `list_posts` with `includeMetrics` to rank the videos. Write a dated entry in `learnings.md`: best and worst video, format, slot, hook, reach, shares or sends, saves, average watch time where available. Change one thing per week at most (one slot by up to one hour, or one format in the mix), and judge any change over two to four weeks. Copy proven hooks and formats forward, retire weak ones.
 
+
+## Style menu (use three different looks per day, never the same combination two days running)
+Use the matching sample spec as the template, copy it, and change everything: topic, script, geometry, wording.
+1. 3D rally, music only, shot labels (`specs/sample-rally.json`, engine.html)
+2. 3D story, story/quiz/myth/choice/drill formats (`specs/lob-depth.json`, `specs/middle-ball-quiz.json`, engine.html)
+3. 3D myth versus fact with voiceover (`specs/sample-voice.json`, engine.html)
+4. 3D explainer with big highlighted subtitles and voiceover (`specs/sample-subtitles.json`, engine.html)
+5. Meme or relatable emotion, POV text, music only (`specs/sample-meme.json`, engine.html)
+6. Top-down comic with speech and thought bubbles, two scenes (`specs/sample-comic.json`, engine2d.html)
+7. Top-down tactics board with numbered pink and green reasons, shot cones, voiceover (`specs/sample-board.json`, engine2d.html)
+Top-down specs set `"engine": "engine2d.html"`. The schema is at the end of FORMATS.md.
+
+## Keep experimenting (the account must not become repetitive)
+- Once a week, try one new idea instead of a template: a new hook type, a new visual device, a new topic family (serve, wall play, return, tie-break pressure, partner psychology, rules and etiquette, equipment myths in a tactical frame), a duet of two videos that answer each other, or a series with a recurring title. Log it in `learnings.md` as `EXPERIMENT` with the date and what you changed.
+- If a style performs badly two weeks in a row, retire it for a month. If one performs well, use it more but never more than twice a day.
+- You may extend the engines when an idea needs a new element (a new label type, a new zone shape, a new camera move). Keep changes small, keep old specs working, and describe the change in the summary.
+- Every video needs one reason to watch to the end (a question answered last, a reveal, a countdown) and one reason to send it to a partner.
 
 ## Caption house style (Instagram allows 5 hashtags in total since December 2025)
 Instagram: hook line ending with 🎾 that contains the main search phrase (for example padel lob tactics), a blank line, two short lines (the mistake, the fix), a blank line, `Send this to your partner and follow for more padel tactics.`, a blank line, then exactly 5 hashtags: `#padel #padeltips #padeltactics #padeliq` plus one specific to the topic (for example `#padellob`). Never exceed 5, in the caption and first comment combined.

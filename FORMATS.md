@@ -33,3 +33,14 @@ Service lines at y=3.05 and y=16.95. z is height in metres. Near team faces the 
 - Big centre texts between y=560 and y=1250, size at most 150. Never let two texts overlap.
 - Voice lines must finish before the next line starts. Keep each under 12 words per second of gap.
 - Preview with `--preview` and look at the stills before the full build.
+
+## Top-down engine (`engine/engine2d.html`, set `"engine": "engine2d.html"` in the spec)
+One continuous timeline in absolute seconds, no scenes. The court is drawn from above, x 0 to 10, y 0 (far) to 20 (near), net at y=10. Near team faces up, far team faces down.
+- `players`, `ball`: same as the 3D engine (`ball` is `[t,x,y,z,arc]`, `turn` ranges flip a player's facing)
+- `tags`: `[{t0,t1,text,color,w}]` pill under the logo. Colours: `good`, `bad`, `warn`, `lime`, `sky` or a hex value
+- `paths`: `[{t0,t1,t2,pts,color,solid}]` a shot line drawn between t0 and t1 and faded at t2. Three points make a curve, more make a polyline
+- `zones`: `[{t0,t1,pts,color,label}]`; `cones`: `[{t0,t1,from,to,spread,color}]` (spread in degrees)
+- `bubbles`: `[{t0,t1,at,text,kind,w,size,dx,dy,color}]`, `at` is a player id or `[x,y]`, kind `say`, `think` or `sticker` (large centre title). Keep each under 9 words
+- `pills`: `[{t0,t1,at,text,color,w}]` coloured reason labels such as `#1 ONE UP, ONE BACK`. Keep at least 1.5 m between stacked pills
+- `marks`: `[{t,t1,at,kind:"check"|"cross",color}]`; `flashes`: `[t]` white flash used to hide a reset; `texts` and `end` as in the 3D engine
+- Layout: nothing important below y=1560 or right of x=930. Do not stack a pill over a bubble.
