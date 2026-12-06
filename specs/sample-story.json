@@ -1,0 +1,755 @@
+{
+ "id": "sample-story",
+ "engine": "engine.html",
+ "format": "story-narrated",
+ "duration": 16.3,
+ "fps": 30,
+ "music": "chill",
+ "seed": 17,
+ "source": "padelbrowser golden point guide and Bounce padel scoring guide (receiving pair chooses the side and cannot swap positions); padel-rules star point note (2026 format change)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      15.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7,
+      15.2
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.5,
+      8.5
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.5,
+      0.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.5,
+    1.0,
+    1.1,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.2,
+   "parts": [
+    [
+     "40-40.",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 150
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.2,
+   "parts": [
+    [
+     "CAN THEY ",
+     "#fff"
+    ],
+    [
+     "SWAP?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 770,
+   "size": 130
+  }
+ ],
+ "chips": [
+  {
+   "t0": 2.2,
+   "t1": 13.6,
+   "title": "40-40: GOLDEN POINT",
+   "sub": "TOM AND PRIYA, DECIDING POINT",
+   "color": "#d6f23a",
+   "y": 420
+  }
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.55,
+   "words": [
+    "FORTY",
+    "ALL",
+    "GOLDEN"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 1.55,
+   "t1": 2.91,
+   "words": [
+    "POINT",
+    "TOM",
+    "WANTS"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 2.91,
+   "t1": 4.26,
+   "words": [
+    "TO",
+    "SWAP",
+    "WITH"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 4.26,
+   "t1": 4.71,
+   "words": [
+    "PRIYA"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 4.86,
+   "t1": 6.23,
+   "words": [
+    "NOT",
+    "ALLOWED",
+    "THE"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 6.23,
+   "t1": 7.6,
+   "words": [
+    "RECEIVING",
+    "PAIR",
+    "CANNOT"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 7.6,
+   "t1": 8.51,
+   "words": [
+    "CHANGE",
+    "POSITIONS"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 8.66,
+   "t1": 9.54,
+   "words": [
+    "YOU",
+    "CHOOSE",
+    "THE"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 9.54,
+   "t1": 10.42,
+   "words": [
+    "SIDE",
+    "AND",
+    "WHOEVER"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 10.42,
+   "t1": 11.3,
+   "words": [
+    "STANDS",
+    "THERE",
+    "RETURNS"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 11.45,
+   "t1": 12.2,
+   "words": [
+    "SO",
+    "CHOOSE",
+    "THE"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 12.2,
+   "t1": 12.94,
+   "words": [
+    "SIDE",
+    "OF",
+    "YOUR"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 12.94,
+   "t1": 13.44,
+   "words": [
+    "STRONGER",
+    "RETURNER"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 14.0,
+   "t1": 14.68,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 14.68,
+   "t1": 15.13,
+   "words": [
+    "YOUR",
+    "PARTNER"
+   ],
+   "size": 70,
+   "y": 1290
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.2,
+   "t1": 7.4,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.2
+      ],
+      [
+       0.8,
+       3.2,
+       15.2
+      ],
+      [
+       1.8,
+       5.6,
+       15.2
+      ],
+      [
+       2.6,
+       5.6,
+       15.2
+      ],
+      [
+       3.4,
+       3.2,
+       15.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7,
+       15.2
+      ],
+      [
+       0.8,
+       7,
+       15.2
+      ],
+      [
+       1.8,
+       4.4,
+       15.2
+      ],
+      [
+       2.6,
+       4.4,
+       15.2
+      ],
+      [
+       3.4,
+       7,
+       15.2
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       8.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       0.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.5,
+     1.0,
+     1.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 5.2,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.2,
+     "t1": 5.2,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.2
+    },
+    {
+     "t": 2.0,
+     "at": "n2",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.2
+    }
+   ],
+   "stamp": {
+    "t": 2.2,
+    "text": "NOT ALLOWED",
+    "color": "#ff4d4d",
+    "y": 660,
+    "size": 140
+   }
+  },
+  {
+   "t0": 7.4,
+   "t1": 13.6,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.2
+      ],
+      [
+       3.6,
+       3.2,
+       15.2
+      ],
+      [
+       4.8,
+       3.6,
+       15.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7,
+       15.2
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       8.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       0.8
+      ],
+      [
+       3.0,
+       6.5,
+       0.8
+      ],
+      [
+       4.8,
+       6.5,
+       3.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.5,
+     1.0,
+     1.1,
+     0
+    ],
+    [
+     2.9,
+     6.5,
+     1.0,
+     1.1,
+     0
+    ],
+    [
+     3.0,
+     6.5,
+     1.0,
+     1.1,
+     2.5
+    ],
+    [
+     4.2,
+     3.2,
+     12.8,
+     0.1,
+     0
+    ],
+    [
+     5.0,
+     3.5,
+     14.8,
+     0.9,
+     0.6
+    ],
+    [
+     5.1,
+     3.5,
+     14.8,
+     0.9,
+     1.5
+    ],
+    [
+     6.0,
+     4.8,
+     8.0,
+     0.4,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.3,
+     "t1": 6,
+     "pts": [
+      [
+       0,
+       10.4
+      ],
+      [
+       5,
+       10.4
+      ],
+      [
+       5,
+       19.6
+      ],
+      [
+       0,
+       19.6
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 6,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.2,
+     "t1": 6,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.6,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.5,
+     "parts": [
+      [
+       "YOU PICK ",
+       "#7dff9a"
+      ],
+      [
+       "THE SIDE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.7,
+     "parts": [
+      [
+       "YOU CANNOT ",
+       "#7dff9a"
+      ],
+      [
+       "SWAP",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.9,
+     "parts": [
+      [
+       "STRONGER ",
+       "#7dff9a"
+      ],
+      [
+       "RETURNER'S SIDE",
+       "#fff"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "end": {
+  "t0": 13.8,
+  "lines": [
+   {
+    "parts": [
+     [
+      "PICK THE ",
+      "#fff"
+     ],
+     [
+      "SIDE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 880,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "NOT THE PLAYER.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "ASK WHICH DEUCE RULE APPLIES FIRST",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1170,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   3.8,
+   "thud"
+  ],
+  [
+   4.2,
+   "pop"
+  ],
+  [
+   7.4,
+   "chime"
+  ],
+  [
+   10.4,
+   "pop"
+  ],
+  [
+   11.7,
+   "ding"
+  ],
+  [
+   13.8,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Forty all. Golden point. Tom wants to swap with Priya."
+  ],
+  [
+   4.86,
+   "Not allowed. The receiving pair cannot change positions."
+  ],
+  [
+   8.66,
+   "You choose the side, and whoever stands there returns."
+  ],
+  [
+   11.45,
+   "So choose the side of your stronger returner."
+  ],
+  [
+   14.0,
+   "Send this to your partner."
+  ]
+ ]
+}

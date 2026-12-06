@@ -44,3 +44,7 @@ One continuous timeline in absolute seconds, no scenes. The court is drawn from 
 - `pills`: `[{t0,t1,at,text,color,w}]` coloured reason labels such as `#1 ONE UP, ONE BACK`. Keep at least 1.5 m between stacked pills
 - `marks`: `[{t,t1,at,kind:"check"|"cross",color}]`; `flashes`: `[t]` white flash used to hide a reset; `texts` and `end` as in the 3D engine
 - Layout: nothing important below y=1560 or right of x=930. Do not stack a pill over a bubble.
+
+## Subtitles and chips (both engines)
+- `subs`: `[{t0,t1,words:[...],size,y}]` word by word subtitles, the current word is highlighted in lime. Use chunks of 2 to 4 words, default y 1290 size 64. Keep players above y 1200 on screen so the subtitles do not cover them (near team at y 15 or less).
+- `chips`: `[{t0,t1,title,sub,color,y}]` a header panel under the logo (default y 425) for the score, the situation or the question.

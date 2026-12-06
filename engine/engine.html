@@ -98,6 +98,10 @@ function draw(ms){T=(ms/1000)%TOT;F=2330*(1+.03*T/TOT);
  if(sc){(sc.texts||[]).forEach(x=>{if(lt>=x.t0&&lt<x.t1)txt(x.parts,x.x||540,x.y,x.size,{k:tween(lt,x.t0,.4),a:Math.min(cl((lt-x.t0)/.15),cl((x.t1-lt)/.3))})});
   (sc.caps||[]).forEach((c,i)=>cap(c.i==null?i:c.i,t0+c.t,c.parts,c.color||AC));
   if(sc.stamp&&lt>=sc.stamp.t)txt([[sc.stamp.text,sc.stamp.color||'#ff4d4d']],540,sc.stamp.y||690,sc.stamp.size||170,{rot:-.08,k:tween(lt,sc.stamp.t,.35)})}
+ const col2=c=>c;
+ (SP.chips||[]).forEach(c=>{if(T>=c.t0&&T<c.t1){const a=Math.min(cl((T-c.t0)/.3),cl((c.t1-T)/.3)),k=backOut((T-c.t0)/.4);g.save();g.globalAlpha=a;g.font='46px '+FONT;const w1=g.measureText(c.title).width;g.font='26px '+FONT;const w2=c.sub?g.measureText(c.sub).width:0,w=Math.max(w1,w2)+70,h=c.sub?104:70,cx=540,cy=c.y||425;g.translate(cx,cy);g.scale(k,k);g.fillStyle='rgba(6,10,26,.92)';g.strokeStyle=col2(c.color||'#d6f23a');g.lineWidth=5;g.beginPath();g.roundRect(-w/2,-h/2,w,h,20);g.fill();g.stroke();g.textAlign='center';g.textBaseline='middle';g.font='46px '+FONT;g.fillStyle='#fff';g.fillText(c.title,0,c.sub?-14:2);if(c.sub){g.font='26px '+FONT;g.fillStyle=col2(c.color||'#d6f23a');g.fillText(c.sub,0,28)}g.restore()}});
+ (SP.subs||[]).forEach(s=>{if(T>=s.t0&&T<s.t1){const n=s.words.length,cur=Math.min(n-1,Math.floor((T-s.t0)/(s.t1-s.t0)*n)),sz=s.size||64;g.save();g.font=sz+'px '+FONT;g.textBaseline='middle';g.textAlign='left';g.lineJoin='round';const ws=s.words.map(w=>g.measureText(w+' ').width),tot=ws.reduce((a,b)=>a+b,0),y=s.y||1290;let x=540-tot/2;
+  s.words.forEach((w,i)=>{if(i==cur){g.fillStyle='#d6f23a';g.beginPath();g.roundRect(x-8,y-sz*.6,ws[i]-4,sz*1.2,12);g.fill();g.fillStyle='#0b1228';g.fillText(w,x,y+3)}else{g.lineWidth=sz*.2;g.strokeStyle='#05070f';g.strokeText(w,x,y+3);g.fillStyle=i<cur?'#ffffff':'rgba(255,255,255,.62)';g.fillText(w,x,y+3)}x+=ws[i]});g.restore()}});
  const E=SP.end;if(E&&T>=E.t0){const e=cl((T-E.t0)/.5);g.fillStyle='rgba(5,7,15,'+.9*e+')';g.fillRect(0,0,1080,1920);logo(540,640,140,e);E.lines.forEach((l,i)=>txt(l.parts,540,l.y,l.size,{k:tween(T,E.t0+.3+i*.3,.4),a:e}))}
 }
 function ballT(t){const sc=sceneAt(t);return stateOf(sc,t).ball}

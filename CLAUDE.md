@@ -32,7 +32,17 @@ Use the matching sample spec as the template, copy it, and change everything: to
 5. Meme or relatable emotion, POV text, music only (`specs/sample-meme.json`, engine.html)
 6. Top-down comic with speech and thought bubbles, two scenes (`specs/sample-comic.json`, engine2d.html)
 7. Top-down tactics board with numbered pink and green reasons, shot cones, voiceover (`specs/sample-board.json`, engine2d.html)
+8. Narrated story with invented characters (Tom and Priya, a club match), word by word subtitles, a header chip with the score or situation (`specs/sample-story.json`, engine.html; `subs` and `chips` also work in engine2d.html)
 Top-down specs set `"engine": "engine2d.html"`. The schema is at the end of FORMATS.md.
+
+## Storytelling (a rule for every look, not only one style)
+Do not only state rules. Teach through a short story whenever the topic allows it, at least one video a day.
+- Use invented characters only (for example Tom and Priya, two club players). Never use real players, real matches or real brands, even as an example.
+- Arc in 15 to 20 seconds: a hook that asks a question or states a stake (a score, a decision, a mistake), the moment of tension, the turn (what the characters do wrong, or what the rule says), the rule in one line, and a last line that calls back to the hook.
+- Put the situation in a header chip (`chips`, for example `40-40: GOLDEN POINT`). Name the characters with labels. Show the mistake happening before showing the fix.
+- Narrate in short spoken lines and show word by word subtitles (`subs`, the current word highlighted). Generate the subtitle chunks from the measured voice line lengths.
+- Question led hooks perform well: `Why is the best player always on the left?`, `Can they swap?`, `Who takes the golden point?`. Answer them by the last third of the video.
+- Facts still need two sources. A story never excuses a claim you cannot source.
 
 ## Keep experimenting (the account must not become repetitive)
 - Once a week, try one new idea instead of a template: a new hook type, a new visual device, a new topic family (serve, wall play, return, tie-break pressure, partner psychology, rules and etiquette, equipment myths in a tactical frame), a duet of two videos that answer each other, or a series with a recurring title. Log it in `learnings.md` as `EXPERIMENT` with the date and what you changed.
