@@ -18,14 +18,26 @@ Videos are hosted in this repository. Public URL pattern:
 5. Preview: `python tools/build.py specs/X.json out/X.mp4 --preview`, then look at the stills. Fix overlaps, off-screen text and wrong geometry. Then the full build without `--preview`. If the build says VOICE_UNAVAILABLE, rebuild with `--no-voice` (never ship the robotic fallback).
 6. Check each final video: duration under 20 seconds, 1080 by 1920, audio present (`ffprobe`), three frames viewed.
 7. Publish: copy MP4s to `videos/YYYY-MM-DD/<id>.mp4`, commit and push to `main`. Confirm each raw URL returns HTTP 200 with `curl -sI`.
-8. Schedule with the Buffer `create_post` tool, one post per channel per video, `mode: customScheduled`, `schedulingType: automatic`. Use `get_account` for the timezone and current time. Post times (UK time): video 1 at 08:00, video 2 at 13:00, video 3 at 19:00. Instagram metadata `{"instagram":{"type":"reel","shouldShareToFeed":true}}`, Facebook `{"facebook":{"type":"reel"}}`, TikTok `{"tiktok":{"title":"<hook, under 90 characters>"}}`. If a `REVIEW_MODE` file exists in the repo root, save drafts instead of scheduling.
-9. Append each video to `posted.json` (`date,id,format,topic,slot,source`), commit and push. Finish with a five line summary.
+8. Schedule with the Buffer `create_post` tool, one post per channel per video, `mode: customScheduled`, `schedulingType: automatic`. Use `get_account` for the timezone and current time. Spread the day, never post all three together: video 1 at 08:00 (morning), video 2 at 13:00 (afternoon), video 3 at 19:00 (evening), UK time. Put the video you expect to perform best (a quiz or a story with the strongest hook) in the 19:00 slot, because UK data shows Instagram and TikTok engagement peaking in the evening and Facebook in the afternoon to evening. Keep at least three hours between videos. Never schedule in the past: if the run starts after a slot, move that video to the next free slot. Instagram metadata `{"instagram":{"type":"reel","shouldShareToFeed":true}}`, Facebook `{"facebook":{"type":"reel"}}`, TikTok `{"tiktok":{"title":"<hook, under 90 characters>"}}`. If a `REVIEW_MODE` file exists in the repo root, save drafts instead of scheduling.
+9. Append each video to `posted.json` (`date,id,format,topic,slot,source,hook`), commit and push. Finish with a five line summary.
+10. Weekly review, on Sundays only. Call `get_aggregated_post_metrics` for the last 7 days per channel and `list_posts` with `includeMetrics` to rank the videos. Write a dated entry in `learnings.md`: best and worst video, format, slot, hook, reach, shares or sends, saves, average watch time where available. Change one thing per week at most (one slot by up to one hour, or one format in the mix), and judge any change over two to four weeks. Copy proven hooks and formats forward, retire weak ones.
 
-## Caption house style
-Instagram: hook line ending with 🎾, a blank line, two short lines (the mistake, the fix), a blank line, `Send this to your partner and follow for more padel tactics.`, a blank line, then `#padel #padeltips #padeltactics #padelstrategy #padeltraining #padeldoubles #padeliq`.
-TikTok: one paragraph under 300 characters beginning with the hook, keywords early (padel tactics plus the topic), then 5 or 6 hashtags.
-Facebook: hook line, two short lines, `Tag the partner who needs to see this.`, 5 or 6 hashtags.
-Quiz videos end the caption with a question that invites an answer in the comments.
+
+## Caption house style (Instagram allows 5 hashtags in total since December 2025)
+Instagram: hook line ending with 🎾 that contains the main search phrase (for example padel lob tactics), a blank line, two short lines (the mistake, the fix), a blank line, `Send this to your partner and follow for more padel tactics.`, a blank line, then exactly 5 hashtags: `#padel #padeltips #padeltactics #padeliq` plus one specific to the topic (for example `#padellob`). Never exceed 5, in the caption and first comment combined.
+TikTok: one paragraph under 300 characters that starts with the hook, with padel plus the topic keyword in the first sentence, a share prompt, then 4 or 5 hashtags using the same mix.
+Facebook: hook line, two short lines, `Tag the partner who needs to see this.`, 3 to 5 hashtags.
+Quiz videos end the caption with a direct question that invites an answer in the comments (for example `A or B?`).
+
+## Reach rules (research, December 2026: Hootsuite, Later, Sprout Social, Metricool, Buffer, Sked)
+- The algorithms weight watch time, completion rate, shares or sends, and saves. Likes matter least.
+- The hook must be on screen in the first second and spoken in the first two seconds. Never open on a logo card.
+- Keep videos between 15 and 20 seconds so completion stays high. End so the last frame leads naturally back to the first (replays count).
+- Every video needs a reason to send it to a partner and a reason to save it. State the rule plainly and name one number or a clear condition.
+- Hashtags classify content for the algorithm and do not create reach alone. Relevance beats volume. Rotate the topic hashtag, keep the core tags stable so the library stays searchable.
+- Captions and on-screen text are searchable. Put the real search phrase in the first line.
+- Post consistently and vary the format across the day. Do not repeat the same format in consecutive slots.
+- No one can guarantee a video goes viral. The job is to stack every known signal on every post and to learn from the weekly numbers.
 
 ## Hard rules
 - No licensed music, no real people, no claims you cannot source, no medical or fitness advice.
