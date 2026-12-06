@@ -1,0 +1,621 @@
+{
+ "id": "middle-ball-quiz",
+ "format": "quiz",
+ "duration": 19.0,
+ "fps": 30,
+ "music": "bright",
+ "seed": 11,
+ "source": "Red Bull: padel positions explained (left-side player has the forehand facing the middle)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      11.8
+     ]
+    ],
+    "ring": true,
+    "skin": 1
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      11.8
+     ]
+    ],
+    "ring": true,
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3,
+      5
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7,
+      5
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.2,
+    5,
+    1.2,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.2,
+   "parts": [
+    [
+     "BALL DOWN",
+     "#fff"
+    ]
+   ],
+   "y": 610,
+   "size": 140
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.2,
+   "parts": [
+    [
+     "THE ",
+     "#fff"
+    ],
+    [
+     "MIDDLE.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 770,
+   "size": 150
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.2,
+   "t1": 7.2,
+   "tag": {
+    "text": "QUIZ",
+    "color": "#d6f23a"
+   },
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       11.8
+      ]
+     ],
+     "ring": true,
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       11.8
+      ]
+     ],
+     "ring": true,
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3,
+       5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.2,
+     5,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     6.2,
+     5,
+     1.2,
+     0.6
+    ],
+    [
+     1.5,
+     5,
+     11.3,
+     1,
+     0
+    ],
+    [
+     5,
+     5,
+     11.3,
+     1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.5,
+     "t1": 5,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "A",
+     "color": "#d6f23a",
+     "w": 110,
+     "h": 80,
+     "size": 56
+    },
+    {
+     "t0": 1.5,
+     "t1": 5,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "B",
+     "color": "#d6f23a",
+     "w": 110,
+     "h": 80,
+     "size": 56
+    }
+   ],
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 5,
+     "parts": [
+      [
+       "WHO TAKES IT?",
+       "#fff"
+      ]
+     ],
+     "y": 600,
+     "size": 130
+    },
+    {
+     "t0": 1,
+     "t1": 5,
+     "parts": [
+      [
+       "BOTH PLAYERS ARE RIGHT HANDED",
+       "#8fa3d6"
+      ]
+     ],
+     "y": 715,
+     "size": 44
+    },
+    {
+     "t0": 1.4,
+     "t1": 2.4,
+     "parts": [
+      [
+       "3",
+       "#d6f23a"
+      ]
+     ],
+     "y": 1190,
+     "size": 230
+    },
+    {
+     "t0": 2.4,
+     "t1": 3.4,
+     "parts": [
+      [
+       "2",
+       "#d6f23a"
+      ]
+     ],
+     "y": 1190,
+     "size": 230
+    },
+    {
+     "t0": 3.4,
+     "t1": 4.4,
+     "parts": [
+      [
+       "1",
+       "#d6f23a"
+      ]
+     ],
+     "y": 1190,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "t0": 7.2,
+   "t1": 15.4,
+   "tag": {
+    "text": "ANSWER",
+    "color": "#d6f23a"
+   },
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       11.8
+      ],
+      [
+       0.9,
+       3.2,
+       11.8
+      ],
+      [
+       1.5,
+       4.4,
+       11.2
+      ],
+      [
+       3.6,
+       4.4,
+       11.2
+      ],
+      [
+       4.2,
+       3.6,
+       11.8
+      ]
+     ],
+     "ring": true,
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       11.8
+      ],
+      [
+       1.2,
+       6.8,
+       11.8
+      ],
+      [
+       2,
+       7.3,
+       11.8
+      ]
+     ],
+     "ring": true,
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3,
+       5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.2,
+     5,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     6.2,
+     5,
+     1.2,
+     0.6
+    ],
+    [
+     1.5,
+     4.6,
+     11.2,
+     1,
+     0
+    ],
+    [
+     2.7,
+     5,
+     2,
+     0.15,
+     1.2
+    ],
+    [
+     6,
+     5,
+     2,
+     0.12,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.4,
+     "t1": 8,
+     "pts": [
+      [
+       4,
+       9.8
+      ],
+      [
+       6,
+       9.8
+      ],
+      [
+       6,
+       13.5
+      ],
+      [
+       4,
+       13.5
+      ]
+     ],
+     "color": "#d6f23a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 1.0,
+     "t1": 8,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "A",
+     "color": "#d6f23a",
+     "w": 110,
+     "h": 80,
+     "size": 56
+    },
+    {
+     "t0": 1.0,
+     "t1": 8,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "B",
+     "color": "#d6f23a",
+     "w": 110,
+     "h": 80,
+     "size": 56
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.6,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.6,
+     "parts": [
+      [
+       "A\u2019S ",
+       "#fff"
+      ],
+      [
+       "FOREHAND",
+       "#d6f23a"
+      ],
+      [
+       " IS IN THE MIDDLE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2.2,
+     "parts": [
+      [
+       "A ",
+       "#fff"
+      ],
+      [
+       "TAKES IT",
+       "#d6f23a"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.6,
+     "parts": [
+      [
+       "B ",
+       "#fff"
+      ],
+      [
+       "COVERS THE LINE",
+       "#d6f23a"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 4.6,
+    "text": "A TAKES IT",
+    "color": "#7dff9a",
+    "y": 600,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 15.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "AGREE IT BEFORE ",
+      "#fff"
+     ],
+     [
+      "THE MATCH",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "DEFAULT RULE: FOREHAND IN THE MIDDLE",
+      "#fff"
+     ]
+    ],
+    "y": 1070,
+    "size": 50
+   },
+   {
+    "parts": [
+     [
+      "SMARTER PADEL, ONE LESSON AT A TIME",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   2.5,
+   "pop"
+  ],
+  [
+   3.6,
+   "tick"
+  ],
+  [
+   4.6,
+   "tick"
+  ],
+  [
+   5.6,
+   "tick"
+  ],
+  [
+   7.5,
+   "pop"
+  ],
+  [
+   8.7,
+   "pop"
+  ],
+  [
+   8.8,
+   "ding"
+  ],
+  [
+   11.8,
+   "chime"
+  ],
+  [
+   15.4,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Ball down the middle."
+  ],
+  [
+   2.5,
+   "Who takes it? You have three seconds."
+  ],
+  [
+   8.2,
+   "Player A. A's forehand faces the middle, so A takes it, and B covers the line."
+  ],
+  [
+   15.7,
+   "Agree this with your partner before the match."
+  ]
+ ]
+}
