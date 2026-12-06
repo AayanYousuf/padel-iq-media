@@ -1,7 +1,7 @@
 {
  "id": "sample-voice",
  "format": "myth",
- "duration": 19.0,
+ "duration": 18.5,
  "fps": 30,
  "music": "chill",
  "seed": 14,
@@ -732,23 +732,23 @@
  "voice": [
   [
    0.2,
-   "You have just been lobbed. Everyone wants to smash. Don't."
+   "Lobbed? Everyone wants to smash. Don't."
   ],
   [
-   3.0,
-   "The myth: smash from the back and win the point."
+   4.17,
+   "The myth: smash from the back."
   ],
   [
-   6.0,
-   "But from deep, it rarely ends the point, and you lose the net."
+   5.96,
+   "It rarely ends the point, and you lose the net."
   ],
   [
-   9.7,
-   "The fact: a deep bandeja, then back to the net."
+   9.6,
+   "The fact: deep bandeja, then back to the net."
   ],
   [
-   13.8,
-   "Keep the net, keep control. Send this to your partner."
+   13.4,
+   "Keep the net. Send this to your partner."
   ]
  ]
 }

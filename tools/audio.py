@@ -58,7 +58,9 @@ def tts(text, path):
         import edge_tts, ssl, edge_tts.communicate as _ec
         _ca = os.environ.get("CCR_CA", "/root/.ccr/ca-bundle.crt")
         if os.path.exists(_ca): _ec.SSL_CTX = ssl.create_default_context(cafile=_ca)
-        asyncio.run(edge_tts.Communicate(text, voice, rate="+4%").save(path)); return "edge-tts"
+        asyncio.run(edge_tts.Communicate(text, voice, rate=os.environ.get("PADEL_RATE", "+10%")).save(path))
+        tmpf = path + ".trim.mp3"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse", tmpf], check=True); os.replace(tmpf, path); return "edge-tts"
     except Exception as e:
         if os.environ.get("PADEL_ALLOW_ROBOTIC") == "1" and shutil.which("espeak-ng"):
             subprocess.run(["espeak-ng", "-v", "en-gb", "-s", "158", "-w", path, text], check=True); return "espeak-ng (fallback, robotic)"
