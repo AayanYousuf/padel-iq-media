@@ -44,6 +44,14 @@ Do not only state rules. Teach through a short story whenever the topic allows i
 - Question led hooks perform well: `Why is the best player always on the left?`, `Can they swap?`, `Who takes the golden point?`. Answer them by the last third of the video.
 - Facts still need two sources. A story never excuses a claim you cannot source.
 
+## Lessons from the Padel Chess account (see research/padel-chess-format-notes.md)
+- About 60 percent of videos: a tactics mistake with a command headline (`Stop doing X`, `X? Don't Y`), the cost shown first, then the fix. These performed 3 to 10 times better than lifestyle posts on the reference account.
+- About 25 percent: one picture to remember (an analogy such as a goalkeeper cutting angles, doors and a window, a mirror, a thermostat). Invent new ones, never reuse theirs.
+- About 15 percent: mindset and partner psychology, and a recurring original comic character (a player who always makes the same mistake, called Reckless Rob) with the line `Tag the Rob in your group`.
+- Colour code on screen: green is what you cover or the right choice, red is the risky or wrong choice, orange is in between.
+- Ask a question with options (A or B) in at least one video a week and answer it by the last third.
+- Do not post lifestyle or rest day content unless it is tied to a tactics point.
+
 ## Keep experimenting (the account must not become repetitive)
 - Once a week, try one new idea instead of a template: a new hook type, a new visual device, a new topic family (serve, wall play, return, tie-break pressure, partner psychology, rules and etiquette, equipment myths in a tactical frame), a duet of two videos that answer each other, or a series with a recurring title. Log it in `learnings.md` as `EXPERIMENT` with the date and what you changed.
 - If a style performs badly two weeks in a row, retire it for a month. If one performs well, use it more but never more than twice a day.
