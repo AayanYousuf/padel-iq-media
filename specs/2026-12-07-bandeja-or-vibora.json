@@ -1,0 +1,1014 @@
+{
+ "id": "bandeja-or-vibora",
+ "engine": "engine.html",
+ "format": "story-narrated-choice",
+ "duration": 18.7,
+ "fps": 30,
+ "music": "chill",
+ "seed": 23,
+ "source": "Pelotista (vibora when you are set and balanced and the lob is short; bandeja when under pressure, late or off balance; avoid a vibora when lunging) and PadelUSA (bandeja when a smash is too risky and to keep the net; vibora to attack the corner; do not force either shot out of position)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      11.8
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      11.8
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.5,
+      3.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.5,
+      2.2
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.5,
+    2.2,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.23,
+   "parts": [
+    [
+     "SHORT LOB.",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 150
+  },
+  {
+   "t0": 0.25,
+   "t1": 3.23,
+   "parts": [
+    [
+     "BANDEJA OR",
+     "#fff"
+    ]
+   ],
+   "y": 770,
+   "size": 130
+  },
+  {
+   "t0": 0.5,
+   "t1": 3.23,
+   "parts": [
+    [
+     "VIBORA?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 910,
+   "size": 130
+  }
+ ],
+ "chips": [
+  {
+   "t0": 3.28,
+   "t1": 11.98,
+   "title": "SHORT LOB",
+   "sub": "TOM AT THE NET",
+   "color": "#d6f23a",
+   "y": 420
+  }
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 2.02,
+   "words": [
+    "SHORT",
+    "LOB",
+    "BANDEJA"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 2.02,
+   "t1": 3.03,
+   "words": [
+    "OR",
+    "VIBORA"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 3.33,
+   "t1": 4.51,
+   "words": [
+    "LATE",
+    "TOM",
+    "FORCES"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 4.51,
+   "t1": 5.18,
+   "words": [
+    "A",
+    "VIBORA"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 5.48,
+   "t1": 7.43,
+   "words": [
+    "UNDER",
+    "PRESSURE",
+    "BANDEJA"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 7.43,
+   "t1": 8.53,
+   "words": [
+    "KEEP",
+    "THE",
+    "NET"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 8.83,
+   "t1": 10.01,
+   "words": [
+    "SET",
+    "SHORT",
+    "LOB"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 10.01,
+   "t1": 10.85,
+   "words": [
+    "VIBORA",
+    "TO"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 10.85,
+   "t1": 11.78,
+   "words": [
+    "THE",
+    "CORNER"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 12.08,
+   "t1": 14.38,
+   "words": [
+    "LATE",
+    "BANDEJA",
+    "SET"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 14.38,
+   "t1": 16.01,
+   "words": [
+    "VIBORA",
+    "SEND"
+   ],
+   "size": 70,
+   "y": 1290
+  },
+  {
+   "t0": 16.01,
+   "t1": 17.1,
+   "words": [
+    "THIS",
+    "ON"
+   ],
+   "size": 70,
+   "y": 1290
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 3.28,
+   "t1": 5.38,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       3.2,
+       11.8
+      ],
+      [
+       0.3,
+       3.2,
+       11.8
+      ],
+      [
+       0.84,
+       4.4,
+       14.0
+      ],
+      [
+       1.32,
+       4.6,
+       14.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.5,
+       3.0
+      ],
+      [
+       1.44,
+       3.5,
+       3.0
+      ],
+      [
+       1.92,
+       3.8,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.5,
+       2.2
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     6.5,
+     2.2,
+     1.0,
+     0
+    ],
+    [
+     0.06,
+     6.5,
+     2.2,
+     1.0,
+     6.5
+    ],
+    [
+     0.78,
+     4.6,
+     16.2,
+     0.1,
+     0
+    ],
+    [
+     1.32,
+     4.6,
+     14.8,
+     1.1,
+     0
+    ],
+    [
+     1.38,
+     4.6,
+     14.8,
+     1.1,
+     1.6
+    ],
+    [
+     1.92,
+     4.4,
+     6.8,
+     1.0,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.18,
+     "t1": 2.1,
+     "pts": [
+      [
+       2.4,
+       14
+      ],
+      [
+       7,
+       14
+      ],
+      [
+       7,
+       17.6
+      ],
+      [
+       2.4,
+       17.6
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.06,
+     "t1": 2.1,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.06,
+     "t1": 2.1,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.38,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.18,
+     "parts": [
+      [
+       "LATE OR ",
+       "#ff4d4d"
+      ],
+      [
+       "OFF BALANCE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 0.72,
+     "parts": [
+      [
+       "A FORCED ",
+       "#ff4d4d"
+      ],
+      [
+       "VIBORA",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 1.26,
+     "parts": [
+      [
+       "THEY GET ",
+       "#ff4d4d"
+      ],
+      [
+       "THE ATTACK",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 1.38,
+    "text": "NOT VIBORA",
+    "color": "#ff4d4d",
+    "y": 660,
+    "size": 140
+   }
+  },
+  {
+   "t0": 5.43,
+   "t1": 8.73,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       3.2,
+       11.8
+      ],
+      [
+       0.47,
+       3.2,
+       11.8
+      ],
+      [
+       1.13,
+       4.4,
+       13.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.5,
+       3.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.5,
+       2.2
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     6.5,
+     2.2,
+     1.0,
+     0
+    ],
+    [
+     0.09,
+     6.5,
+     2.2,
+     1.0,
+     6.5
+    ],
+    [
+     1.23,
+     4.4,
+     13.0,
+     2.1,
+     0
+    ],
+    [
+     1.32,
+     4.4,
+     13.0,
+     2.1,
+     0.4
+    ],
+    [
+     2.26,
+     6.4,
+     2.0,
+     0.3,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.28,
+     "t1": 3.3,
+     "pts": [
+      [
+       0,
+       10.4
+      ],
+      [
+       10,
+       10.4
+      ],
+      [
+       10,
+       13.6
+      ],
+      [
+       0,
+       13.6
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.09,
+     "t1": 3.3,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.09,
+     "t1": 3.3,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.41,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.28,
+     "parts": [
+      [
+       "UNDER ",
+       "#7dff9a"
+      ],
+      [
+       "PRESSURE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.13,
+     "parts": [
+      [
+       "LOW AND ",
+       "#7dff9a"
+      ],
+      [
+       "DEEP",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 1.98,
+     "parts": [
+      [
+       "YOU KEEP ",
+       "#7dff9a"
+      ],
+      [
+       "THE NET",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 1.32,
+    "text": "BANDEJA",
+    "color": "#7dff9a",
+    "y": 660,
+    "size": 150
+   }
+  },
+  {
+   "t0": 8.78,
+   "t1": 11.98,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       4.0,
+       12.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.5,
+       3.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.5,
+       2.2
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     6.5,
+     2.2,
+     1.0,
+     0
+    ],
+    [
+     0.09,
+     6.5,
+     2.2,
+     1.0,
+     5.0
+    ],
+    [
+     1.19,
+     4.0,
+     13.8,
+     0.1,
+     0
+    ],
+    [
+     1.74,
+     4.0,
+     12.8,
+     1.5,
+     0
+    ],
+    [
+     1.83,
+     4.0,
+     12.8,
+     1.5,
+     1.2
+    ],
+    [
+     2.74,
+     1.0,
+     2.4,
+     0.3,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.27,
+     "t1": 3.2,
+     "pts": [
+      [
+       0,
+       0.4
+      ],
+      [
+       3,
+       0.4
+      ],
+      [
+       3,
+       4.2
+      ],
+      [
+       0,
+       4.2
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.09,
+     "t1": 3.2,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.09,
+     "t1": 3.2,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.92,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.27,
+     "parts": [
+      [
+       "SET AND ",
+       "#7dff9a"
+      ],
+      [
+       "BALANCED",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.1,
+     "parts": [
+      [
+       "A SHORT ",
+       "#7dff9a"
+      ],
+      [
+       "LOB",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 1.92,
+     "parts": [
+      [
+       "ATTACK THE ",
+       "#7dff9a"
+      ],
+      [
+       "CORNER",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 1.83,
+    "text": "VIBORA",
+    "color": "#7dff9a",
+    "y": 660,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 11.88,
+  "lines": [
+   {
+    "parts": [
+     [
+      "PRESSURE: ",
+      "#fff"
+     ],
+     [
+      "BANDEJA.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 880,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "SET: ",
+      "#fff"
+     ],
+     [
+      "VIBORA.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "DEFAULT RULE, PLAY WITHIN YOUR BALANCE",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1170,
+    "size": 38
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   5.58,
+   "thud"
+  ],
+  [
+   3.58,
+   "pop"
+  ],
+  [
+   6.83,
+   "thud"
+  ],
+  [
+   6.83,
+   "chime"
+  ],
+  [
+   10.78,
+   "thud"
+  ],
+  [
+   10.879999999999999,
+   "ding"
+  ],
+  [
+   11.88,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Short lob. Bandeja or vibora?"
+  ],
+  [
+   3.33,
+   "Late, Tom forces a vibora."
+  ],
+  [
+   5.48,
+   "Under pressure, bandeja. Keep the net."
+  ],
+  [
+   8.83,
+   "Set, short lob? Vibora to the corner."
+  ],
+  [
+   12.08,
+   "Late, bandeja. Set, vibora. Send this on."
+  ]
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "id": "chiquita-take-net",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 17.4,
+ "fps": 30,
+ "music": "driven",
+ "seed": 12,
+ "source": "The Padel School (the chiquita is a slow shot at the opponent feet to take over the net, gives you and your partner time to come in, not when your back is against the glass; play it on a relatively easy ball) and HEAD beginners guide to padel shots (soft slow shot just over the net, low at the feet, forces the opponent to hit up, avoid it when pushed to the back of the court)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "skin": 1,
+   "ring": true,
+   "keys": [
+    [
+     0,
+     3.4,
+     17.8
+    ],
+    [
+     8.07,
+     3.4,
+     17.8
+    ],
+    [
+     9.870000000000001,
+     3.7,
+     12.6
+    ],
+    [
+     30,
+     3.7,
+     12.6
+    ]
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "skin": 2,
+   "ring": true,
+   "keys": [
+    [
+     0,
+     6.6,
+     17.4
+    ],
+    [
+     8.07,
+     6.6,
+     17.4
+    ],
+    [
+     9.870000000000001,
+     6.4,
+     12.4
+    ],
+    [
+     30,
+     6.4,
+     12.4
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "skin": 0,
+   "keys": [
+    [
+     0,
+     3.5,
+     8.4
+    ],
+    [
+     30,
+     3.5,
+     8.4
+    ]
+   ]
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "skin": 3,
+   "keys": [
+    [
+     0,
+     6.5,
+     8.4
+    ],
+    [
+     30,
+     6.5,
+     8.4
+    ]
+   ]
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.5,
+   8.4,
+   0.8,
+   0
+  ],
+  [
+   1.9,
+   3.5,
+   8.4,
+   0.8,
+   0
+  ],
+  [
+   2.0,
+   3.5,
+   8.4,
+   0.8,
+   1.5
+  ],
+  [
+   3.94,
+   3.5,
+   17.6,
+   0.5,
+   0
+  ],
+  [
+   4.04,
+   3.5,
+   17.6,
+   0.5,
+   0.9
+  ],
+  [
+   5.24,
+   3.8,
+   8.8,
+   0.1,
+   0
+  ],
+  [
+   5.4399999999999995,
+   3.8,
+   8.8,
+   0.1,
+   0.8
+  ],
+  [
+   6.54,
+   4.6,
+   12.6,
+   0.6,
+   0
+  ],
+  [
+   6.9399999999999995,
+   4.6,
+   12.6,
+   0.6,
+   0.5
+  ],
+  [
+   7.74,
+   6.2,
+   4.2,
+   0.2,
+   0
+  ],
+  [
+   40,
+   6.2,
+   4.0,
+   0.1,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 3.14,
+   "t1": 15.599999999999998,
+   "text": "THE CHIQUITA",
+   "color": "lime",
+   "w": 380
+  }
+ ],
+ "paths": [
+  {
+   "t0": 4.04,
+   "t1": 5.24,
+   "t2": 12.94,
+   "pts": [
+    [
+     3.5,
+     17.6
+    ],
+    [
+     3.7,
+     12
+    ],
+    [
+     3.8,
+     8.8
+    ]
+   ],
+   "color": "sky"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 4.74,
+   "t1": 10.94,
+   "pts": [
+    [
+     2.4,
+     7.4
+    ],
+    [
+     5.2,
+     7.4
+    ],
+    [
+     5.2,
+     9.5
+    ],
+    [
+     2.4,
+     9.5
+    ]
+   ],
+   "color": "good"
+  },
+  {
+   "t0": 11.139999999999999,
+   "t1": 15.599999999999998,
+   "pts": [
+    [
+     0.3,
+     17.8
+    ],
+    [
+     9.7,
+     17.8
+    ],
+    [
+     9.7,
+     19.8
+    ],
+    [
+     0.3,
+     19.8
+    ]
+   ],
+   "color": "warn"
+  }
+ ],
+ "cones": [
+  {
+   "t0": 6.9399999999999995,
+   "t1": 15.599999999999998,
+   "from": [
+    4.6,
+    12.6
+   ],
+   "to": [
+    6.2,
+    4.2
+   ],
+   "spread": 40,
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 7.94,
+   "t1": 10.94,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.44,
+   "t1": 10.94,
+   "at": [
+    5,
+    1.8
+   ],
+   "text": "#1 SOFT, JUST OVER THE NET",
+   "color": "good",
+   "w": 560
+  },
+  {
+   "t0": 4.54,
+   "t1": 10.94,
+   "at": [
+    5,
+    3.4
+   ],
+   "text": "#2 AIM AT THEIR FEET",
+   "color": "good",
+   "w": 520
+  },
+  {
+   "t0": 7.67,
+   "t1": 10.94,
+   "at": [
+    5,
+    5.0
+   ],
+   "text": "#3 SLOW BALL: WALK IN TOGETHER",
+   "color": "good",
+   "w": 620
+  },
+  {
+   "t0": 11.139999999999999,
+   "t1": 15.599999999999998,
+   "at": [
+    5,
+    3.4
+   ],
+   "text": "ONLY ON AN EASY BALL.\nNOT FROM THE GLASS",
+   "color": "warn",
+   "w": 520
+  }
+ ],
+ "flashes": [],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.04,
+   "parts": [
+    [
+     "THEY OWN",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 140
+  },
+  {
+   "t0": 0.25,
+   "t1": 3.04,
+   "parts": [
+    [
+     "THE ",
+     "#fff"
+    ],
+    [
+     "NET.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 140
+  }
+ ],
+ "end": {
+  "t0": 14.520000000000001,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SOFT BALL.",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "TAKE THE ",
+      "#fff"
+     ],
+     [
+      "NET.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "AT THEIR FEET, ON AN EASY BALL",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1170,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   2.0,
+   "whoosh"
+  ],
+  [
+   4.04,
+   "thud"
+  ],
+  [
+   3.44,
+   "pop"
+  ],
+  [
+   4.54,
+   "pop"
+  ],
+  [
+   5.24,
+   "thud"
+  ],
+  [
+   7.67,
+   "chime"
+  ],
+  [
+   6.9399999999999995,
+   "thud"
+  ],
+  [
+   11.139999999999999,
+   "tick"
+  ],
+  [
+   14.520000000000001,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "They own the net. How do you take it back?"
+  ],
+  [
+   3.14,
+   "The chiquita. A soft ball, just over the net, at their feet."
+  ],
+  [
+   7.47,
+   "They have to hit up, and the slow ball gives you both time to walk in."
+  ],
+  [
+   10.94,
+   "But only on an easy ball. Never with your back to the glass."
+  ],
+  [
+   14.72,
+   "Send this to your partner."
+  ]
+ ]
+}
