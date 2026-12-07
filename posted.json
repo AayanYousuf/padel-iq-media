@@ -14,7 +14,37 @@
    "date": "2026-12-06",
    "id": "middle-ball-quiz",
    "format": "quiz",
-   "note": "built, not yet posted"
+   "note": "built, not yet posted (never scheduled)"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "rob-slide-middle",
+   "look": "6 top-down comic (music only, bright)",
+   "topic": "partner pulled wide: slide to the middle",
+   "slot": "08:00",
+   "source": "The Padel School; Padel Browser",
+   "hook": "Rob is pulled wide. Where is his partner?",
+   "format": "comic"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "chiquita-take-net",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "chiquita: win the net back",
+   "slot": "13:00",
+   "source": "The Padel School; HEAD",
+   "hook": "They own the net. How do you take it back?",
+   "format": "board"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "bandeja-or-vibora",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "bandeja or vibora on a short lob",
+   "slot": "19:00",
+   "source": "Pelotista; PadelUSA",
+   "hook": "Short lob. Bandeja or vibora?",
+   "format": "story-choice"
   }
  ]
 }
