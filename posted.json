@@ -45,6 +45,28 @@
    "source": "Pelotista; PadelUSA",
    "hook": "Short lob. Bandeja or vibora?",
    "format": "story-choice"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "no-mans-land",
+   "look": "5 meme POV (music only, bright)",
+   "topic": "no man's land: pick a position, move through the middle",
+   "slot": "10:30",
+   "source": "The Padel School; Padel Rules",
+   "hook": "POV: you stop on the service line",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-07",
+   "id": "power-vs-placement",
+   "look": "3 myth versus fact (voiced, driven)",
+   "topic": "placement beats power",
+   "slot": "16:00",
+   "source": "The Padel School; Padel Rules",
+   "hook": "Hit it harder to win the point?",
+   "format": "myth",
+   "scheduled": true
   }
  ]
 }
