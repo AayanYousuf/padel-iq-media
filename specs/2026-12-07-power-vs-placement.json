@@ -1,0 +1,668 @@
+{
+ "id": "power-vs-placement",
+ "format": "myth",
+ "duration": 14.7,
+ "fps": 30,
+ "music": "driven",
+ "seed": 77,
+ "source": "The Padel School (padel rewards control and placement over power, overhitting causes errors) and Padel Rules (a fast ball off the opponents glass often rebounds at a comfortable height, play low at the feet or deep into the corners)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.5,
+      17.6
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.5,
+      15.0
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.5,
+      8.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.5,
+      8.4
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.5,
+    17.6,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.65,
+   "parts": [
+    [
+     "HIT IT",
+     "#fff"
+    ]
+   ],
+   "y": 620,
+   "size": 150
+  },
+  {
+   "t0": 0.25,
+   "t1": 1.65,
+   "parts": [
+    [
+     "HARDER?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 780,
+   "size": 140
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 1.7,
+   "t1": 6.71,
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 250
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       17.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.5,
+       15.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       8.4
+      ],
+      [
+       2.6,
+       3.5,
+       8.4
+      ],
+      [
+       3.4,
+       3.8,
+       7.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       8.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.5,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     3.5,
+     17.6,
+     1.0,
+     0.3
+    ],
+    [
+     1.1,
+     3.5,
+     3.0,
+     0.1,
+     0
+    ],
+    [
+     1.4,
+     3.5,
+     0.4,
+     1.2,
+     0
+    ],
+    [
+     2.5,
+     3.8,
+     7.6,
+     1.0,
+     0
+    ],
+    [
+     6,
+     3.8,
+     7.6,
+     1.0,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.4,
+     "t1": 5,
+     "pts": [
+      [
+       2,
+       0
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       5,
+       3.5
+      ],
+      [
+       2,
+       3.5
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.6,
+     "at": "f1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "HARD AND ",
+       "#ff4d4d"
+      ],
+      [
+       "FLAT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "OFF THE ",
+       "#ff4d4d"
+      ],
+      [
+       "GLASS",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "COMES BACK ",
+       "#ff4d4d"
+      ],
+      [
+       "EASY",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 2.8,
+    "text": "NO WINNER",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 140
+   }
+  },
+  {
+   "t0": 6.76,
+   "t1": 11.91,
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 250
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       17.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.5,
+       15.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       8.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       8.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.5,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     3.5,
+     17.6,
+     1.0,
+     0.8
+    ],
+    [
+     1.8,
+     3.5,
+     9.0,
+     0.1,
+     0
+    ],
+    [
+     2.0,
+     3.5,
+     9.0,
+     0.1,
+     0.4
+    ],
+    [
+     2.8,
+     6.5,
+     1.5,
+     0.1,
+     0
+    ],
+    [
+     5,
+     6.5,
+     1.0,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.0,
+     "t1": 5,
+     "pts": [
+      [
+       2,
+       7
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       5,
+       9.6
+      ],
+      [
+       2,
+       9.6
+      ]
+     ],
+     "color": "#7dff9a"
+    },
+    {
+     "t0": 2.2,
+     "t1": 5,
+     "pts": [
+      [
+       5.6,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       10,
+       3.5
+      ],
+      [
+       5.6,
+       3.5
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "LOW AT ",
+       "#7dff9a"
+      ],
+      [
+       "THEIR FEET",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "OR DEEP IN ",
+       "#7dff9a"
+      ],
+      [
+       "THE CORNER",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "PLACEMENT ",
+       "#7dff9a"
+      ],
+      [
+       "OVER POWER",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 1.8,
+    "text": "PLACEMENT",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 140
+   }
+  }
+ ],
+ "end": {
+  "t0": 11.81,
+  "lines": [
+   {
+    "parts": [
+     [
+      "PLACE IT.",
+      "#fff"
+     ]
+    ],
+    "y": 900,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "DO NOT ",
+      "#fff"
+     ],
+     [
+      "SMASH IT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1030,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "LOW AT THE FEET OR DEEP IN THE CORNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1190,
+    "size": 38
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   2.8,
+   "thud"
+  ],
+  [
+   3.0999999999999996,
+   "pop"
+  ],
+  [
+   8.56,
+   "thud"
+  ],
+  [
+   8.66,
+   "chime"
+  ],
+  [
+   11.81,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Hit it harder to win the point?"
+  ],
+  [
+   1.75,
+   "The myth: power wins."
+  ],
+  [
+   3.49,
+   "A fast ball off the glass often comes back at a comfortable height."
+  ],
+  [
+   6.81,
+   "The fact: placement beats power. Aim low at their feet, or deep in the corners."
+  ],
+  [
+   12.01,
+   "Send this to your partner."
+  ]
+ ]
+}

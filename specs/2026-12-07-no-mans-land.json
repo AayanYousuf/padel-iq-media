@@ -1,0 +1,743 @@
+{
+ "id": "no-mans-land",
+ "format": "meme",
+ "duration": 18.0,
+ "fps": 30,
+ "music": "bright",
+ "seed": 61,
+ "source": "The Padel School (beginner mistakes: sitting between defence and attack leaves gaps, commit as a pair) and Padel Rules (no man's land: pick a position, move through the middle zone rather than stopping in it, balls land at your feet there)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      18.0
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      18.0
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3,
+      5
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7,
+      5
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.2,
+    5,
+    1.2,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 600,
+   "size": 150
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.4,
+   "parts": [
+    [
+     "YOU STOP ON THE ",
+     "#fff"
+    ],
+    [
+     "LINE",
+     "#d6f23a"
+    ]
+   ],
+   "y": 770,
+   "size": 90
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.4,
+   "t1": 9.6,
+   "tag": {
+    "text": "NO MAN'S LAND",
+    "color": "#ff4d4d",
+    "w": 420
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       18.0
+      ],
+      [
+       0.5,
+       3.2,
+       18.0
+      ],
+      [
+       1.2,
+       3.6,
+       15.8
+      ],
+      [
+       6,
+       3.6,
+       15.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       18.0
+      ],
+      [
+       0.5,
+       6.8,
+       18.0
+      ],
+      [
+       1.2,
+       6.4,
+       15.8
+      ],
+      [
+       6,
+       6.4,
+       15.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3,
+       5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.2,
+     5,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     6.2,
+     5,
+     1.2,
+     0.6
+    ],
+    [
+     1.8,
+     3.6,
+     15.8,
+     0.2,
+     0
+    ],
+    [
+     1.9,
+     3.6,
+     15.8,
+     0.2,
+     0.6
+    ],
+    [
+     2.8,
+     3.6,
+     17.6,
+     0.1,
+     0
+    ],
+    [
+     3.2,
+     3.6,
+     18.8,
+     0.1,
+     0
+    ],
+    [
+     6,
+     3.6,
+     19.0,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.0,
+     "t1": 6,
+     "pts": [
+      [
+       0,
+       13.4
+      ],
+      [
+       10,
+       13.4
+      ],
+      [
+       10,
+       16.95
+      ],
+      [
+       0,
+       16.95
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.5,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.5,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.2,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    },
+    {
+     "t": 3.2,
+     "at": "n2",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 1.8,
+     "parts": [
+      [
+       "YOU: ",
+       "#d6f23a"
+      ],
+      [
+       "\"I WILL WAIT HERE\"",
+       "#fff"
+      ]
+     ],
+     "y": 520,
+     "size": 70
+    },
+    {
+     "t0": 0.9,
+     "t1": 2.4,
+     "parts": [
+      [
+       "PARTNER: ",
+       "#d6f23a"
+      ],
+      [
+       "\"SAME\"",
+       "#fff"
+      ]
+     ],
+     "y": 630,
+     "size": 70
+    },
+    {
+     "t0": 1.7,
+     "t1": 3.4,
+     "parts": [
+      [
+       "THE BALL: ",
+       "#d6f23a"
+      ],
+      [
+       "AT YOUR FEET",
+       "#fff"
+      ]
+     ],
+     "y": 740,
+     "size": 70
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "STUCK ",
+       "#ff4d4d"
+      ],
+      [
+       "IN THE MIDDLE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "TOO FAR TO ",
+       "#ff4d4d"
+      ],
+      [
+       "VOLLEY WELL",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "TOO CLOSE FOR ",
+       "#ff4d4d"
+      ],
+      [
+       "THE GLASS",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 4.0,
+    "text": "POINT LOST",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 150
+   }
+  },
+  {
+   "t0": 9.6,
+   "t1": 14.8,
+   "tag": {
+    "text": "COMMIT",
+    "color": "#7dff9a",
+    "w": 300
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       18.0
+      ],
+      [
+       0.4,
+       3.2,
+       18.0
+      ],
+      [
+       2.0,
+       3.4,
+       11.8
+      ],
+      [
+       6,
+       3.4,
+       11.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       18.0
+      ],
+      [
+       0.4,
+       6.8,
+       18.0
+      ],
+      [
+       2.0,
+       6.6,
+       11.8
+      ],
+      [
+       6,
+       6.6,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3,
+       5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.2,
+     5,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     6.2,
+     5,
+     1.2,
+     0.6
+    ],
+    [
+     2.4,
+     3.8,
+     12.0,
+     1.0,
+     0
+    ],
+    [
+     2.5,
+     3.8,
+     12.0,
+     1.0,
+     0.6
+    ],
+    [
+     3.4,
+     4.8,
+     4.0,
+     0.4,
+     0
+    ],
+    [
+     6,
+     4.8,
+     3.6,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.6,
+     "t1": 5,
+     "pts": [
+      [
+       0,
+       10.4
+      ],
+      [
+       10,
+       10.4
+      ],
+      [
+       10,
+       13.6
+      ],
+      [
+       0,
+       13.6
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 4.8,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 4.8,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.6,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "PICK A ",
+       "#7dff9a"
+      ],
+      [
+       "POSITION",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "MOVE THROUGH ",
+       "#7dff9a"
+      ],
+      [
+       "THE MIDDLE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "AS A ",
+       "#7dff9a"
+      ],
+      [
+       "PAIR",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 2.6,
+    "text": "NET WON",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.8,
+  "lines": [
+   {
+    "parts": [
+     [
+      "DO NOT STOP ",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "IN THE ",
+      "#fff"
+     ],
+     [
+      "MIDDLE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "TAG THE PARTNER WHO LIVES THERE",
+      "#fff"
+     ]
+    ],
+    "y": 1170,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   1.9,
+   "thud"
+  ],
+  [
+   3.2,
+   "pop"
+  ],
+  [
+   4.1,
+   "thud"
+  ],
+  [
+   6.4,
+   "ding"
+  ],
+  [
+   9.6,
+   "whoosh"
+  ],
+  [
+   10.0,
+   "chime"
+  ],
+  [
+   12.2,
+   "thud"
+  ],
+  [
+   12.4,
+   "ding"
+  ],
+  [
+   14.8,
+   "whoosh"
+  ]
+ ]
+}
