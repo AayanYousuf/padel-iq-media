@@ -67,6 +67,61 @@
    "hook": "Hit it harder to win the point?",
    "format": "myth",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-08",
+   "id": "serve-then-move",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "after the serve: move to the net and split step",
+   "slot": "08:00",
+   "source": "LTA Padel; Padel Browser; The Padel School",
+   "hook": "You served. Now what?",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-08",
+   "id": "deep-before-winner",
+   "look": "1 3D rally (music only, driven)",
+   "topic": "volley depth before the winner",
+   "slot": "10:30",
+   "source": "Padel Browser; The Padel School; HEAD",
+   "hook": "Stop forcing the winner",
+   "format": "rally",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-08",
+   "id": "rob-deep-lob",
+   "look": "6 top-down comic (music only, bright)",
+   "topic": "deep lob: let it come off the back glass (ROB REPORT #2)",
+   "slot": "13:00",
+   "source": "The Padel School; LTA Padel",
+   "hook": "Deep lob over Rob. Smash or wait?",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-08",
+   "id": "next-one",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "what to say after a partner misses",
+   "slot": "16:00",
+   "source": "Padel Browser; Padel Rules",
+   "hook": "What should Tom say?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-08",
+   "id": "return-drive-or-lob",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "return of serve: drive or lob",
+   "slot": "19:00",
+   "source": "Padel Browser; The Padel School",
+   "hook": "They serve and rush in. Drive or lob?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }
