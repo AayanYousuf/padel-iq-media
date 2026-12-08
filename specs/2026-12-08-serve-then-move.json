@@ -1,0 +1,776 @@
+{
+ "id": "serve-then-move",
+ "engine": "engine.html",
+ "format": "explainer",
+ "duration": 15.8,
+ "fps": 30,
+ "music": "bright",
+ "seed": 61,
+ "source": "LTA Padel (How to serve in padel: the serve sets you up to get to the net); Padel Browser (how to serve: move forward with your partner, serve, split step, advance); The Padel School (The Padel Serve: finish the swing, then head to the net)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7,
+      17.5
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3,
+      11.8
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      2.4,
+      2.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.3,
+      4
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7,
+    17.2,
+    0.8,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 2.5,
+   "t1": 4.25,
+   "tag": {
+    "text": "THE MISTAKE",
+    "color": "#ff4d4d",
+    "w": 340
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7,
+       17.5
+      ],
+      [
+       2,
+       7,
+       17.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       2.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.3,
+       4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7,
+     17.2,
+     0.8,
+     1.6
+    ],
+    [
+     0.6,
+     2.8,
+     6.2,
+     0.1,
+     0.7
+    ],
+    [
+     1.0,
+     2.4,
+     2.9,
+     0.8,
+     1.0
+    ],
+    [
+     1.7,
+     6.6,
+     15.8,
+     0.1,
+     0.3
+    ],
+    [
+     2,
+     7,
+     17.0,
+     0.4,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 1.75,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "WATCHING",
+     "color": "#ff4d4d",
+     "w": 300,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.0,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.2
+    }
+   ]
+  },
+  {
+   "t0": 4.25,
+   "t1": 12.6,
+   "tag": {
+    "text": "THE FIX",
+    "color": "#7dff9a",
+    "w": 270
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7,
+       17.5
+      ],
+      [
+       1.15,
+       7,
+       17.5
+      ],
+      [
+       1.4,
+       6.9,
+       17.1
+      ],
+      [
+       2.9,
+       6.7,
+       13.4
+      ],
+      [
+       4.2,
+       6.7,
+       13.4
+      ],
+      [
+       5.1,
+       6.5,
+       11.9
+      ],
+      [
+       8.4,
+       6.5,
+       11.9
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3,
+       11.8
+      ],
+      [
+       8.4,
+       3.2,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       2.4,
+       2.6
+      ],
+      [
+       3.0,
+       2.4,
+       2.6
+      ],
+      [
+       8.4,
+       2.8,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.3,
+       4
+      ],
+      [
+       8.4,
+       7,
+       3.2
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7,
+     17.2,
+     0.8,
+     0
+    ],
+    [
+     1.1,
+     7,
+     17.2,
+     0.8,
+     1.7
+    ],
+    [
+     2.2,
+     2.8,
+     6.2,
+     0.1,
+     0.8
+    ],
+    [
+     3.15,
+     2.4,
+     2.9,
+     0.8,
+     0
+    ],
+    [
+     3.2,
+     2.4,
+     2.9,
+     0.8,
+     1.5
+    ],
+    [
+     5.15,
+     6.4,
+     11.6,
+     1.2,
+     0
+    ],
+    [
+     5.25,
+     6.4,
+     11.6,
+     1.2,
+     0.5
+    ],
+    [
+     6.35,
+     3.0,
+     1.4,
+     0.2,
+     0.5
+    ],
+    [
+     7.2,
+     2.8,
+     0.6,
+     0.5,
+     0
+    ],
+    [
+     8.4,
+     2.8,
+     0.9,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.5,
+     "t1": 1.5,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "SERVE",
+     "color": "#d6f23a",
+     "w": 260,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 1.6,
+     "t1": 2.8,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "GO FORWARD",
+     "color": "#7dff9a",
+     "w": 340,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 2.85,
+     "t1": 4.2,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "SPLIT STEP",
+     "color": "#d6f23a",
+     "w": 330,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 5.1,
+     "t1": 6.4,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "VOLLEY",
+     "color": "#7dff9a",
+     "w": 280,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "zones": [
+    {
+     "t0": 1.4,
+     "t1": 8.4,
+     "pts": [
+      [
+       0.4,
+       10.2
+      ],
+      [
+       9.6,
+       10.2
+      ],
+      [
+       9.6,
+       13.2
+      ],
+      [
+       0.4,
+       13.2
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 5.6,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 6.2,
+    "text": "NET IS YOURS",
+    "color": "#7dff9a",
+    "y": 660,
+    "size": 130
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.45,
+   "parts": [
+    [
+     "YOU SERVED.",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 140
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.45,
+   "parts": [
+    [
+     "NOW ",
+     "#fff"
+    ],
+    [
+     "WHAT?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 750,
+   "size": 150
+  }
+ ],
+ "end": {
+  "t0": 12.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SERVE. ",
+      "#fff"
+     ],
+     [
+      "GO.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 890,
+    "size": 125
+   },
+   {
+    "parts": [
+     [
+      "SPLIT STEP.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1030,
+    "size": 115
+   },
+   {
+    "parts": [
+     [
+      "FORWARD TOGETHER, EVERY SERVE",
+      "#fff"
+     ]
+    ],
+    "y": 1180,
+    "size": 46
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1260,
+    "size": 40
+   }
+  ]
+ },
+ "voice": [
+  [
+   0.2,
+   "You've served. Now what?"
+  ],
+  [
+   2.7,
+   "Don't stay back and watch it."
+  ],
+  [
+   4.3,
+   "Finish the swing, then move forward with your partner."
+  ],
+  [
+   7.0,
+   "Stop with a split step as they hit."
+  ],
+  [
+   9.4,
+   "Now you volley, and they defend."
+  ],
+  [
+   12.8,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.46,
+   "words": [
+    "YOU'VE",
+    "SERVED"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 1.46,
+   "t1": 2.36,
+   "words": [
+    "NOW",
+    "WHAT?"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 2.7,
+   "t1": 3.37,
+   "words": [
+    "DON'T",
+    "STAY",
+    "BACK"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 3.37,
+   "t1": 3.92,
+   "words": [
+    "AND",
+    "WATCH",
+    "IT"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 4.3,
+   "t1": 5.04,
+   "words": [
+    "FINISH",
+    "THE",
+    "SWING"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 5.04,
+   "t1": 5.82,
+   "words": [
+    "THEN",
+    "MOVE",
+    "FORWARD"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 5.82,
+   "t1": 6.6,
+   "words": [
+    "WITH",
+    "YOUR",
+    "PARTNER"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.54,
+   "words": [
+    "STOP",
+    "WITH",
+    "A"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 7.54,
+   "t1": 8.17,
+   "words": [
+    "SPLIT",
+    "STEP",
+    "AS"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 8.17,
+   "t1": 8.58,
+   "words": [
+    "THEY",
+    "HIT"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 9.4,
+   "t1": 10.18,
+   "words": [
+    "NOW",
+    "YOU",
+    "VOLLEY"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 10.18,
+   "t1": 11.01,
+   "words": [
+    "AND",
+    "THEY",
+    "DEFEND"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 12.8,
+   "t1": 13.37,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 13.37,
+   "t1": 13.93,
+   "words": [
+    "YOUR",
+    "PARTNER"
+   ],
+   "size": 66,
+   "y": 1300
+  }
+ ],
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   2.6,
+   "thud"
+  ],
+  [
+   3.5,
+   "pop"
+  ],
+  [
+   4.25,
+   "whoosh"
+  ],
+  [
+   5.35,
+   "thud"
+  ],
+  [
+   7.4,
+   "thud"
+  ],
+  [
+   7.1,
+   "tick"
+  ],
+  [
+   9.4,
+   "thud"
+  ],
+  [
+   10.5,
+   "ding"
+  ],
+  [
+   12.6,
+   "whoosh"
+  ]
+ ]
+}

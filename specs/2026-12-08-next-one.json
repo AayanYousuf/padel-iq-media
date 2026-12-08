@@ -1,0 +1,989 @@
+{
+ "id": "next-one",
+ "engine": "engine.html",
+ "format": "story-narrated",
+ "duration": 18.0,
+ "fps": 30,
+ "music": "chill",
+ "seed": 71,
+ "source": "Padel Browser (padel mental game guide: after a partner miss say little and fast, \"Next one\", racket tap; correcting is the damaging habit); Padel Rules (partner communication: \"No worries, next one\", never criticise mid match, discuss errors between games)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      12
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      12
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.5,
+      7.5
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.5,
+      7.5
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.5,
+    7.8,
+    1,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.45,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       12
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       7.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       7.5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.5,
+     7.8,
+     1,
+     0
+    ],
+    [
+     0.5,
+     6.5,
+     7.8,
+     1,
+     1.2
+    ],
+    [
+     1.5,
+     3.6,
+     11.8,
+     1.3,
+     0
+    ],
+    [
+     1.6,
+     3.6,
+     11.8,
+     1.3,
+     0
+    ],
+    [
+     2.2,
+     4.0,
+     10.05,
+     0.5,
+     0
+    ],
+    [
+     2.7,
+     4.0,
+     10.5,
+     0.1,
+     0.2
+    ],
+    [
+     4,
+     4.0,
+     10.7,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 3.2,
+     "t1": 3.45,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 3.2,
+     "t1": 3.45,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.3,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.2
+    }
+   ]
+  },
+  {
+   "t0": 3.45,
+   "t1": 8.85,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12
+      ],
+      [
+       2.1,
+       3.2,
+       12
+      ],
+      [
+       3.9,
+       3.0,
+       15.4
+      ],
+      [
+       6,
+       3.0,
+       15.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       12
+      ],
+      [
+       0.9,
+       6.0,
+       12.2
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       7.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       7.5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     10.7,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.0,
+     "at": "n2",
+     "dz": 3.4,
+     "dy": -10,
+     "text": "A: \"KNEES!\"",
+     "color": "#ff4d4d",
+     "w": 340,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 0.1,
+     "t1": 2.0,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 2.1,
+     "t1": 5.4,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "SCARED",
+     "color": "#ff4d4d",
+     "w": 260,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 2.1,
+     "t1": 5.4,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "zones": [
+    {
+     "t0": 2.2,
+     "t1": 5.4,
+     "pts": [
+      [
+       0.3,
+       10.2
+      ],
+      [
+       5,
+       10.2
+      ],
+      [
+       5,
+       13.2
+      ],
+      [
+       0.3,
+       13.2
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "stamp": {
+    "t": 3.4,
+    "text": "NET GIVEN UP",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 125
+   }
+  },
+  {
+   "t0": 8.85,
+   "t1": 13.15,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       15.4
+      ],
+      [
+       1.4,
+       4.6,
+       12.8
+      ],
+      [
+       2.8,
+       4.6,
+       12.8
+      ],
+      [
+       3.8,
+       3.2,
+       12
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.0,
+       12.2
+      ],
+      [
+       1.4,
+       5.7,
+       12.8
+      ],
+      [
+       2.8,
+       5.7,
+       12.8
+      ],
+      [
+       3.8,
+       6.8,
+       12
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       7.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       7.5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     10.7,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 2.9,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "B: \"NEXT ONE\"",
+     "color": "#7dff9a",
+     "w": 370,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.6
+    }
+   ],
+   "stamp": {
+    "t": 2.4,
+    "text": "RESET",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 160
+   }
+  },
+  {
+   "t0": 13.15,
+   "t1": 15.3,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       12
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       7.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       7.5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.5,
+     7.8,
+     1,
+     1.2
+    ],
+    [
+     0.8,
+     3.5,
+     11.8,
+     1.2,
+     0
+    ],
+    [
+     0.9,
+     3.5,
+     11.8,
+     1.2,
+     0.5
+    ],
+    [
+     1.7,
+     7.8,
+     1.8,
+     0.2,
+     0.4
+    ],
+    [
+     2.2,
+     8,
+     1.2,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0,
+     "t1": 2.15,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 0,
+     "t1": 2.15,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0,
+     "t1": 2.15,
+     "pts": [
+      [
+       0.3,
+       10.2
+      ],
+      [
+       9.7,
+       10.2
+      ],
+      [
+       9.7,
+       13.2
+      ],
+      [
+       0.3,
+       13.2
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.0,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.2
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.2,
+   "parts": [
+    [
+     "WHAT SHOULD",
+     "#fff"
+    ]
+   ],
+   "y": 575,
+   "size": 112
+  },
+  {
+   "t0": 0.15,
+   "t1": 3.2,
+   "parts": [
+    [
+     "TOM ",
+     "#d6f23a"
+    ],
+    [
+     "SAY?",
+     "#fff"
+    ]
+   ],
+   "y": 700,
+   "size": 128
+  }
+ ],
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 13.15,
+   "title": "30-30: EASY VOLLEY MISSED",
+   "sub": "TOM AND PRIYA, CLUB MATCH",
+   "color": "#d6f23a",
+   "y": 420
+  },
+  {
+   "t0": 13.15,
+   "t1": 15.3,
+   "title": "ADVICE? BETWEEN GAMES",
+   "sub": "NOT BETWEEN POINTS",
+   "color": "#7dff9a",
+   "y": 420
+  }
+ ],
+ "end": {
+  "t0": 15.35,
+  "lines": [
+   {
+    "parts": [
+     [
+      "TWO WORDS:",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "\"NEXT ONE.\"",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1020,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "WHICH PARTNER ARE YOU?",
+      "#fff"
+     ]
+    ],
+    "y": 1180,
+    "size": 56
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOURS",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1265,
+    "size": 40
+   }
+  ]
+ },
+ "voice": [
+  [
+   0.2,
+   "Priya misses an easy volley. What should Tom say?"
+  ],
+  [
+   3.5,
+   "A, bend your knees next time."
+  ],
+  [
+   5.55,
+   "Her shoulders drop. Now she's playing scared."
+  ],
+  [
+   8.9,
+   "B. Next one. Tap rackets. Move on."
+  ],
+  [
+   13.2,
+   "Keep the advice for between games."
+  ],
+  [
+   15.45,
+   "So, which partner are you?"
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.2,
+   "words": [
+    "PRIYA",
+    "MISSES",
+    "AN"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 1.2,
+   "t1": 2.25,
+   "words": [
+    "EASY",
+    "VOLLEY",
+    "WHAT"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 2.25,
+   "t1": 3.25,
+   "words": [
+    "SHOULD",
+    "TOM",
+    "SAY?"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 3.5,
+   "t1": 4.28,
+   "words": [
+    "A",
+    "BEND",
+    "YOUR"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 4.28,
+   "t1": 5.32,
+   "words": [
+    "KNEES",
+    "NEXT",
+    "TIME"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 5.55,
+   "t1": 6.88,
+   "words": [
+    "HER",
+    "SHOULDERS",
+    "DROP"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 6.88,
+   "t1": 7.57,
+   "words": [
+    "NOW",
+    "SHE'S"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 7.57,
+   "t1": 8.62,
+   "words": [
+    "PLAYING",
+    "SCARED"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 8.9,
+   "t1": 10.32,
+   "words": [
+    "B",
+    "NEXT",
+    "ONE"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 10.32,
+   "t1": 11.88,
+   "words": [
+    "TAP",
+    "RACKETS"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 11.88,
+   "t1": 12.91,
+   "words": [
+    "MOVE",
+    "ON"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 13.2,
+   "t1": 14.0,
+   "words": [
+    "KEEP",
+    "THE",
+    "ADVICE"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 14.0,
+   "t1": 14.9,
+   "words": [
+    "FOR",
+    "BETWEEN",
+    "GAMES"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 15.45,
+   "t1": 16.31,
+   "words": [
+    "SO",
+    "WHICH",
+    "PARTNER"
+   ],
+   "size": 66,
+   "y": 1300
+  },
+  {
+   "t0": 16.31,
+   "t1": 16.77,
+   "words": [
+    "ARE",
+    "YOU?"
+   ],
+   "size": 66,
+   "y": 1300
+  }
+ ],
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   2.2,
+   "thud"
+  ],
+  [
+   3.5,
+   "pop"
+  ],
+  [
+   6.85,
+   "thud"
+  ],
+  [
+   8.85,
+   "whoosh"
+  ],
+  [
+   10.9,
+   "tick"
+  ],
+  [
+   11.25,
+   "chime"
+  ],
+  [
+   13.15,
+   "whoosh"
+  ],
+  [
+   14.0,
+   "thud"
+  ],
+  [
+   15.35,
+   "whoosh"
+  ]
+ ]
+}
