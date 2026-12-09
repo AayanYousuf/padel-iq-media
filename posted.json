@@ -128,48 +128,48 @@
    "id": "serve-targets",
    "look": "4 looks: 7 top-down tactics board (voiced, driven)",
    "topic": "serve placement: deep, middle line, body or glass, then the net",
-   "slot": "08:00",
+   "slot": "10:30",
    "source": "LTA Padel; Padel Rules",
    "hook": "Where do you serve?",
    "format": "board",
-   "scheduled": false,
-   "note": "Buffer upload_asset refused twice: connector needs extra permissions (reconnect). Captions in pending/2026-12-09-captions.json"
+   "scheduled": true,
+   "note": "Scheduled after Buffer reconnect at 08:46 UK (08:00 slot missed, day shifted to 10:30, 13:00, 16:00, 19:00, 21:30)"
   },
   {
    "date": "2026-12-09",
    "id": "aim-between-them",
    "look": "5 meme POV (music only, bright)",
    "topic": "down the middle: when in doubt aim between the opponents",
-   "slot": "10:30",
+   "slot": "13:00",
    "source": "LTA Padel; Padel Rules",
    "hook": "POV: they both go for it",
    "format": "meme",
-   "scheduled": false,
-   "note": "Buffer upload_asset refused twice: connector needs extra permissions (reconnect). Captions in pending/2026-12-09-captions.json"
+   "scheduled": true,
+   "note": "Scheduled after Buffer reconnect at 08:46 UK (08:00 slot missed, day shifted to 10:30, 13:00, 16:00, 19:00, 21:30)"
   },
   {
    "date": "2026-12-09",
    "id": "back-is-safe",
    "look": "3 myth versus fact (voiced, chill)",
    "topic": "staying at the back is not safe: earn the net with a deep lob and move up together",
-   "slot": "13:00",
+   "slot": "16:00",
    "source": "LTA Padel; The Padel School; Padel Browser",
    "hook": "Stay back to play it safe?",
    "format": "myth",
-   "scheduled": false,
-   "note": "Buffer upload_asset refused twice: connector needs extra permissions (reconnect). Captions in pending/2026-12-09-captions.json"
+   "scheduled": true,
+   "note": "Scheduled after Buffer reconnect at 08:46 UK (08:00 slot missed, day shifted to 10:30, 13:00, 16:00, 19:00, 21:30)"
   },
   {
    "date": "2026-12-09",
    "id": "short-ball-height",
    "look": "1 3D rally (music only, driven)",
    "topic": "short ball: attack above net height, reset at their feet below it",
-   "slot": "16:00",
+   "slot": "21:30",
    "source": "Padel Rules; Babolat",
    "hook": "Short ball. Attack or reset?",
    "format": "rally",
-   "scheduled": false,
-   "note": "Buffer upload_asset refused twice: connector needs extra permissions (reconnect). Captions in pending/2026-12-09-captions.json"
+   "scheduled": true,
+   "note": "Scheduled after Buffer reconnect at 08:46 UK (08:00 slot missed, day shifted to 10:30, 13:00, 16:00, 19:00, 21:30)"
   },
   {
    "date": "2026-12-09",
@@ -180,8 +180,8 @@
    "source": "Padel Browser; On; LTA Padel",
    "hook": "Who takes the golden point?",
    "format": "story-narrated",
-   "scheduled": false,
-   "note": "Buffer upload_asset refused twice: connector needs extra permissions (reconnect). Captions in pending/2026-12-09-captions.json"
+   "scheduled": true,
+   "note": "Scheduled after Buffer reconnect at 08:46 UK (08:00 slot missed, day shifted to 10:30, 13:00, 16:00, 19:00, 21:30)"
   }
  ]
 }
