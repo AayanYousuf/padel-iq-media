@@ -1,0 +1,731 @@
+{
+ "id": "back-is-safe",
+ "format": "myth",
+ "duration": 15.2,
+ "fps": 30,
+ "music": "chill",
+ "seed": 63,
+ "source": "LTA Padel (padel match tactics: at the back you are defensive with fewer options, at the net you have a broader range of options) and The Padel School (moving as a pair: getting to the net and staying there is a major objective, at the net you are in control, and both players move together) and Padel Browser (the net must be earned by moving up behind a deep lob, a chiquita or a heavy deep drive, as a pair)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.5,
+      17.6
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.5,
+      17.4
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.5,
+      8.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.5,
+      8.4
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.5,
+    8.4,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.65,
+   "parts": [
+    [
+     "STAY BACK",
+     "#fff"
+    ]
+   ],
+   "y": 620,
+   "size": 150
+  },
+  {
+   "t0": 0.25,
+   "t1": 1.65,
+   "parts": [
+    [
+     "TO PLAY SAFE?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 780,
+   "size": 120
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 1.7,
+   "t1": 7.3,
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 250
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       17.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.5,
+       17.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       8.4
+      ],
+      [
+       0.3,
+       3.5,
+       8.4
+      ],
+      [
+       0.6,
+       4.0,
+       8.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       8.4
+      ],
+      [
+       2.0,
+       6.5,
+       8.4
+      ],
+      [
+       2.5,
+       6.4,
+       8.2
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     8.4,
+     1.1,
+     0
+    ],
+    [
+     0.4,
+     3.5,
+     8.4,
+     1.1,
+     0.3
+    ],
+    [
+     1.3,
+     3.6,
+     17.2,
+     0.1,
+     0
+    ],
+    [
+     1.4,
+     3.6,
+     17.2,
+     0.1,
+     0.9
+    ],
+    [
+     2.6,
+     6.4,
+     8.6,
+     1.0,
+     0
+    ],
+    [
+     2.7,
+     6.4,
+     8.6,
+     1.0,
+     0.3
+    ],
+    [
+     3.5,
+     5.0,
+     18.6,
+     0.1,
+     0
+    ],
+    [
+     6,
+     5.0,
+     19.4,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.4,
+     "t1": 5.2,
+     "pts": [
+      [
+       0.3,
+       6.8
+      ],
+      [
+       9.7,
+       6.8
+      ],
+      [
+       9.7,
+       9.8
+      ],
+      [
+       0.3,
+       9.8
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.2,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.2,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.2,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "BOTH AT THE ",
+       "#ff4d4d"
+      ],
+      [
+       "BACK",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "THEY HOLD ",
+       "#ff4d4d"
+      ],
+      [
+       "THE NET",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "YOU ARE ",
+       "#ff4d4d"
+      ],
+      [
+       "DEFENDING",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.0,
+    "text": "BACK FOOT",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 140
+   }
+  },
+  {
+   "t0": 7.35,
+   "t1": 12.3,
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 250
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       17.6
+      ],
+      [
+       1.0,
+       3.5,
+       17.6
+      ],
+      [
+       3.0,
+       3.4,
+       11.8
+      ],
+      [
+       6,
+       3.4,
+       11.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.5,
+       17.4
+      ],
+      [
+       1.0,
+       6.5,
+       17.4
+      ],
+      [
+       3.0,
+       6.6,
+       11.8
+      ],
+      [
+       6,
+       6.6,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.5,
+       8.4
+      ],
+      [
+       0.8,
+       3.5,
+       8.4
+      ],
+      [
+       2.4,
+       3.0,
+       1.8
+      ],
+      [
+       6,
+       3.0,
+       1.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.5,
+       8.4
+      ],
+      [
+       0.8,
+       6.5,
+       8.4
+      ],
+      [
+       2.4,
+       7.0,
+       1.8
+      ],
+      [
+       6,
+       7.0,
+       1.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     3.5,
+     17.6,
+     1.0,
+     4.0
+    ],
+    [
+     2.0,
+     5.0,
+     1.0,
+     0.1,
+     0
+    ],
+    [
+     2.1,
+     5.0,
+     1.0,
+     0.1,
+     0.5
+    ],
+    [
+     3.0,
+     5.0,
+     0.6,
+     0.5,
+     0
+    ],
+    [
+     6,
+     5.0,
+     0.6,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.8,
+     "t1": 4.8,
+     "pts": [
+      [
+       0.3,
+       10.4
+      ],
+      [
+       9.7,
+       10.4
+      ],
+      [
+       9.7,
+       13.6
+      ],
+      [
+       0.3,
+       13.6
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 4.8,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 4.8,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.1,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.2
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "DEEP LOB ",
+       "#7dff9a"
+      ],
+      [
+       "FIRST",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "MOVE UP ",
+       "#7dff9a"
+      ],
+      [
+       "TOGETHER",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "NOW YOU ",
+       "#7dff9a"
+      ],
+      [
+       "CONTROL THE POINT",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.2,
+    "text": "NET WON",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 140
+   }
+  }
+ ],
+ "end": {
+  "t0": 12.3,
+  "lines": [
+   {
+    "parts": [
+     [
+      "EARN THE NET.",
+      "#fff"
+     ]
+    ],
+    "y": 900,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "MOVE UP ",
+      "#fff"
+     ],
+     [
+      "TOGETHER.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1030,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "DEEP LOB FIRST, THEN GO AS A PAIR",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1190,
+    "size": 38
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   1.7,
+   "pop"
+  ],
+  [
+   1.9,
+   "thud"
+  ],
+  [
+   3.0,
+   "thud"
+  ],
+  [
+   4.5,
+   "thud"
+  ],
+  [
+   7.35,
+   "whoosh"
+  ],
+  [
+   7.8,
+   "pop"
+  ],
+  [
+   9.4,
+   "thud"
+  ],
+  [
+   10.4,
+   "chime"
+  ],
+  [
+   12.3,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stay at the back to play it safe?"
+  ],
+  [
+   1.75,
+   "The myth: the back is safe."
+  ],
+  [
+   3.5,
+   "At the back you are defending. They control the point from the net."
+  ],
+  [
+   7.4,
+   "The fact: earn the net. Hit a deep lob, then move up together."
+  ],
+  [
+   12.6,
+   "Send this to your partner."
+  ]
+ ]
+}

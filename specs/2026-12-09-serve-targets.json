@@ -1,0 +1,457 @@
+{
+ "id": "serve-targets",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 17.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 41,
+ "source": "LTA Padel (serve: land it deep in the opponent's diagonal service box, the side glass is effective at all levels, then move to a net spot covering your side and the middle) and Padel Rules (serve strategy: aim deep at the middle line T, the body or the deep side glass; the middle line is the default and least risky target because it removes the cross court angle)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     6.9,
+     19.0
+    ],
+    [
+     11.3,
+     6.9,
+     19.0
+    ],
+    [
+     13.1,
+     6.4,
+     11.6
+    ],
+    [
+     30,
+     6.4,
+     11.6
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.4,
+     11.6
+    ],
+    [
+     30,
+     3.4,
+     11.6
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     2.6,
+     1.5
+    ],
+    [
+     30,
+     2.6,
+     1.5
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     8.2
+    ],
+    [
+     30,
+     7.0,
+     8.2
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   6.9,
+   19.0,
+   1.0,
+   0
+  ],
+  [
+   1.7,
+   6.9,
+   19.0,
+   1.0,
+   0
+  ],
+  [
+   1.8,
+   6.9,
+   19.0,
+   1.0,
+   2.0
+  ],
+  [
+   3.5,
+   4.4,
+   3.9,
+   0.1,
+   0
+  ],
+  [
+   3.6,
+   4.4,
+   3.9,
+   0.1,
+   0.7
+  ],
+  [
+   4.4,
+   3.3,
+   1.9,
+   0.5,
+   0
+  ],
+  [
+   40,
+   3.3,
+   1.9,
+   0.1,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 1.5,
+   "t1": 13.6,
+   "text": "THE SERVE",
+   "color": "lime",
+   "w": 330
+  }
+ ],
+ "paths": [
+  {
+   "t0": 1.8,
+   "t1": 3.5,
+   "t2": 12.0,
+   "pts": [
+    [
+     6.9,
+     19.0
+    ],
+    [
+     5.8,
+     11.0
+    ],
+    [
+     4.4,
+     3.9
+    ]
+   ],
+   "color": "sky"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 2.2,
+   "t1": 4.1,
+   "pts": [
+    [
+     0.3,
+     3.15
+    ],
+    [
+     4.9,
+     3.15
+    ],
+    [
+     4.9,
+     5.8
+    ],
+    [
+     0.3,
+     5.8
+    ]
+   ],
+   "color": "good"
+  },
+  {
+   "t0": 4.3,
+   "t1": 11.0,
+   "pts": [
+    [
+     4.55,
+     3.15
+    ],
+    [
+     5.45,
+     3.15
+    ],
+    [
+     5.45,
+     6.8
+    ],
+    [
+     4.55,
+     6.8
+    ]
+   ],
+   "color": "good",
+   "label": "MIDDLE LINE"
+  },
+  {
+   "t0": 5.2,
+   "t1": 11.0,
+   "pts": [
+    [
+     1.4,
+     0.5
+    ],
+    [
+     3.8,
+     0.5
+    ],
+    [
+     3.8,
+     2.6
+    ],
+    [
+     1.4,
+     2.6
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 6.0,
+   "t1": 11.0,
+   "pts": [
+    [
+     0.05,
+     3.15
+    ],
+    [
+     0.9,
+     3.15
+    ],
+    [
+     0.9,
+     7.0
+    ],
+    [
+     0.05,
+     7.0
+    ]
+   ],
+   "color": "warn",
+   "label": "GLASS"
+  }
+ ],
+ "cones": [],
+ "marks": [
+  {
+   "t": 12.6,
+   "t1": 13.6,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.0,
+   "t1": 13.6,
+   "at": [
+    5,
+    14.4
+   ],
+   "text": "#1 DEEP IN THEIR BOX",
+   "color": "good",
+   "w": 540
+  },
+  {
+   "t0": 4.3,
+   "t1": 13.6,
+   "at": [
+    5,
+    16.0
+   ],
+   "text": "#2 MIDDLE, BODY OR GLASS",
+   "color": "good",
+   "w": 600
+  },
+  {
+   "t0": 11.4,
+   "t1": 13.6,
+   "at": [
+    5,
+    17.6
+   ],
+   "text": "#3 THEN UP TO THE NET",
+   "color": "good",
+   "w": 560
+  }
+ ],
+ "flashes": [],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.5,
+   "parts": [
+    [
+     "WHERE DO YOU",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 140
+  },
+  {
+   "t0": 0.2,
+   "t1": 1.5,
+   "parts": [
+    [
+     "SERVE",
+     "#d6f23a"
+    ],
+    [
+     "?",
+     "#fff"
+    ]
+   ],
+   "y": 790,
+   "size": 150
+  }
+ ],
+ "end": {
+  "t0": 13.8,
+  "lines": [
+   {
+    "parts": [
+     [
+      "DEEP. MIDDLE.",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "THEN THE ",
+      "#fff"
+     ],
+     [
+      "NET.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1170,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   1.8,
+   "whoosh"
+  ],
+  [
+   3.5,
+   "thud"
+  ],
+  [
+   2.0,
+   "pop"
+  ],
+  [
+   4.3,
+   "pop"
+  ],
+  [
+   5.2,
+   "tick"
+  ],
+  [
+   6.0,
+   "tick"
+  ],
+  [
+   7.2,
+   "chime"
+  ],
+  [
+   11.4,
+   "whoosh"
+  ],
+  [
+   12.6,
+   "ding"
+  ],
+  [
+   13.8,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Where should you serve?"
+  ],
+  [
+   1.6,
+   "Deep, into their diagonal box."
+  ],
+  [
+   4.0,
+   "Aim at the middle line, the body, or the side glass."
+  ],
+  [
+   7.2,
+   "The middle line is the default. It takes away their angle."
+  ],
+  [
+   11.4,
+   "Then move up to the net, and cover the middle."
+  ],
+  [
+   14.0,
+   "Send this to your partner."
+  ]
+ ]
+}

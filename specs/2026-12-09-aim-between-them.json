@@ -1,0 +1,720 @@
+{
+ "id": "aim-between-them",
+ "format": "meme",
+ "duration": 17.0,
+ "fps": 30,
+ "music": "bright",
+ "seed": 52,
+ "source": "LTA Padel (padel match tactics: hitting down the middle is safe and confuses opponents because they both go for the ball, and it forces them to return down the middle too) and Padel Rules (doubles tactics: when in doubt aim between the two opponents, fewer angles back and doubt over who takes the ball)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.4,
+      17.8
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.6,
+      15.0
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.0,
+      8.2
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      8.2
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.4,
+    17.8,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 600,
+   "size": 150
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.4,
+   "parts": [
+    [
+     "THEY BOTH GO FOR IT",
+     "#fff"
+    ]
+   ],
+   "y": 770,
+   "size": 90
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.3,
+   "t1": 8.9,
+   "tag": {
+    "text": "WHEN IN DOUBT",
+    "color": "#7dff9a",
+    "w": 440
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.4,
+       17.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.6,
+       15.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       8.2
+      ],
+      [
+       1.3,
+       3.0,
+       8.2
+      ],
+      [
+       2.0,
+       4.3,
+       8.1
+      ],
+      [
+       6,
+       4.3,
+       8.1
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       8.2
+      ],
+      [
+       1.3,
+       7.0,
+       8.2
+      ],
+      [
+       2.0,
+       5.7,
+       8.1
+      ],
+      [
+       6,
+       5.7,
+       8.1
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.4,
+     17.8,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.4,
+     17.8,
+     1.0,
+     0.9
+    ],
+    [
+     1.9,
+     5.0,
+     8.6,
+     0.1,
+     0
+    ],
+    [
+     2.0,
+     5.0,
+     8.6,
+     0.1,
+     0.5
+    ],
+    [
+     3.1,
+     5.0,
+     1.2,
+     0.4,
+     0
+    ],
+    [
+     6,
+     5.0,
+     0.6,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 5.5,
+     "pts": [
+      [
+       4.0,
+       0.3
+      ],
+      [
+       6.0,
+       0.3
+      ],
+      [
+       6.0,
+       9.6
+      ],
+      [
+       4.0,
+       9.6
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.4,
+     "at": "f1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "YOURS?",
+     "color": "#d6f23a",
+     "w": 200,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.4,
+     "at": "f2",
+     "dz": 3.8,
+     "dy": -10,
+     "text": "MINE?",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "texts": [
+    {
+     "t0": 0.2,
+     "t1": 1.8,
+     "parts": [
+      [
+       "YOU: ",
+       "#d6f23a"
+      ],
+      [
+       "AIM BETWEEN THEM",
+       "#fff"
+      ]
+     ],
+     "y": 470,
+     "size": 64
+    },
+    {
+     "t0": 0.9,
+     "t1": 2.4,
+     "parts": [
+      [
+       "THEM: ",
+       "#d6f23a"
+      ],
+      [
+       "\"YOURS!\" \"MINE!\"",
+       "#fff"
+      ]
+     ],
+     "y": 570,
+     "size": 64
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "AIM BETWEEN ",
+       "#7dff9a"
+      ],
+      [
+       "THEM",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "FEWER ANGLES ",
+       "#7dff9a"
+      ],
+      [
+       "BACK",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "NOBODY KNOWS ",
+       "#7dff9a"
+      ],
+      [
+       "WHOSE BALL",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.3,
+    "text": "WHOSE BALL?",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 130
+   }
+  },
+  {
+   "t0": 8.9,
+   "t1": 14.4,
+   "tag": {
+    "text": "CONTROL",
+    "color": "#7dff9a",
+    "w": 300
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.4,
+       17.8
+      ],
+      [
+       0.4,
+       3.4,
+       17.8
+      ],
+      [
+       1.6,
+       3.9,
+       15.4
+      ],
+      [
+       6,
+       3.9,
+       15.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.6,
+       15.0
+      ],
+      [
+       0.4,
+       6.6,
+       15.0
+      ],
+      [
+       1.6,
+       5.8,
+       13.6
+      ],
+      [
+       6,
+       5.8,
+       13.6
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       4.3,
+       8.1
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       5.7,
+       8.1
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.3,
+     8.1,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     4.3,
+     8.1,
+     1.0,
+     0.7
+    ],
+    [
+     1.8,
+     5.0,
+     14.6,
+     0.3,
+     0
+    ],
+    [
+     1.9,
+     5.0,
+     14.6,
+     0.3,
+     0.3
+    ],
+    [
+     3.0,
+     5.0,
+     17.8,
+     0.1,
+     0
+    ],
+    [
+     6,
+     5.0,
+     19.0,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.0,
+     "t1": 4.8,
+     "pts": [
+      [
+       4.0,
+       11.0
+      ],
+      [
+       6.0,
+       11.0
+      ],
+      [
+       6.0,
+       17.0
+      ],
+      [
+       4.0,
+       17.0
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 66,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 66,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.5,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.4
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "THEY REPLY ",
+       "#7dff9a"
+      ],
+      [
+       "DOWN THE MIDDLE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "YOU KNOW WHERE ",
+       "#7dff9a"
+      ],
+      [
+       "IT IS GOING",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.7,
+     "parts": [
+      [
+       "YOU CONTROL ",
+       "#7dff9a"
+      ],
+      [
+       "WHERE THEY HIT",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 2.6,
+    "text": "CONTROL",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 140
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "WHEN IN DOUBT,",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "AIM ",
+      "#fff"
+     ],
+     [
+      "BETWEEN THEM.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ONE WHO CALLS \"YOURS\"",
+      "#fff"
+     ]
+    ],
+    "y": 1170,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   1.9,
+   "thud"
+  ],
+  [
+   3.0,
+   "pop"
+  ],
+  [
+   3.4,
+   "ding"
+  ],
+  [
+   8.9,
+   "whoosh"
+  ],
+  [
+   10.0,
+   "thud"
+  ],
+  [
+   11.9,
+   "thud"
+  ],
+  [
+   11.5,
+   "ding"
+  ],
+  [
+   14.4,
+   "whoosh"
+  ]
+ ]
+}
