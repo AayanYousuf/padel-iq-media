@@ -1,0 +1,1004 @@
+{
+ "id": "who-plays-left",
+ "format": "story-narrated",
+ "duration": 18.3,
+ "fps": 30,
+ "music": "chill",
+ "seed": 102,
+ "source": "The Padel School (how to choose your side: the left side player is usually more attacking and covers lobs into the middle, left handers almost always play right, decide with your partner); Padel Browser (left side vs right side: the left player covers the middle with the forehand and takes middle lobs, choose on who has the more reliable overhead, not a fixed rule)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      2.8,
+      14.4
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.2,
+      14.4
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      7.8
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      7.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.2,
+    7.8,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 5.2,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       14.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       14.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       7.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     7.8,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.2,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.2,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 5.2,
+   "t1": 8.5,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       14.4
+      ],
+      [
+       0.5,
+       2.8,
+       14.4
+      ],
+      [
+       1.6,
+       4.4,
+       15.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       14.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       7.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     7.8,
+     1.0,
+     0
+    ],
+    [
+     0.2,
+     3.2,
+     7.8,
+     1.0,
+     4.2
+    ],
+    [
+     1.8,
+     4.7,
+     15.2,
+     2.3,
+     0
+    ],
+    [
+     2.4,
+     4.9,
+     10.0,
+     0.5,
+     0
+    ],
+    [
+     2.7,
+     4.9,
+     10.5,
+     0.1,
+     0.2
+    ],
+    [
+     3.3,
+     4.9,
+     10.7,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.3,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 3.3,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.4,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 2.4,
+    "text": "INTO THE NET",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 125
+   }
+  },
+  {
+   "t0": 8.5,
+   "t1": 10.4,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       14.4
+      ],
+      [
+       0.3,
+       2.8,
+       14.4
+      ],
+      [
+       1.4,
+       7.2,
+       14.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       14.4
+      ],
+      [
+       0.3,
+       7.2,
+       14.4
+      ],
+      [
+       0.9,
+       5.5,
+       15.6
+      ],
+      [
+       1.4,
+       2.8,
+       14.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       7.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     7.8,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 1.9,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 1.9,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "t1": 14.6,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       14.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       14.4
+      ],
+      [
+       0.5,
+       2.8,
+       14.4
+      ],
+      [
+       1.6,
+       4.5,
+       15.2
+      ],
+      [
+       2.4,
+       4.5,
+       15.2
+      ],
+      [
+       3.6,
+       3.2,
+       12.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       7.8
+      ],
+      [
+       1.8,
+       3.2,
+       7.8
+      ],
+      [
+       2.8,
+       2.2,
+       3.4
+      ]
+     ],
+     "skin": 0,
+     "turn": [
+      [
+       1.8,
+       2.8
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     7.8,
+     1.0,
+     0
+    ],
+    [
+     0.2,
+     3.2,
+     7.8,
+     1.0,
+     4.2
+    ],
+    [
+     1.8,
+     4.8,
+     15.0,
+     2.4,
+     0
+    ],
+    [
+     1.9,
+     4.8,
+     15.0,
+     2.4,
+     0.3
+    ],
+    [
+     2.9,
+     1.6,
+     2.2,
+     0.1,
+     0.7
+    ],
+    [
+     3.5,
+     1.2,
+     0.9,
+     0.7,
+     0
+    ],
+    [
+     4.2,
+     1.2,
+     0.9,
+     0.7,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 4.2,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 4.2,
+     "at": "n2",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.2,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 2.4,
+    "text": "COVERED",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 145
+   }
+  }
+ ],
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 5.2,
+   "title": "WHO GOES LEFT?",
+   "sub": "TOM AND PRIYA, BOTH RIGHT HANDED",
+   "color": "#d6f23a",
+   "y": 335
+  },
+  {
+   "t0": 5.2,
+   "t1": 8.5,
+   "title": "MIDDLE LOBS GO LEFT",
+   "sub": "THE LEFT PLAYER HAS THE FOREHAND THERE",
+   "color": "#ffb347",
+   "y": 335
+  },
+  {
+   "t0": 8.5,
+   "t1": 10.4,
+   "title": "NEXT SET",
+   "sub": "THEY SWAP SIDES",
+   "color": "#d6f23a",
+   "y": 335
+  },
+  {
+   "t0": 10.4,
+   "t1": 14.6,
+   "title": "RULE OF THUMB",
+   "sub": "SAFER OVERHEAD GOES LEFT",
+   "color": "#7dff9a",
+   "y": 335
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 4.9,
+   "parts": [
+    [
+     "BEST PLAYER",
+     "#fff"
+    ]
+   ],
+   "y": 575,
+   "size": 120
+  },
+  {
+   "t0": 0.15,
+   "t1": 4.9,
+   "parts": [
+    [
+     "ON THE ",
+     "#fff"
+    ],
+    [
+     "LEFT?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 715,
+   "size": 130
+  }
+ ],
+ "voice": [
+  [
+   0.2,
+   "Is the best player always on the left?"
+  ],
+  [
+   2.4,
+   "Priya has the better smash, but Tom takes the left."
+  ],
+  [
+   5.4,
+   "Lobs down the middle go left, and Tom keeps missing."
+  ],
+  [
+   8.7,
+   "Next set, they swap."
+  ],
+  [
+   10.6,
+   "Left is not for the best player. It is for the safer overhead."
+  ],
+  [
+   14.8,
+   "Left handed partner? That changes things."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 0.72,
+   "words": [
+    "IS",
+    "THE",
+    "BEST"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 0.72,
+   "t1": 1.44,
+   "words": [
+    "PLAYER",
+    "ALWAYS",
+    "ON"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 1.44,
+   "t1": 1.88,
+   "words": [
+    "THE",
+    "LEFT?"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.08,
+   "words": [
+    "PRIYA",
+    "HAS",
+    "THE"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 3.08,
+   "t1": 3.94,
+   "words": [
+    "BETTER",
+    "SMASH,",
+    "BUT"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 3.94,
+   "t1": 4.44,
+   "words": [
+    "TOM",
+    "TAKES"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 4.44,
+   "t1": 4.94,
+   "words": [
+    "THE",
+    "LEFT."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 5.4,
+   "t1": 6.09,
+   "words": [
+    "LOBS",
+    "DOWN",
+    "THE"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 6.09,
+   "t1": 6.87,
+   "words": [
+    "MIDDLE",
+    "GO",
+    "LEFT,"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 6.87,
+   "t1": 7.28,
+   "words": [
+    "AND",
+    "TOM"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 7.28,
+   "t1": 8.02,
+   "words": [
+    "KEEPS",
+    "MISSING."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 8.7,
+   "t1": 9.34,
+   "words": [
+    "NEXT",
+    "SET,"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 9.34,
+   "t1": 10.04,
+   "words": [
+    "THEY",
+    "SWAP."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 10.6,
+   "t1": 11.3,
+   "words": [
+    "LEFT",
+    "IS",
+    "NOT"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 11.3,
+   "t1": 12.06,
+   "words": [
+    "FOR",
+    "THE",
+    "BEST"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 12.06,
+   "t1": 12.87,
+   "words": [
+    "PLAYER.",
+    "IT",
+    "IS"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 12.87,
+   "t1": 13.35,
+   "words": [
+    "FOR",
+    "THE"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 13.35,
+   "t1": 14.27,
+   "words": [
+    "SAFER",
+    "OVERHEAD."
+   ],
+   "size": 62,
+   "y": 1300
+  }
+ ],
+ "end": {
+  "t0": 14.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SAFER OVERHEAD",
+      "#fff"
+     ]
+    ],
+    "y": 870,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "GOES ",
+      "#fff"
+     ],
+     [
+      "LEFT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1000,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "LEFT HANDER? USUALLY PLAYS RIGHT.",
+      "#ffb347"
+     ]
+    ],
+    "y": 1135,
+    "size": 48
+   },
+   {
+    "parts": [
+     [
+      "WHO PLAYS LEFT IN YOUR PAIR?",
+      "#fff"
+     ]
+    ],
+    "y": 1230,
+    "size": 50
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1310,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   5.4,
+   "whoosh"
+  ],
+  [
+   7.0,
+   "thud"
+  ],
+  [
+   7.6,
+   "thud"
+  ],
+  [
+   7.7,
+   "pop"
+  ],
+  [
+   8.6,
+   "whoosh"
+  ],
+  [
+   10.6,
+   "whoosh"
+  ],
+  [
+   12.2,
+   "thud"
+  ],
+  [
+   12.8,
+   "ding"
+  ],
+  [
+   14.6,
+   "chime"
+  ]
+ ]
+}

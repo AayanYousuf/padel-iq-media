@@ -48,3 +48,4 @@ One continuous timeline in absolute seconds, no scenes. The court is drawn from 
 ## Subtitles and chips (both engines)
 - `subs`: `[{t0,t1,words:[...],size,y}]` word by word subtitles, the current word is highlighted in lime. Use chunks of 2 to 4 words, default y 1290 size 64. Keep players above y 1200 on screen so the subtitles do not cover them (near team at y 15 or less).
 - `chips`: `[{t0,t1,title,sub,color,y}]` a header panel under the logo (default y 425) for the score, the situation or the question.
+- 3D engine only: `mesh: [y0, y1]` draws a wire fence on both side walls between those court positions (for rules videos about the fence)

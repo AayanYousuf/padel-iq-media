@@ -1,0 +1,950 @@
+{
+ "id": "serve-hits-fence",
+ "format": "quiz",
+ "duration": 18.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 105,
+ "mesh": [
+  4,
+  16
+ ],
+ "source": "LTA rules of padel (rule 7e: service fault if the ball bounces in the service box and touches the metallic fence before the second bounce); Padelshop (padel fence rules: after bouncing in the box the back glass keeps the ball in play, the side mesh is a fault)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.6,
+      17.7
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      2.8,
+      12.0
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      2.4,
+      2.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      7.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.4,
+    17.2,
+    0.9,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6.2,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.6,
+       17.7
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       12.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       2.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     17.2,
+     0.9,
+     0
+    ],
+    [
+     1.0,
+     7.4,
+     17.2,
+     0.9,
+     1.6
+    ],
+    [
+     2.4,
+     1.0,
+     6.4,
+     0.1,
+     0.5
+    ],
+    [
+     3.1,
+     0.0,
+     5.4,
+     0.9,
+     0.2
+    ],
+    [
+     3.8,
+     0.7,
+     5.2,
+     0.1,
+     0
+    ],
+    [
+     6.2,
+     0.7,
+     5.2,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 2.4,
+     "t1": 6.2,
+     "pts": [
+      [
+       0,
+       3.05
+      ],
+      [
+       5,
+       3.05
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       0,
+       10
+      ]
+     ],
+     "color": "#d6f23a"
+    },
+    {
+     "t0": 0,
+     "t1": 6.2,
+     "pts": [
+      [
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       10,
+       0
+      ],
+      [
+       0,
+       10,
+       3
+      ],
+      [
+       0,
+       4,
+       3
+      ]
+     ],
+     "color": "#d6f23a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 2.6,
+     "t1": 6.2,
+     "at": [
+      7.4,
+      2.2
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "A: PLAY ON",
+     "color": "#7fd4ff",
+     "w": 330,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 2.9,
+     "t1": 6.2,
+     "at": [
+      7.4,
+      5.6
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "B: FAULT",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 3.1,
+     "t1": 6.2,
+     "at": [
+      0.9,
+      5.4
+     ],
+     "dz": 4.0,
+     "dy": -10,
+     "text": "FENCE",
+     "color": "#fff",
+     "w": 220,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "texts": [
+    {
+     "t0": 4.5,
+     "t1": 5.0,
+     "parts": [
+      [
+       "3",
+       "#d6f23a"
+      ]
+     ],
+     "y": 1060,
+     "size": 170
+    },
+    {
+     "t0": 5.0,
+     "t1": 5.5,
+     "parts": [
+      [
+       "2",
+       "#d6f23a"
+      ]
+     ],
+     "y": 1060,
+     "size": 170
+    },
+    {
+     "t0": 5.5,
+     "t1": 6.2,
+     "parts": [
+      [
+       "1",
+       "#d6f23a"
+      ]
+     ],
+     "y": 1060,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "t0": 6.2,
+   "t1": 11.2,
+   "tag": {
+    "text": "B: FAULT",
+    "color": "#ff4d4d",
+    "w": 300
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.6,
+       17.7
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       12.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       2.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     17.2,
+     0.9,
+     0
+    ],
+    [
+     0.5,
+     7.4,
+     17.2,
+     0.9,
+     1.6
+    ],
+    [
+     1.7,
+     1.0,
+     6.4,
+     0.1,
+     0.5
+    ],
+    [
+     2.3,
+     0.0,
+     5.4,
+     0.9,
+     0.2
+    ],
+    [
+     2.9,
+     0.6,
+     5.2,
+     0.1,
+     0
+    ],
+    [
+     5,
+     0.6,
+     5.2,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.7,
+     "t1": 5,
+     "pts": [
+      [
+       0,
+       3.05
+      ],
+      [
+       5,
+       3.05
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       0,
+       10
+      ]
+     ],
+     "color": "#ff4d4d"
+    },
+    {
+     "t0": 0,
+     "t1": 5,
+     "pts": [
+      [
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       10,
+       0
+      ],
+      [
+       0,
+       10,
+       3
+      ],
+      [
+       0,
+       4,
+       3
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.3,
+     "at": [
+      0.6,
+      5.4
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5,
+     "at": [
+      1.0,
+      5.4
+     ],
+     "dz": 4.0,
+     "dy": -10,
+     "text": "FENCE",
+     "color": "#ff4d4d",
+     "w": 220,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 1.9,
+     "parts": [
+      [
+       "BOUNCES IN THE BOX",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2.7,
+     "parts": [
+      [
+       "THEN HITS THE ",
+       "#fff"
+      ],
+      [
+       "FENCE",
+       "#ff4d4d"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.5,
+     "parts": [
+      [
+       "BEFORE BOUNCE TWO",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 2.4,
+    "text": "FAULT",
+    "color": "#ff4d4d",
+    "y": 660,
+    "size": 170
+   }
+  },
+  {
+   "t0": 11.2,
+   "t1": 14.7,
+   "tag": {
+    "text": "BACK GLASS?",
+    "color": "#7dff9a",
+    "w": 350
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.6,
+       17.7
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       12.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       2.4,
+       2.6
+      ],
+      [
+       1.0,
+       2.4,
+       2.6
+      ],
+      [
+       1.8,
+       1.8,
+       1.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     17.2,
+     0.9,
+     0
+    ],
+    [
+     0.2,
+     7.4,
+     17.2,
+     0.9,
+     1.6
+    ],
+    [
+     1.2,
+     2.0,
+     3.6,
+     0.1,
+     0.3
+    ],
+    [
+     1.7,
+     1.0,
+     0.0,
+     0.9,
+     0.2
+    ],
+    [
+     2.2,
+     1.8,
+     1.7,
+     0.9,
+     0
+    ],
+    [
+     2.3,
+     1.8,
+     1.7,
+     0.9,
+     2.0
+    ],
+    [
+     3.5,
+     5.5,
+     13.0,
+     0.3,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.2,
+     "t1": 3.5,
+     "pts": [
+      [
+       0,
+       3.05
+      ],
+      [
+       5,
+       3.05
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       0,
+       10
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": [
+      5.0,
+      1.4
+     ],
+     "kind": "check",
+     "color": "#7dff9a"
+    }
+   ],
+   "stamp": {
+    "t": 2.1,
+    "text": "PLAY ON",
+    "color": "#7dff9a",
+    "y": 660,
+    "size": 160
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "parts": [
+    [
+     "LANDS IN.",
+     "#fff"
+    ]
+   ],
+   "y": 440,
+   "size": 135
+  },
+  {
+   "t0": 0.8,
+   "t1": 2.5,
+   "parts": [
+    [
+     "HITS THE FENCE.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 575,
+   "size": 112
+  },
+  {
+   "t0": 2.6,
+   "t1": 4.45,
+   "parts": [
+    [
+     "PLAY ON OR ",
+     "#fff"
+    ],
+    [
+     "FAULT?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 460,
+   "size": 100
+  }
+ ],
+ "voice": [
+  [
+   0.2,
+   "Your serve lands in, then hits the fence. Play on, or fault?"
+  ],
+  [
+   6.3,
+   "It is a fault."
+  ],
+  [
+   7.9,
+   "The fence counts against you before the second bounce."
+  ],
+  [
+   11.4,
+   "Off the glass instead? Play on."
+  ],
+  [
+   15.0,
+   "Send this to whoever argues the calls."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.37,
+   "words": [
+    "YOUR",
+    "SERVE",
+    "LANDS"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 1.37,
+   "t1": 2.34,
+   "words": [
+    "IN,",
+    "THEN",
+    "HITS"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 2.34,
+   "t1": 3.45,
+   "words": [
+    "THE",
+    "FENCE.",
+    "PLAY"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 3.45,
+   "t1": 4.42,
+   "words": [
+    "ON,",
+    "OR",
+    "FAULT?"
+   ],
+   "size": 62,
+   "y": 1300
+  }
+ ],
+ "end": {
+  "t0": 14.7,
+  "lines": [
+   {
+    "parts": [
+     [
+      "FENCE = ",
+      "#fff"
+     ],
+     [
+      "FAULT.",
+      "#ff4d4d"
+     ]
+    ],
+    "y": 880,
+    "size": 125
+   },
+   {
+    "parts": [
+     [
+      "BACK GLASS = ",
+      "#fff"
+     ],
+     [
+      "PLAY ON.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1020,
+    "size": 92
+   },
+   {
+    "parts": [
+     [
+      "ON THE SERVE, BEFORE BOUNCE TWO",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1130,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A OR B?",
+      "#fff"
+     ]
+    ],
+    "y": 1220,
+    "size": 54
+   },
+   {
+    "parts": [
+     [
+      "SEND IT TO WHOEVER ARGUES THE CALLS",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1310,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   1.0,
+   "thud"
+  ],
+  [
+   2.4,
+   "thud"
+  ],
+  [
+   3.1,
+   "chime"
+  ],
+  [
+   4.5,
+   "tick"
+  ],
+  [
+   5.0,
+   "tick"
+  ],
+  [
+   5.5,
+   "tick"
+  ],
+  [
+   6.2,
+   "whoosh"
+  ],
+  [
+   7.9,
+   "thud"
+  ],
+  [
+   8.5,
+   "thud"
+  ],
+  [
+   8.6,
+   "pop"
+  ],
+  [
+   11.2,
+   "whoosh"
+  ],
+  [
+   12.4,
+   "thud"
+  ],
+  [
+   12.9,
+   "thud"
+  ],
+  [
+   13.3,
+   "ding"
+  ],
+  [
+   14.7,
+   "whoosh"
+  ]
+ ]
+}

@@ -1,0 +1,983 @@
+{
+ "id": "stop-lobbing-straight",
+ "format": "explainer",
+ "duration": 17.4,
+ "fps": 30,
+ "music": "bright",
+ "seed": 101,
+ "source": "LTA Padel (lobs: aiming cross court is more effective, the longer distance leaves more room for error, good height, bounce past the service line before the back glass); The Padel School (where to hit the lob: cross court is the easiest because it is the longest part of the court, tight down the line is the hardest)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      2.2,
+      16.4
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      16.4
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      8.3
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      8.3
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    2.2,
+    16.0,
+    0.9,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 2.0,
+   "t1": 6.0,
+   "tag": {
+    "text": "CROSS COURT",
+    "color": "#7dff9a",
+    "w": 360
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.2,
+       16.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       16.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       8.3
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       8.3
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     2.2,
+     16.0,
+     0.9,
+     0
+    ],
+    [
+     1.9,
+     2.2,
+     16.0,
+     0.9,
+     5.0
+    ],
+    [
+     3.6,
+     8.0,
+     2.4,
+     0.1,
+     0.8
+    ],
+    [
+     4.0,
+     8.6,
+     1.2,
+     0.6,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 4,
+     "pts": [
+      [
+       1.9200000000000002,
+       16.0
+      ],
+      [
+       2.4800000000000004,
+       16.0
+      ],
+      [
+       2.4800000000000004,
+       2.4
+      ],
+      [
+       1.9200000000000002,
+       2.4
+      ]
+     ],
+     "color": "#ffb347"
+    },
+    {
+     "t0": 0.9,
+     "t1": 4,
+     "pts": [
+      [
+       1.9200000000000002,
+       16.0
+      ],
+      [
+       2.4800000000000004,
+       16.0
+      ],
+      [
+       8.28,
+       2.4
+      ],
+      [
+       7.72,
+       2.4
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.4,
+     "t1": 4,
+     "at": [
+      2.0,
+      2.4
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "STRAIGHT: SHORTER",
+     "color": "#ffb347",
+     "w": 430,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.1,
+     "t1": 4,
+     "at": [
+      7.6,
+      0.3
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "CROSS: LONGER",
+     "color": "#7dff9a",
+     "w": 360,
+     "h": 72,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 10.7,
+   "tag": {
+    "text": "HIGH AND DEEP",
+    "color": "#d6f23a",
+    "w": 390
+   },
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.2,
+       16.4
+      ],
+      [
+       3.0,
+       2.2,
+       16.4
+      ],
+      [
+       4.6,
+       3.2,
+       12.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       16.4
+      ],
+      [
+       3.0,
+       6.8,
+       16.4
+      ],
+      [
+       4.6,
+       6.8,
+       12.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       8.3
+      ],
+      [
+       0.5,
+       3.2,
+       8.3
+      ],
+      [
+       2.2,
+       3.6,
+       3.5
+      ]
+     ],
+     "skin": 0,
+     "turn": [
+      [
+       0.5,
+       2.2
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       8.3
+      ],
+      [
+       0.5,
+       6.8,
+       8.3
+      ],
+      [
+       2.4,
+       7.8,
+       2.4
+      ]
+     ],
+     "skin": 3,
+     "turn": [
+      [
+       0.5,
+       2.2
+      ]
+     ]
+    }
+   ],
+   "ball": [
+    [
+     0,
+     2.2,
+     16.0,
+     0.9,
+     0
+    ],
+    [
+     0.3,
+     2.2,
+     16.0,
+     0.9,
+     5.4
+    ],
+    [
+     2.5,
+     8.0,
+     2.2,
+     0.1,
+     0.9
+    ],
+    [
+     3.3,
+     8.5,
+     0.8,
+     0.8,
+     0
+    ],
+    [
+     4.7,
+     8.5,
+     0.8,
+     0.8,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 4.7,
+     "pts": [
+      [
+       0.3,
+       0.3
+      ],
+      [
+       9.7,
+       0.3
+      ],
+      [
+       9.7,
+       3.05
+      ],
+      [
+       0.3,
+       3.05
+      ]
+     ],
+     "color": "#7dff9a"
+    },
+    {
+     "t0": 3.4,
+     "t1": 4.7,
+     "pts": [
+      [
+       0.5,
+       10.3
+      ],
+      [
+       9.5,
+       10.3
+      ],
+      [
+       9.5,
+       13.2
+      ],
+      [
+       0.5,
+       13.2
+      ]
+     ],
+     "color": "#d6f23a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 2.9,
+     "at": [
+      5,
+      2.2
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "PAST THE SERVICE LINE",
+     "color": "#7dff9a",
+     "w": 520,
+     "h": 72,
+     "size": 42
+    },
+    {
+     "t0": 3.4,
+     "t1": 4.7,
+     "at": [
+      5,
+      12.2
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "MOVE UP TOGETHER",
+     "color": "#d6f23a",
+     "w": 450,
+     "h": 72,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "t0": 10.7,
+   "t1": 14.6,
+   "tag": {
+    "text": "DOWN THE LINE?",
+    "color": "#ffb347",
+    "w": 420
+   },
+   "accent": "#ffb347",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.2,
+       16.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       16.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       8.3
+      ],
+      [
+       0.8,
+       3.2,
+       8.3
+      ],
+      [
+       2.2,
+       2.0,
+       3.2
+      ]
+     ],
+     "skin": 0,
+     "turn": [
+      [
+       0.8,
+       2.2
+      ]
+     ]
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       8.3
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     2.2,
+     16.0,
+     0.9,
+     0
+    ],
+    [
+     0.4,
+     2.2,
+     16.0,
+     0.9,
+     5.2
+    ],
+    [
+     2.5,
+     1.2,
+     2.0,
+     0.1,
+     0.8
+    ],
+    [
+     3.1,
+     1.0,
+     0.9,
+     0.9,
+     0
+    ],
+    [
+     4,
+     1.0,
+     0.9,
+     0.9,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 3.9,
+     "pts": [
+      [
+       1.9200000000000002,
+       16.0
+      ],
+      [
+       2.4800000000000004,
+       16.0
+      ],
+      [
+       1.48,
+       2.0
+      ],
+      [
+       0.9199999999999999,
+       2.0
+      ]
+     ],
+     "color": "#ffb347"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.5,
+     "t1": 3.9,
+     "at": [
+      5,
+      6.0
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "HARDER, NOT WRONG",
+     "color": "#ffb347",
+     "w": 470,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.9,
+     "at": [
+      4.2,
+      2.2
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "LESS ROOM",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.0,
+   "parts": [
+    [
+     "STOP LOBBING",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 135
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.0,
+   "parts": [
+    [
+     "STRAIGHT",
+     "#d6f23a"
+    ]
+   ],
+   "y": 760,
+   "size": 155
+  }
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stop lobbing straight ahead."
+  ],
+  [
+   2.2,
+   "Cross court is the longest way over."
+  ],
+  [
+   4.3,
+   "So you have more room for error."
+  ],
+  [
+   6.1,
+   "Send it high, and land it past the service line."
+  ],
+  [
+   9.3,
+   "Then move up together."
+  ],
+  [
+   11.0,
+   "Down the line can work. It is just harder."
+  ],
+  [
+   14.8,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 0.76,
+   "words": [
+    "STOP",
+    "LOBBING"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 0.76,
+   "t1": 1.45,
+   "words": [
+    "STRAIGHT",
+    "AHEAD."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 2.2,
+   "t1": 2.91,
+   "words": [
+    "CROSS",
+    "COURT",
+    "IS"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 2.91,
+   "t1": 3.49,
+   "words": [
+    "THE",
+    "LONGEST"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 3.49,
+   "t1": 3.98,
+   "words": [
+    "WAY",
+    "OVER."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 4.3,
+   "t1": 4.78,
+   "words": [
+    "SO",
+    "YOU",
+    "HAVE"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 4.78,
+   "t1": 5.19,
+   "words": [
+    "MORE",
+    "ROOM"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 5.19,
+   "t1": 5.64,
+   "words": [
+    "FOR",
+    "ERROR."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 6.1,
+   "t1": 6.81,
+   "words": [
+    "SEND",
+    "IT",
+    "HIGH,"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 6.81,
+   "t1": 7.42,
+   "words": [
+    "AND",
+    "LAND",
+    "IT"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 7.42,
+   "t1": 7.89,
+   "words": [
+    "PAST",
+    "THE"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 7.89,
+   "t1": 8.6,
+   "words": [
+    "SERVICE",
+    "LINE."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 9.3,
+   "t1": 9.72,
+   "words": [
+    "THEN",
+    "MOVE"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 9.72,
+   "t1": 10.26,
+   "words": [
+    "UP",
+    "TOGETHER."
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 11.0,
+   "t1": 11.98,
+   "words": [
+    "DOWN",
+    "THE",
+    "LINE"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 11.98,
+   "t1": 12.89,
+   "words": [
+    "CAN",
+    "WORK.",
+    "IT"
+   ],
+   "size": 62,
+   "y": 1300
+  },
+  {
+   "t0": 12.89,
+   "t1": 14.0,
+   "words": [
+    "IS",
+    "JUST",
+    "HARDER."
+   ],
+   "size": 62,
+   "y": 1300
+  }
+ ],
+ "end": {
+  "t0": 14.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "LOB ",
+      "#fff"
+     ],
+     [
+      "CROSS COURT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 880,
+    "size": 105
+   },
+   {
+    "parts": [
+     [
+      "HIGH. PAST THE SERVICE LINE.",
+      "#fff"
+     ]
+    ],
+    "y": 1010,
+    "size": 66
+   },
+   {
+    "parts": [
+     [
+      "THEN MOVE UP TOGETHER",
+      "#fff"
+     ]
+    ],
+    "y": 1130,
+    "size": 56
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1240,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   2.0,
+   "whoosh"
+  ],
+  [
+   3.9,
+   "thud"
+  ],
+  [
+   5.6,
+   "thud"
+  ],
+  [
+   6.0,
+   "whoosh"
+  ],
+  [
+   6.3,
+   "thud"
+  ],
+  [
+   8.5,
+   "thud"
+  ],
+  [
+   9.4,
+   "pop"
+  ],
+  [
+   10.7,
+   "whoosh"
+  ],
+  [
+   11.1,
+   "thud"
+  ],
+  [
+   13.2,
+   "thud"
+  ],
+  [
+   14.6,
+   "chime"
+  ]
+ ]
+}
