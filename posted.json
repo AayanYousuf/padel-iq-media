@@ -182,6 +182,61 @@
    "format": "story-narrated",
    "scheduled": true,
    "note": "Scheduled after Buffer reconnect at 08:46 UK (08:00 slot missed, day shifted to 10:30, 13:00, 16:00, 19:00, 21:30)"
+  },
+  {
+   "date": "2026-12-10",
+   "id": "stop-lobbing-straight",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "lob direction: cross court by default",
+   "slot": "08:00",
+   "source": "LTA Padel; The Padel School",
+   "hook": "Padel lob tactics: stop lobbing straight",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-10",
+   "id": "rob-goes-alone",
+   "look": "6 top-down comic (music only, chill)",
+   "topic": "move to the net and back as a pair (ROB REPORT #3)",
+   "slot": "10:30",
+   "source": "The Padel School; Padel Browser",
+   "hook": "Rob is at the net. His partner is not.",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-10",
+   "id": "who-plays-left",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "who plays the left side",
+   "slot": "13:00",
+   "source": "The Padel School; Padel Browser",
+   "hook": "Best player on the left?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-10",
+   "id": "three-gears",
+   "look": "1 3D rally (music only, bright)",
+   "topic": "point construction: defend, build, attack",
+   "slot": "16:00",
+   "source": "Babolat; Padel Rules",
+   "hook": "One speed only? Use gears",
+   "format": "rally",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-10",
+   "id": "serve-hits-fence",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "serve rule: fence before second bounce is a fault, back glass is in play",
+   "slot": "19:00",
+   "source": "LTA rules of padel; Padelshop",
+   "hook": "Lands in. Hits the fence. Play on or fault?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }

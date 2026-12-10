@@ -2,6 +2,9 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-10
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00. ROB REPORT #3 posted (10:30). New visual device in the 19:00 rules quiz: wire fence on the 3D court. Facebook serve-then-move (2026-12-08, 08:00) shows an error in Buffer: Facebook could not process the media. Since 2026-12-10 videos are attached with upload_asset, not by raw URL.
+
 ## 2026-12-09
 Note: Buffer write permission was missing at the first run, so scheduling was done after a reconnect at 08:46 UK and the 08:00 slot was skipped. Day shifted to 10:30, 13:00, 16:00, 19:00 and 21:30 (golden-point kept at 19:00). 15 posts accepted again despite the stated limit of 10.
 
