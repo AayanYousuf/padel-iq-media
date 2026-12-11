@@ -237,6 +237,61 @@
    "hook": "Lands in. Hits the fence. Play on or fault?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-11",
+   "id": "give-the-smash-room",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "defending a flat smash: give it room, let it pass, lift it",
+   "slot": "08:00",
+   "source": "Padel Browser; The Padel School; Padel Magazine",
+   "hook": "Hard smash? Don't run at it.",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-11",
+   "id": "leave-it-your-glass",
+   "look": "5 meme POV (music only, bright)",
+   "topic": "leave a ball that will hit your wall before bouncing",
+   "slot": "10:30",
+   "source": "LTA rules (Hazlemere club page); Wilson",
+   "hook": "POV: it was flying into your glass",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-11",
+   "id": "not-on-the-net",
+   "look": "3 myth versus fact (voiced, chill)",
+   "topic": "net position: about 2 to 3 m back, then step in",
+   "slot": "13:00",
+   "source": "Padel Browser; The Padel School",
+   "hook": "Closer to the net is better?",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-11",
+   "id": "rob-hits-the-chest",
+   "look": "6 top-down comic (music only, chill)",
+   "topic": "aim at the feet of the net players (ROB REPORT #4)",
+   "slot": "16:00",
+   "source": "HEAD; Padelism",
+   "hook": "They are at the net. Rob swings hard.",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-11",
+   "id": "reach-over",
+   "look": "8 narrated story, Tom and Priya (voiced, bright)",
+   "topic": "rule: reaching over the net after the ball spins back",
+   "slot": "19:00",
+   "source": "The Padel School; padel-rules.com (FIP 14.1g); padel.how",
+   "hook": "It spins back. Can she reach?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }
