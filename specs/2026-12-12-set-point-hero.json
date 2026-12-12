@@ -1,0 +1,859 @@
+{
+ "id": "set-point-hero",
+ "format": "story-narrated",
+ "duration": 17.6,
+ "fps": 30,
+ "music": "chill",
+ "seed": 124,
+ "source": "Padel Rules, dealing with pressure (on big points choose your highest percentage play, not the most aggressive); Padelbrowser mental game guide (do not chase a winner under pressure); Padel Rules attack versus defence (below net height play safe and deep)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.6,
+      12.0
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.6,
+      12.2
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      3.2
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7,
+      3.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.4,
+    3.2,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.9,
+   "parts": [
+    [
+     "SET POINT.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 640,
+   "size": 160
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.9,
+   "parts": [
+    [
+     "GO FOR THE ",
+     "#fff"
+    ],
+    [
+     "WINNER?",
+     "#ff4d4d"
+    ]
+   ],
+   "y": 800,
+   "size": 100
+  }
+ ],
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 7.3,
+   "title": "SET POINT",
+   "sub": "TOM AND PRIYA LEAD 5-4, 40-30",
+   "color": "#d6f23a",
+   "y": 440
+  },
+  {
+   "t0": 7.3,
+   "t1": 14.9,
+   "title": "REPLAY: SAME BALL",
+   "sub": "TOM AND PRIYA LEAD 5-4, 40-30",
+   "color": "#7dff9a",
+   "y": 440
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.9,
+   "t1": 7.3,
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.6,
+       12.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.6,
+       12.2
+      ],
+      [
+       1.2,
+       6.8,
+       12.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       3.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       3.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "accent": "#ff4d4d",
+   "ball": [
+    [
+     0,
+     3.2,
+     3.2,
+     1.0,
+     0
+    ],
+    [
+     0.1,
+     3.2,
+     3.2,
+     1.0,
+     1.0
+    ],
+    [
+     1.6,
+     6.8,
+     12.3,
+     0.35,
+     0
+    ],
+    [
+     2.2,
+     6.8,
+     12.3,
+     0.35,
+     0
+    ],
+    [
+     2.8,
+     6.6,
+     10.05,
+     0.55,
+     0
+    ],
+    [
+     3.3,
+     6.6,
+     10.6,
+     0.05,
+     0
+    ],
+    [
+     4.4,
+     6.6,
+     10.7,
+     0.05,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 1.3,
+     "at": "n1",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 200,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 0.1,
+     "t1": 1.3,
+     "at": "n2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 170,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 1.6,
+     "t1": 3.0,
+     "at": "n2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "BIG SWING",
+     "color": "#ff4d4d",
+     "w": 320,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.0,
+     "at": [
+      6.6,
+      10.3
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 1.6
+    }
+   ],
+   "stamp": {
+    "t": 3.1,
+    "text": "NET",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 190
+   }
+  },
+  {
+   "t0": 7.3,
+   "t1": 14.9,
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.6,
+       12.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.6,
+       12.2
+      ],
+      [
+       1.9,
+       6.8,
+       12.4
+      ],
+      [
+       3.6,
+       6.6,
+       12.4
+      ],
+      [
+       5.0,
+       6.2,
+       11.5
+      ],
+      [
+       7.6,
+       6.2,
+       11.5
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       3.2
+      ],
+      [
+       2.6,
+       3.2,
+       3.2
+      ],
+      [
+       3.4,
+       1.8,
+       1.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7,
+       3.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "accent": "#7dff9a",
+   "ball": [
+    [
+     0,
+     3.2,
+     3.2,
+     1.0,
+     0
+    ],
+    [
+     0.8,
+     3.2,
+     3.2,
+     1.0,
+     1.0
+    ],
+    [
+     2.2,
+     6.8,
+     12.3,
+     0.35,
+     0
+    ],
+    [
+     2.3,
+     6.8,
+     12.3,
+     0.35,
+     1.5
+    ],
+    [
+     3.5,
+     1.6,
+     1.6,
+     0.1,
+     0.2
+    ],
+    [
+     3.9,
+     1.4,
+     1.3,
+     0.5,
+     0
+    ],
+    [
+     4.0,
+     1.4,
+     1.3,
+     0.5,
+     2.6
+    ],
+    [
+     5.5,
+     6.2,
+     11.4,
+     2.4,
+     0
+    ],
+    [
+     5.6,
+     6.2,
+     11.4,
+     2.4,
+     0
+    ],
+    [
+     6.3,
+     1.6,
+     6.0,
+     0.1,
+     0.3
+    ],
+    [
+     7.0,
+     0.3,
+     3.6,
+     1.2,
+     0
+    ],
+    [
+     7.6,
+     0.2,
+     3.2,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 1.6,
+     "at": "n1",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 200,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 0.1,
+     "t1": 1.6,
+     "at": "n2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 170,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 2.2,
+     "t1": 3.8,
+     "at": "n2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "DEEP",
+     "color": "#7dff9a",
+     "w": 220,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 5.2,
+     "t1": 6.6,
+     "at": "n2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "NOW!",
+     "color": "#7dff9a",
+     "w": 240,
+     "h": 72,
+     "size": 52
+    }
+   ],
+   "zones": [
+    {
+     "t0": 2.4,
+     "t1": 4.4,
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 6.3,
+     "at": [
+      1.6,
+      6.0
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": -60
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.4,
+     "parts": [
+      [
+       "LOW BALL? ",
+       "#fff"
+      ],
+      [
+       "NO HERO SHOT",
+       "#7dff9a"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2.3,
+     "parts": [
+      [
+       "PLAY YOUR ",
+       "#fff"
+      ],
+      [
+       "SAFE ONE",
+       "#7dff9a"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 4.6,
+     "parts": [
+      [
+       "ATTACK THE ",
+       "#fff"
+      ],
+      [
+       "HIGH ONE",
+       "#7dff9a"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 6.4,
+    "text": "SET!",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 190
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.9,
+  "lines": [
+   {
+    "parts": [
+     [
+      "BIG POINT?",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 88
+   },
+   {
+    "parts": [
+     [
+      "NOT THE BIG SHOT.",
+      "#ff4d4d"
+     ]
+    ],
+    "y": 990,
+    "size": 80
+   },
+   {
+    "parts": [
+     [
+      "THE RIGHT ONE.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1110,
+    "size": 88
+   },
+   {
+    "parts": [
+     [
+      "SEND IT TO YOUR TOM",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1240,
+    "size": 42
+   }
+  ]
+ },
+ "voice": [
+  [
+   0.15,
+   "Set point. Should Tom go for the winner?"
+  ],
+  [
+   3.1,
+   "The ball is low. Tom swings big."
+  ],
+  [
+   5.9,
+   "Straight into the net."
+  ],
+  [
+   7.4,
+   "Priya says: same shot as all day."
+  ],
+  [
+   9.6,
+   "So Tom plays it deep, and waits."
+  ],
+  [
+   11.9,
+   "The high ball comes. Now he finishes."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.24,
+   "words": [
+    "SET",
+    "POINT.",
+    "SHOULD"
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 1.24,
+   "t1": 1.91,
+   "words": [
+    "TOM",
+    "GO",
+    "FOR"
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 1.91,
+   "t1": 2.64,
+   "words": [
+    "THE",
+    "WINNER?"
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 3.1,
+   "t1": 4.0,
+   "words": [
+    "THE",
+    "BALL",
+    "IS"
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 4.0,
+   "t1": 5.57,
+   "words": [
+    "LOW.",
+    "TOM",
+    "SWINGS",
+    "BIG."
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 5.9,
+   "t1": 6.86,
+   "words": [
+    "STRAIGHT",
+    "INTO",
+    "THE",
+    "NET."
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 7.4,
+   "t1": 8.31,
+   "words": [
+    "PRIYA",
+    "SAYS:",
+    "SAME"
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 8.31,
+   "t1": 9.22,
+   "words": [
+    "SHOT",
+    "AS",
+    "ALL",
+    "DAY."
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 9.6,
+   "t1": 10.35,
+   "words": [
+    "SO",
+    "TOM",
+    "PLAYS"
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 10.35,
+   "t1": 11.52,
+   "words": [
+    "IT",
+    "DEEP,",
+    "AND",
+    "WAITS."
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 11.9,
+   "t1": 12.96,
+   "words": [
+    "THE",
+    "HIGH",
+    "BALL"
+   ],
+   "size": 60,
+   "y": 1300
+  },
+  {
+   "t0": 12.96,
+   "t1": 14.78,
+   "words": [
+    "COMES.",
+    "NOW",
+    "HE",
+    "FINISHES."
+   ],
+   "size": 60,
+   "y": 1300
+  }
+ ],
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   2.9,
+   "whoosh"
+  ],
+  [
+   4.5,
+   "thud"
+  ],
+  [
+   5.7,
+   "thud"
+  ],
+  [
+   6.0,
+   "pop"
+  ],
+  [
+   7.3,
+   "whoosh"
+  ],
+  [
+   9.5,
+   "thud"
+  ],
+  [
+   10.8,
+   "thud"
+  ],
+  [
+   12.8,
+   "thud"
+  ],
+  [
+   13.7,
+   "ding"
+  ],
+  [
+   14.9,
+   "chime"
+  ]
+ ]
+}

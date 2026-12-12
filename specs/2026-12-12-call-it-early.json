@@ -1,0 +1,726 @@
+{
+ "id": "call-it-early",
+ "format": "meme",
+ "duration": 17.2,
+ "fps": 30,
+ "music": "bright",
+ "seed": 123,
+ "source": "Padel Rules partner communication (call mine or yours early and clearly as soon as you read the shot, forehand takes the middle by default, agree it in advance); Padel Coach Finder doubles strategy (mine means you take it, agree a rule for middle balls before play)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.5,
+      13
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.5,
+      13
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.0,
+      3.6
+     ]
+    ],
+    "skin": 0,
+    "ring": true
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      3.6
+     ]
+    ],
+    "skin": 3,
+    "ring": true
+   }
+  ],
+  "ball": [
+   [
+    0,
+    5.2,
+    13,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 590,
+   "size": 150
+  },
+  {
+   "t0": 0.1,
+   "t1": 2.4,
+   "parts": [
+    [
+     "YOU BOTH",
+     "#fff"
+    ]
+   ],
+   "y": 760,
+   "size": 135
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.4,
+   "parts": [
+    [
+     "LEFT IT",
+     "#ff4d4d"
+    ]
+   ],
+   "y": 915,
+   "size": 150
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.4,
+   "t1": 8.8,
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       13
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.5,
+       13
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.6
+      ],
+      [
+       1.6,
+       3.5,
+       3.4
+      ]
+     ],
+     "skin": 0,
+     "ring": true
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       3.6
+      ],
+      [
+       1.6,
+       6.5,
+       3.4
+      ]
+     ],
+     "skin": 3,
+     "ring": true
+    }
+   ],
+   "accent": "#ff4d4d",
+   "tag": {
+    "text": "SILENCE",
+    "color": "#ff4d4d",
+    "w": 300
+   },
+   "ball": [
+    [
+     0,
+     5.2,
+     13,
+     1.0,
+     0
+    ],
+    [
+     0.5,
+     5.2,
+     13,
+     1.0,
+     0.8
+    ],
+    [
+     1.9,
+     5.0,
+     4.0,
+     0.1,
+     0.4
+    ],
+    [
+     2.5,
+     5.0,
+     1.6,
+     1.0,
+     0.2
+    ],
+    [
+     2.9,
+     5.0,
+     0,
+     0.8,
+     0.2
+    ],
+    [
+     3.5,
+     5.0,
+     0.9,
+     0.1,
+     0
+    ],
+    [
+     6.4,
+     5.0,
+     0.9,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.2,
+     "t1": 3.0,
+     "at": [
+      1.5,
+      5.6
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "YOURS?",
+     "color": "#ff4d4d",
+     "w": 280,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.0,
+     "at": [
+      8.5,
+      5.6
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "YOURS?",
+     "color": "#ff4d4d",
+     "w": 280,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 3.3,
+     "t1": 6.4,
+     "at": [
+      1.5,
+      5.6
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "...",
+     "color": "#fff",
+     "w": 160,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 3.6,
+     "t1": 6.4,
+     "at": [
+      8.5,
+      5.6
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "WELL?!",
+     "color": "#ff4d4d",
+     "w": 260,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "zones": [
+    {
+     "t0": 1.8,
+     "t1": 6.4,
+     "pts": [
+      [
+       4.0,
+       0.2
+      ],
+      [
+       6.0,
+       0.2
+      ],
+      [
+       6.0,
+       5.0
+      ],
+      [
+       4.0,
+       5.0
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.3,
+     "at": [
+      5,
+      0.9
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0,
+     "dy": -40
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.4,
+     "parts": [
+      [
+       "BALL DOWN THE ",
+       "#fff"
+      ],
+      [
+       "MIDDLE",
+       "#ff4d4d"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.4,
+     "parts": [
+      [
+       "BOTH ",
+       "#ff4d4d"
+      ],
+      [
+       "WAIT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.6,
+     "parts": [
+      [
+       "THEN THE ",
+       "#fff"
+      ],
+      [
+       "STARE",
+       "#ff4d4d"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 4.2,
+    "text": "POINT GIFTED",
+    "color": "#ff4d4d",
+    "y": 1180,
+    "size": 130
+   }
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.4,
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       13
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.5,
+       13
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.6
+      ]
+     ],
+     "skin": 0,
+     "ring": true
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       3.6
+      ],
+      [
+       1.0,
+       7.0,
+       3.6
+      ],
+      [
+       1.9,
+       5.6,
+       3.0
+      ],
+      [
+       5.6,
+       5.6,
+       3.0
+      ]
+     ],
+     "skin": 3,
+     "ring": true
+    }
+   ],
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "THE FIX",
+    "color": "#7dff9a",
+    "w": 280
+   },
+   "ball": [
+    [
+     0,
+     5.2,
+     13,
+     1.0,
+     0
+    ],
+    [
+     0.7,
+     5.2,
+     13,
+     1.0,
+     0.8
+    ],
+    [
+     2.1,
+     5.0,
+     3.4,
+     0.8,
+     0
+    ],
+    [
+     2.2,
+     5.0,
+     3.4,
+     0.8,
+     1.6
+    ],
+    [
+     3.7,
+     2.0,
+     17.6,
+     0.1,
+     0.6
+    ],
+    [
+     4.4,
+     1.4,
+     19.2,
+     0.6,
+     0
+    ],
+    [
+     5.6,
+     1.4,
+     19.2,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.8,
+     "t1": 2.8,
+     "at": [
+      8.5,
+      5.6
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "MINE!",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 52
+    },
+    {
+     "t0": 3.0,
+     "t1": 5.0,
+     "at": [
+      1.8,
+      6.0
+     ],
+     "dz": 0,
+     "dy": -10,
+     "text": "ALL YOURS",
+     "color": "#7dff9a",
+     "w": 320,
+     "h": 72,
+     "size": 42
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.1,
+     "t1": 2.2,
+     "pts": [
+      [
+       4.0,
+       0.2
+      ],
+      [
+       6.0,
+       0.2
+      ],
+      [
+       6.0,
+       5.0
+      ],
+      [
+       4.0,
+       5.0
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.8,
+     "at": [
+      2.0,
+      17.6
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": -60
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "AGREE IT ",
+       "#7dff9a"
+      ],
+      [
+       "BEFOREHAND",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.0,
+     "parts": [
+      [
+       "CALL IT ",
+       "#7dff9a"
+      ],
+      [
+       "EARLY",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.3,
+     "parts": [
+      [
+       "DEFAULT: ",
+       "#7dff9a"
+      ],
+      [
+       "FOREHAND",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.9,
+    "text": "SORTED",
+    "color": "#7dff9a",
+    "y": 950,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "CALL IT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 860,
+    "size": 140
+   },
+   {
+    "parts": [
+     [
+      "EARLY AND CLEAR.",
+      "#fff"
+     ]
+    ],
+    "y": 1010,
+    "size": 80
+   },
+   {
+    "parts": [
+     [
+      "MIDDLE BALL? FOREHAND, UNLESS AGREED",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1130,
+    "size": 44
+   },
+   {
+    "parts": [
+     [
+      "TAG YOUR SILENT PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1240,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   2.9,
+   "thud"
+  ],
+  [
+   3.8,
+   "pop"
+  ],
+  [
+   4.3,
+   "thud"
+  ],
+  [
+   5.7,
+   "tick"
+  ],
+  [
+   6.6,
+   "ding"
+  ],
+  [
+   8.8,
+   "whoosh"
+  ],
+  [
+   9.6,
+   "pop"
+  ],
+  [
+   10.9,
+   "thud"
+  ],
+  [
+   12.6,
+   "chime"
+  ],
+  [
+   14.4,
+   "whoosh"
+  ]
+ ]
+}
