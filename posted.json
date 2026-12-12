@@ -292,6 +292,61 @@
    "hook": "It spins back. Can she reach?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-12",
+   "id": "wait-behind-the-line",
+   "look": "4 3D explainer with subtitles (voiced, chill)",
+   "topic": "return of serve: start behind the service line, step back for the glass",
+   "slot": "08:00",
+   "source": "The Padel School; Padel Rules; padel.how",
+   "hook": "Returning serve? Stop standing on the line",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-12",
+   "id": "bandeja-not-a-smash",
+   "look": "1 3D rally (music only, driven)",
+   "topic": "bandeja: control it deep and cross court to keep the net, do not smash every lob",
+   "slot": "10:30",
+   "source": "Padelmaster; SwingVantage",
+   "hook": "Stop smashing every lob",
+   "format": "rally",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-12",
+   "id": "call-it-early",
+   "look": "5 meme POV (music only, bright)",
+   "topic": "communication: agree the middle ball and call it early",
+   "slot": "13:00",
+   "source": "Padel Rules; Padel Coach Finder",
+   "hook": "POV: you both left it",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-12",
+   "id": "set-point-hero",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "big points: play the reliable shot, not the hero winner",
+   "slot": "16:00",
+   "source": "Padel Rules; Padelbrowser",
+   "hook": "Set point. Go for the winner?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-12",
+   "id": "tie-break-first-serve",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "tie-break serving order: one point, then two each",
+   "slot": "19:00",
+   "source": "LTA rules of padel; padel.how",
+   "hook": "6-6. You serve first. How many points?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }

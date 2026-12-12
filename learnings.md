@@ -2,6 +2,10 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-12
+EXPERIMENT: new topic family, scoring and tie-break rules (19:00 quiz `tie-break-first-serve`, A or B answered mid video). Compare with the other rules quizzes over 2 to 4 weeks.
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00. The Facebook serve-then-move post from 2026-12-08 still shows its media processing error in Buffer (left in place).
+
 ## 2026-12-10
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00. ROB REPORT #3 posted (10:30). New visual device in the 19:00 rules quiz: wire fence on the 3D court. Facebook serve-then-move (2026-12-08, 08:00) shows an error in Buffer: Facebook could not process the media. Since 2026-12-10 videos are attached with upload_asset, not by raw URL.
 
