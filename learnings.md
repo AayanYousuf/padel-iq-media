@@ -2,6 +2,17 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-13 (weekly review, 6 to 13 December)
+Totals (Buffer): Instagram 32 posts, 6,657 views, reach 5,672, 11 shares, 6 saves, 0 follows, average watch 6.6 s. TikTok 30 posts, 881 views, reach 435, 1 share, average watch 4.4 s. Facebook 31 posts, reach 5,714, 3 shares, 17 clicks (no watch time reported).
+Best: `who-plays-left` (10 Dec, 13:00, narrated story, hook "Best player on the left?"): Instagram 1,461 views, reach 1,091, 2 shares, 4 saves, average watch 15.0 s. Most shares: `not-on-the-net` (myth, 13:00) with 5.
+Worst with more than two days of data: `three-gears` (10 Dec, 16:00, 3D rally, hook "One speed only? Use gears"): Instagram 112 views, average watch 4.9 s, TikTok 6 views, no shares or saves. `set-point-hero` (12 Dec) shows 27 views but was too new to judge.
+Format (Instagram median views, 7 to 11 Dec, small samples of 2 to 5): tactics board 285 (watch 7.5 s), narrated story 134 (mean 395 because of one hit, watch 7.5 s), 3D rally 126 (5.8 s), comic 119 (5.8 s).
+Slot: 08:00 and 13:00 led on Instagram (watch 7.1 and 7.6 s), 16:00 and 19:00 trailed (5.6 and 5.9 s). Format and slot are mixed together, so no slot change yet.
+Hooks to carry forward: a question about partner roles, answered late.
+CHANGE (one this week): use the top-down tactics board every day, taking the place of the 3D rally. Use the rally at most once a week. Judge on 2026-12-27.
+EXPERIMENT: three option elimination quiz (A, B or C, wrong answers removed one at a time, answer last), `servers-partner-abc`, 13:00. Compare watch time with the A or B quizzes over 2 to 4 weeks.
+Note: the Facebook `serve-then-move` post of 2026-12-08 still shows an error in Buffer (left in place). 15 posts accepted for 2026-12-13.
+
 ## 2026-12-12
 EXPERIMENT: new topic family, scoring and tie-break rules (19:00 quiz `tie-break-first-serve`, A or B answered mid video). Compare with the other rules quizzes over 2 to 4 weeks.
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00. The Facebook serve-then-move post from 2026-12-08 still shows its media processing error in Buffer (left in place).

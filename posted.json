@@ -347,6 +347,61 @@
    "hook": "6-6. You serve first. How many points?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-13",
+   "id": "cross-or-line",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "cross court or down the line under pressure",
+   "slot": "08:00",
+   "source": "FIP Rules of Padel; The Padel Brief; RacketRise",
+   "hook": "Cross court or down the line?",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-13",
+   "id": "touched-the-net",
+   "look": "5 meme POV (music only, bright)",
+   "topic": "rule: touching the net or posts while the ball is in play",
+   "slot": "10:30",
+   "source": "FIP Rules of Padel; LTA padel rules",
+   "hook": "POV: great volley. Then the net.",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-13",
+   "id": "servers-partner-abc",
+   "look": "2 3D quiz (voiced, chill)",
+   "topic": "where the server's partner stands (EXPERIMENT: three option quiz)",
+   "slot": "13:00",
+   "source": "Padeli; The Padel Brief",
+   "hook": "Your partner serves. Where do you stand: A, B or C?",
+   "format": "quiz",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-13",
+   "id": "rob-own-glass",
+   "look": "6 top-down comic (music only, driven)",
+   "topic": "back wall boast is a last resort (ROB REPORT #5)",
+   "slot": "16:00",
+   "source": "Padel Addict; Padel Savant; LTA padel",
+   "hook": "Rob has one defence shot.",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-13",
+   "id": "they-only-hit-priya",
+   "look": "8 narrated story, Tom and Priya (voiced, bright)",
+   "topic": "partner is targeted: one step to the middle, do not invade",
+   "slot": "19:00",
+   "source": "The Padel School; Rivals; HEAD",
+   "hook": "They only hit to Priya. What should Tom do?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }
