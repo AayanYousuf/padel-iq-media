@@ -1,0 +1,586 @@
+{
+ "id": "cross-or-line",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 17.2,
+ "fps": 30,
+ "music": "driven",
+ "seed": 131,
+ "source": "FIP Rules of Padel (net 0.88 m at the centre, 0.92 m at the ends); The Padel Brief (down the line covers less distance over a higher part of the net, use cross court when under pressure); RacketRise doubles strategy (cross court is the higher percentage shot, down the line when the opponent is out of position)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     2.8,
+     16.4
+    ],
+    [
+     17,
+     2.8,
+     16.4
+    ]
+   ],
+   "skin": 1
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.6,
+     17.6
+    ],
+    [
+     17,
+     7.6,
+     17.6
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     2.1,
+     8.2
+    ],
+    [
+     17,
+     2.1,
+     8.2
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.4,
+     8.2
+    ],
+    [
+     10.8,
+     7.4,
+     8.2
+    ],
+    [
+     11.9,
+     5.4,
+     8.2
+    ],
+    [
+     17,
+     5.4,
+     8.2
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   7.4,
+   17.2,
+   0.8,
+   0
+  ],
+  [
+   3.5,
+   7.4,
+   17.2,
+   0.8,
+   0
+  ],
+  [
+   3.6,
+   7.4,
+   17.2,
+   0.8,
+   1.6
+  ],
+  [
+   5.2,
+   1.6,
+   4.0,
+   0.1,
+   0.4
+  ],
+  [
+   6.2,
+   1.1,
+   2.6,
+   0.6,
+   0
+  ],
+  [
+   8.2,
+   1.1,
+   2.6,
+   0.6,
+   0
+  ],
+  [
+   8.3,
+   7.4,
+   17.2,
+   0.8,
+   0
+  ],
+  [
+   8.4,
+   7.4,
+   17.2,
+   0.8,
+   0.8
+  ],
+  [
+   9.3,
+   7.5,
+   8.6,
+   1.4,
+   0
+  ],
+  [
+   10.2,
+   2.4,
+   14.0,
+   0.1,
+   0.2
+  ],
+  [
+   10.9,
+   1.6,
+   17.6,
+   0.6,
+   0
+  ],
+  [
+   11.4,
+   7.4,
+   17.2,
+   0.8,
+   0
+  ],
+  [
+   12.4,
+   7.4,
+   17.2,
+   0.8,
+   1.4
+  ],
+  [
+   13.8,
+   8.8,
+   3.4,
+   0.1,
+   0.4
+  ],
+  [
+   14.4,
+   9.1,
+   1.8,
+   0.6,
+   0
+  ],
+  [
+   17,
+   9.1,
+   1.8,
+   0.6,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 3.4,
+   "t1": 8.1,
+   "text": "CROSS COURT",
+   "color": "good",
+   "w": 360
+  },
+  {
+   "t0": 8.2,
+   "t1": 11.1,
+   "text": "DOWN THE LINE",
+   "color": "bad",
+   "w": 420
+  },
+  {
+   "t0": 11.2,
+   "t1": 14.3,
+   "text": "LINE IS OPEN",
+   "color": "warn",
+   "w": 360
+  }
+ ],
+ "paths": [
+  {
+   "t0": 3.6,
+   "t1": 5.2,
+   "t2": 8.0,
+   "pts": [
+    [
+     7.4,
+     17.2
+    ],
+    [
+     1.6,
+     4.0
+    ]
+   ],
+   "color": "good"
+  },
+  {
+   "t0": 8.3,
+   "t1": 9.3,
+   "t2": 11.0,
+   "pts": [
+    [
+     7.4,
+     17.2
+    ],
+    [
+     7.5,
+     8.6
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 9.4,
+   "t1": 10.2,
+   "t2": 11.0,
+   "pts": [
+    [
+     7.5,
+     8.6
+    ],
+    [
+     2.4,
+     14.0
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 12.4,
+   "t1": 13.8,
+   "t2": 14.3,
+   "pts": [
+    [
+     7.4,
+     17.2
+    ],
+    [
+     8.8,
+     3.4
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 3.9,
+   "t1": 5.6,
+   "pts": [
+    [
+     3.6,
+     9.5
+    ],
+    [
+     6.4,
+     9.5
+    ],
+    [
+     6.4,
+     10.5
+    ],
+    [
+     3.6,
+     10.5
+    ]
+   ],
+   "color": "good"
+  },
+  {
+   "t0": 5.8,
+   "t1": 8.0,
+   "pts": [
+    [
+     0.4,
+     1.0
+    ],
+    [
+     4.4,
+     1.0
+    ],
+    [
+     4.4,
+     6.0
+    ],
+    [
+     0.4,
+     6.0
+    ]
+   ],
+   "color": "good"
+  },
+  {
+   "t0": 11.9,
+   "t1": 14.3,
+   "pts": [
+    [
+     7.2,
+     0.6
+    ],
+    [
+     9.6,
+     0.6
+    ],
+    [
+     9.6,
+     7.0
+    ],
+    [
+     7.2,
+     7.0
+    ]
+   ],
+   "color": "warn"
+  }
+ ],
+ "marks": [
+  {
+   "t": 9.4,
+   "t1": 11.0,
+   "at": "f2",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 13.8,
+   "t1": 14.3,
+   "at": [
+    8.8,
+    3.4
+   ],
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.8,
+   "t1": 8.0,
+   "at": [
+    5,
+    11.9
+   ],
+   "text": "#1 NET: 88 CM IN THE MIDDLE",
+   "color": "good",
+   "w": 620,
+   "size": 40
+  },
+  {
+   "t0": 5.9,
+   "t1": 8.0,
+   "at": [
+    5,
+    13.8
+   ],
+   "text": "#2 LONGER DIAGONAL",
+   "color": "good",
+   "w": 520,
+   "size": 40
+  },
+  {
+   "t0": 8.6,
+   "t1": 11.0,
+   "at": [
+    5,
+    3.4
+   ],
+   "text": "HIGHER NET, LESS COURT",
+   "color": "bad",
+   "w": 560,
+   "size": 40
+  },
+  {
+   "t0": 11.5,
+   "t1": 14.3,
+   "at": [
+    4,
+    12.4
+   ],
+   "text": "#3 LINE ONLY IF OPEN",
+   "color": "warn",
+   "w": 520,
+   "size": 40
+  }
+ ],
+ "flashes": [
+  8.15,
+  11.2
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.3,
+   "parts": [
+    [
+     "CROSS OR LINE?",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 120
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.3,
+   "parts": [
+    [
+     "YOU ARE UNDER ",
+     "#fff"
+    ],
+    [
+     "PRESSURE",
+     "#ff4d4d"
+    ]
+   ],
+   "y": 790,
+   "size": 78
+  }
+ ],
+ "end": {
+  "t0": 14.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "UNDER PRESSURE?",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "GO CROSS.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1020,
+    "size": 140
+   },
+   {
+    "parts": [
+     [
+      "LINE ONLY WHEN IT IS OPEN",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1140,
+    "size": 52
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   3.6,
+   "thud"
+  ],
+  [
+   3.8,
+   "pop"
+  ],
+  [
+   5.9,
+   "pop"
+  ],
+  [
+   8.2,
+   "whoosh"
+  ],
+  [
+   9.3,
+   "thud"
+  ],
+  [
+   10.2,
+   "thud"
+  ],
+  [
+   11.3,
+   "whoosh"
+  ],
+  [
+   12.4,
+   "thud"
+  ],
+  [
+   13.8,
+   "chime"
+  ],
+  [
+   14.4,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Under pressure? Cross court, or down the line?"
+  ],
+  [
+   3.6,
+   "The net is lowest in the middle."
+  ],
+  [
+   5.6,
+   "The diagonal gives you more court."
+  ],
+  [
+   8.3,
+   "Go straight, and they are waiting."
+  ],
+  [
+   11.3,
+   "Only go line when they leave it open."
+  ],
+  [
+   14.5,
+   "Send this to your partner."
+  ]
+ ]
+}

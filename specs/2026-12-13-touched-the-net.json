@@ -1,0 +1,634 @@
+{
+ "id": "touched-the-net",
+ "format": "meme",
+ "duration": 17.0,
+ "fps": 30,
+ "music": "bright",
+ "seed": 132,
+ "source": "FIP Rules of Padel (point lost if a player, racket or anything carried touches the net or posts while the ball is in play); LTA padel official rules page (touching the net during the point loses it)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      13.6
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      11.8
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.0,
+      4.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      5.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.6,
+    11.4,
+    2.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 590,
+   "size": 150
+  },
+  {
+   "t0": 0.1,
+   "t1": 2.6,
+   "parts": [
+    [
+     "GREAT VOLLEY.",
+     "#fff"
+    ]
+   ],
+   "y": 760,
+   "size": 120
+  },
+  {
+   "t0": 0.5,
+   "t1": 2.6,
+   "parts": [
+    [
+     "THEN THE NET.",
+     "#ff4d4d"
+    ]
+   ],
+   "y": 915,
+   "size": 120
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.6,
+   "t1": 8.8,
+   "accent": "#ff4d4d",
+   "tag": {
+    "text": "STILL IN PLAY",
+    "color": "#ff4d4d",
+    "w": 420
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       13.6
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       11.8
+      ],
+      [
+       0.5,
+       6.8,
+       11.6
+      ],
+      [
+       1.6,
+       6.8,
+       10.15
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       4.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       5.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     11.4,
+     2.0,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     11.4,
+     2.0,
+     0.3
+    ],
+    [
+     1.5,
+     7.8,
+     5.0,
+     0.1,
+     1.0
+    ],
+    [
+     2.6,
+     8.6,
+     2.4,
+     1.0,
+     0
+    ],
+    [
+     5.0,
+     8.6,
+     2.4,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.7,
+     "t1": 6.2,
+     "at": [
+      9.0,
+      10.2
+     ],
+     "dz": 1.6,
+     "dy": 0,
+     "text": "TOUCH",
+     "color": "#ff4d4d",
+     "w": 250,
+     "h": 72,
+     "size": 48
+    }
+   ],
+   "zones": [
+    {
+     "t0": 1.6,
+     "t1": 6.2,
+     "pts": [
+      [
+       5.2,
+       9.6
+      ],
+      [
+       8.4,
+       9.6
+      ],
+      [
+       8.4,
+       10.6
+      ],
+      [
+       5.2,
+       10.6
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.8,
+     "at": "n2",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 2.6
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "YOU HIT A ",
+       "#fff"
+      ],
+      [
+       "BEAUTY",
+       "#d6f23a"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.7,
+     "parts": [
+      [
+       "YOU ",
+       "#fff"
+      ],
+      [
+       "TOUCH THE NET",
+       "#ff4d4d"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.8,
+     "parts": [
+      [
+       "BALL NOT ",
+       "#fff"
+      ],
+      [
+       "DEAD YET",
+       "#ff4d4d"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.4,
+    "text": "THEIR POINT",
+    "color": "#ff4d4d",
+    "y": 1180,
+    "size": 130
+   }
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.3,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "THE FIX",
+    "color": "#7dff9a",
+    "w": 280
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       13.6
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       11.8
+      ],
+      [
+       0.5,
+       6.8,
+       11.6
+      ],
+      [
+       1.4,
+       6.8,
+       11.0
+      ],
+      [
+       5.5,
+       6.8,
+       11.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       4.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       5.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     11.4,
+     2.0,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     11.4,
+     2.0,
+     0.3
+    ],
+    [
+     1.5,
+     7.8,
+     5.0,
+     0.1,
+     1.0
+    ],
+    [
+     2.6,
+     8.6,
+     2.4,
+     0.8,
+     0.2
+    ],
+    [
+     3.3,
+     9.0,
+     1.2,
+     0.1,
+     0
+    ],
+    [
+     5.5,
+     9.0,
+     1.2,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 5.5,
+     "pts": [
+      [
+       5.2,
+       10.6
+      ],
+      [
+       8.4,
+       10.6
+      ],
+      [
+       8.4,
+       11.6
+      ],
+      [
+       5.2,
+       11.6
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 3.3,
+     "t1": 5.5,
+     "at": [
+      7.6,
+      2.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "2ND BOUNCE",
+     "color": "#7dff9a",
+     "w": 360,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.4,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 2.6
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "BRAKE ",
+       "#7dff9a"
+      ],
+      [
+       "AFTER THE HIT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "STOP ",
+       "#7dff9a"
+      ],
+      [
+       "SHORT OF THE NET",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.3,
+     "parts": [
+      [
+       "DEAD BALL? ",
+       "#7dff9a"
+      ],
+      [
+       "THEN IT IS SAFE",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.8,
+    "text": "YOUR POINT",
+    "color": "#7dff9a",
+    "y": 1180,
+    "size": 130
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.3,
+  "lines": [
+   {
+    "parts": [
+     [
+      "BALL LIVE?",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "DO NOT TOUCH.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 108
+   },
+   {
+    "parts": [
+     [
+      "NET OR POSTS, BODY OR RACKET",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1130,
+    "size": 46
+   },
+   {
+    "parts": [
+     [
+      "TAG YOUR NET CRASHER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1240,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   3.0,
+   "thud"
+  ],
+  [
+   4.3,
+   "pop"
+  ],
+  [
+   4.4,
+   "tick"
+  ],
+  [
+   6.0,
+   "ding"
+  ],
+  [
+   8.8,
+   "whoosh"
+  ],
+  [
+   9.2,
+   "thud"
+  ],
+  [
+   10.3,
+   "thud"
+  ],
+  [
+   12.1,
+   "thud"
+  ],
+  [
+   12.6,
+   "chime"
+  ],
+  [
+   14.3,
+   "whoosh"
+  ]
+ ]
+}
