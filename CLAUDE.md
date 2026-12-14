@@ -12,10 +12,10 @@ Videos are hosted in this repository. Public URL pattern:
 
 ## Daily routine
 1. `bash tools/setup.sh`. If it fails twice, write `out/FAILED.md` explaining why and stop.
-2. Read `posted.json`, `topics.json` and `learnings.md`. Choose **5 topics** not posted in the last 60 days. Give them **5 different looks** from the style menu below, and avoid the look used in the same slot yesterday. You may invent topics beyond `topics.json` if they are good padel tactics. Every day, at least two videos are voiced and at least two are music only.
+2. Read `posted.json`, `topics.json` and `learnings.md`. Choose **5 topics** not posted in the last 60 days. Give them **5 different looks** from the style menu below, and avoid the look used in the same slot yesterday. You may invent topics beyond `topics.json` if they are good padel tactics. Every video has a voiceover, in every look (Aayan, 2026-12-14). No music only videos. The music preset plays underneath the voice.
 3. Research each topic with web search. Use at least two independent padel coaching or federation sources (Red Bull padel guides, LTA padel, The Padel School, Premier Padel coaches, club coaching sites). Only teach what two sources support. If sources disagree, say the rule is a default and say what changes it, or drop the topic. Write the source names into the spec `source` field. Never copy another account's script, wording or video. Original lessons only.
 4. Write one spec per video (five per day) in `specs/<date>-<id>.json` following `FORMATS.md`. Include `voice`, `sfx` and a `music` preset (vary the preset across the day).
-5. Preview: `python tools/build.py specs/X.json out/X.mp4 --preview`, then look at the stills. Fix overlaps, off-screen text and wrong geometry. Then the full build without `--preview`. If the build says VOICE_UNAVAILABLE, rebuild with `--no-voice` (never ship the robotic fallback).
+5. Preview: `python tools/build.py specs/X.json out/X.mp4 --preview`, then look at the stills. Fix overlaps, off-screen text and wrong geometry. Then the full build without `--preview`. If the build says VOICE_UNAVAILABLE, try once more. If it fails twice, do not ship a music only or robotic version: skip that video and say so in the summary.
 6. Check each final video: duration under 20 seconds, 1080 by 1920, audio present (`ffprobe`), three frames viewed.
 7. Publish: copy MP4s to `videos/YYYY-MM-DD/<id>.mp4`, commit and push to `main`. Confirm each raw URL returns HTTP 200 with `curl -sI`.
 8. Schedule with the Buffer `create_post` tool, one post per channel per video, `mode: customScheduled`, `schedulingType: automatic`. Use `get_account` for the timezone and current time. Spread the day, never post several together: video 1 at 08:00, video 2 at 10:30, video 3 at 13:00, video 4 at 16:00, video 5 at 19:00, UK time. Put the video you expect to perform best (a quiz or a story with the strongest hook) in the 19:00 slot, because UK data shows Instagram and TikTok engagement peaking in the evening and Facebook in the afternoon to evening. Keep at least two and a half hours between videos. BUFFER LIMIT: the account shows a limit of 10 scheduled posts, but 12 scheduled posts were accepted on 2026-12-07, so it is not enforced so far. Five videos on three channels is 15 posts. Schedule in time order, and if `create_post` reports the scheduled post limit, stop, note which posts are not yet scheduled in `posted.json` (`"scheduled": false`), and say so in the summary. Never delete other posts to make room. Never schedule in the past: if the run starts after a slot, move that video to the next free slot. Instagram metadata `{"instagram":{"type":"reel","shouldShareToFeed":true}}`, Facebook `{"facebook":{"type":"reel"}}`, TikTok `{"tiktok":{"title":"<hook, under 90 characters>"}}`. If a `REVIEW_MODE` file exists in the repo root, save drafts instead of scheduling.
@@ -25,15 +25,17 @@ Videos are hosted in this repository. Public URL pattern:
 
 ## Style menu (use five different looks per day, never the same combination two days running)
 Use the matching sample spec as the template, copy it, and change everything: topic, script, geometry, wording.
-1. 3D rally, music only, shot labels (`specs/sample-rally.json`, engine.html)
+1. 3D rally with voiceover, shot labels (`specs/sample-rally.json`, engine.html)
 2. 3D story, story/quiz/myth/choice/drill formats (`specs/lob-depth.json`, `specs/middle-ball-quiz.json`, engine.html)
 3. 3D myth versus fact with voiceover (`specs/sample-voice.json`, engine.html)
 4. 3D explainer with big highlighted subtitles and voiceover (`specs/sample-subtitles.json`, engine.html)
-5. Meme or relatable emotion, POV text, music only (`specs/sample-meme.json`, engine.html)
-6. Top-down comic with speech and thought bubbles, two scenes (`specs/sample-comic.json`, engine2d.html)
+5. Meme or relatable emotion, POV text, with voiceover (`specs/sample-meme.json`, engine.html)
+6. Top-down comic with speech and thought bubbles, two scenes, with voiceover (`specs/sample-comic.json`, engine2d.html)
 7. Top-down tactics board with numbered pink and green reasons, shot cones, voiceover (`specs/sample-board.json`, engine2d.html)
 8. Narrated story with invented characters (Tom and Priya, a club match), word by word subtitles, a header chip with the score or situation (`specs/sample-story.json`, engine.html; `subs` and `chips` also work in engine2d.html)
 Top-down specs set `"engine": "engine2d.html"`. The schema is at the end of FORMATS.md.
+
+The sample specs for looks 1, 5 and 6 have no `voice` field, so add one.
 
 ## Storytelling (a rule for every look, not only one style)
 Do not only state rules. Teach through a short story whenever the topic allows it, at least one video a day.

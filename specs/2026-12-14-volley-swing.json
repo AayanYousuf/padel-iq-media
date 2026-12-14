@@ -666,5 +666,31 @@
    14.0,
    "whoosh"
   ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "A huge swing at a volley?"
+  ],
+  [
+   2.6,
+   "By then, the ball is past you."
+  ],
+  [
+   5.4,
+   "You hit nothing but air."
+  ],
+  [
+   8.8,
+   "Racket in front. Short backswing."
+  ],
+  [
+   11.4,
+   "Step in, and punch it."
+  ],
+  [
+   14.2,
+   "Stop swinging. Punch it."
+  ]
  ]
 }
