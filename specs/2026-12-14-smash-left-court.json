@@ -1,0 +1,1041 @@
+{
+ "id": "smash-left-court",
+ "format": "quiz",
+ "duration": 17.6,
+ "fps": 30,
+ "music": "driven",
+ "seed": 145,
+ "source": "FIP Rules of Padel (rules 13 and 16: out of court play where authorised, ball over the side returned before the second bounce; point lost where not authorised); LTA padel rules page (players may run out through the doors to return a ball that bounced and left the court)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      12.2
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.2,
+      12.8
+     ]
+    ],
+    "skin": 3
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.0,
+      3.0
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.2,
+      3.4
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.2,
+    12.2,
+    2.8,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.1,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       12.8
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       3.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     12.2,
+     2.8,
+     0
+    ],
+    [
+     0.5,
+     3.2,
+     12.2,
+     2.8,
+     0
+    ],
+    [
+     1.3,
+     7.0,
+     5.0,
+     0.1,
+     0
+    ],
+    [
+     1.4,
+     7.0,
+     5.0,
+     0.1,
+     5.0
+    ],
+    [
+     2.8,
+     12.0,
+     3.6,
+     0.6,
+     0
+    ]
+   ]
+  },
+  {
+   "t0": 3.1,
+   "t1": 5.8,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       12.8
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       3.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     12.0,
+     3.6,
+     0.6,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.7,
+     "at": [
+      3.0,
+      6.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "A: YES",
+     "color": "#7fd4ff",
+     "w": 300,
+     "h": 110,
+     "size": 64
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.7,
+     "at": [
+      6.6,
+      15.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "B: NOT YET",
+     "color": "#ffb347",
+     "w": 420,
+     "h": 110,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "t0": 5.8,
+   "t1": 8.0,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       12.8
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       3.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     12.2,
+     2.8,
+     0
+    ],
+    [
+     0.2,
+     3.2,
+     12.2,
+     2.8,
+     0
+    ],
+    [
+     0.9,
+     7.0,
+     5.0,
+     0.1,
+     0
+    ],
+    [
+     1.0,
+     7.0,
+     5.0,
+     0.1,
+     5.0
+    ],
+    [
+     2.2,
+     11.4,
+     3.8,
+     1.6,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.9,
+     "t1": 2.2,
+     "pts": [
+      [
+       6.0,
+       4.0
+      ],
+      [
+       8.0,
+       4.0
+      ],
+      [
+       8.0,
+       6.0
+      ],
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "color": "#d6f23a"
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 10.3,
+   "accent": "#7fd4ff",
+   "tag": {
+    "text": "RUN!",
+    "color": "#7fd4ff",
+    "w": 240
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       12.8
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       3.4
+      ],
+      [
+       0.9,
+       9.8,
+       9.2
+      ],
+      [
+       2.0,
+       11.2,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     8.6,
+     4.6,
+     3.6,
+     0
+    ],
+    [
+     2.3,
+     11.4,
+     4.2,
+     2.0,
+     1.2
+    ]
+   ]
+  },
+  {
+   "t0": 10.3,
+   "t1": 12.5,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "ANSWER: B",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       12.8
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       11.2,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     11.4,
+     4.2,
+     2.0,
+     0
+    ],
+    [
+     0.5,
+     11.2,
+     4.8,
+     1.0,
+     0
+    ],
+    [
+     0.6,
+     11.2,
+     4.8,
+     1.0,
+     4.6
+    ],
+    [
+     1.9,
+     3.0,
+     15.6,
+     0.1,
+     0.4
+    ],
+    [
+     2.2,
+     2.4,
+     17.0,
+     0.7,
+     0
+    ]
+   ],
+   "marks": [
+    {
+     "t": 0.5,
+     "at": "f2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 0.8,
+    "text": "STILL ALIVE",
+    "color": "#7dff9a",
+    "y": 1130,
+    "size": 140
+   }
+  },
+  {
+   "t0": 12.5,
+   "t1": 17.6,
+   "accent": "#ff4d4d",
+   "tag": {
+    "text": "NO WAY OUT",
+    "color": "#ffb347",
+    "w": 360
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       12.8
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       3.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       3.4
+      ],
+      [
+       1.0,
+       8.8,
+       3.6
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     12.2,
+     2.8,
+     0
+    ],
+    [
+     0.5,
+     3.2,
+     12.2,
+     2.8,
+     0
+    ],
+    [
+     1.3,
+     7.0,
+     5.0,
+     0.1,
+     0
+    ],
+    [
+     1.4,
+     7.0,
+     5.0,
+     0.1,
+     5.0
+    ],
+    [
+     2.8,
+     12.0,
+     3.6,
+     0.6,
+     0
+    ]
+   ],
+   "stamp": {
+    "t": 1.5,
+    "text": "YOUR POINT",
+    "color": "#d6f23a",
+    "y": 1130,
+    "size": 140
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "parts": [
+    [
+     "YOUR SMASH ",
+     "#fff"
+    ],
+    [
+     "FLEW OUT",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1000,
+   "size": 92
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.0,
+   "parts": [
+    [
+     "POINT WON?",
+     "#fff"
+    ]
+   ],
+   "y": 1135,
+   "size": 130
+  }
+ ],
+ "voice": [
+  [
+   0.15,
+   "Your smash just left the court. Point won?"
+  ],
+  [
+   3.1,
+   "A, yes. Or B, not yet?"
+  ],
+  [
+   5.9,
+   "It bounced, then cleared the side wall."
+  ],
+  [
+   8.0,
+   "If the court allows it, they can run out."
+  ],
+  [
+   10.3,
+   "It is B. Return it before bounce two."
+  ],
+  [
+   12.5,
+   "No safe way out? Then it is yours."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.18,
+   "words": [
+    "YOUR",
+    "SMASH",
+    "JUST"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 1.18,
+   "t1": 2.22,
+   "words": [
+    "LEFT",
+    "THE",
+    "COURT."
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 2.22,
+   "t1": 2.93,
+   "words": [
+    "POINT",
+    "WON?"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 3.1,
+   "t1": 4.39,
+   "words": [
+    "A,",
+    "YES.",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 4.39,
+   "t1": 5.79,
+   "words": [
+    "B,",
+    "NOT",
+    "YET?"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 5.9,
+   "t1": 6.72,
+   "words": [
+    "IT",
+    "BOUNCED,",
+    "THEN"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 6.72,
+   "t1": 7.29,
+   "words": [
+    "CLEARED",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 7.29,
+   "t1": 7.82,
+   "words": [
+    "SIDE",
+    "WALL."
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 8.0,
+   "t1": 8.59,
+   "words": [
+    "IF",
+    "THE",
+    "COURT"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 8.59,
+   "t1": 9.33,
+   "words": [
+    "ALLOWS",
+    "IT,",
+    "THEY"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 9.33,
+   "t1": 9.92,
+   "words": [
+    "CAN",
+    "RUN",
+    "OUT."
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 10.3,
+   "t1": 10.74,
+   "words": [
+    "IT",
+    "IS",
+    "B."
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 10.74,
+   "t1": 11.58,
+   "words": [
+    "RETURN",
+    "IT",
+    "BEFORE"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 11.58,
+   "t1": 12.17,
+   "words": [
+    "BOUNCE",
+    "TWO."
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 12.5,
+   "t1": 13.4,
+   "words": [
+    "NO",
+    "SAFE",
+    "WAY"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 13.4,
+   "t1": 14.37,
+   "words": [
+    "OUT?",
+    "THEN",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1310
+  },
+  {
+   "t0": 14.37,
+   "t1": 15.12,
+   "words": [
+    "IS",
+    "YOURS."
+   ],
+   "size": 60,
+   "y": 1310
+  }
+ ],
+ "end": {
+  "t0": 15.1,
+  "lines": [
+   {
+    "parts": [
+     [
+      "B. ",
+      "#7dff9a"
+     ],
+     [
+      "NOT YET.",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "OUT OF COURT PLAY ALLOWED?",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 58
+   },
+   {
+    "parts": [
+     [
+      "THEY CAN CHASE IT",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1075,
+    "size": 58
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A OR B?",
+      "#fff"
+     ]
+    ],
+    "y": 1180,
+    "size": 60
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1280,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.5,
+   "thud"
+  ],
+  [
+   1.3,
+   "thud"
+  ],
+  [
+   2.0,
+   "whoosh"
+  ],
+  [
+   3.2,
+   "pop"
+  ],
+  [
+   4.1,
+   "pop"
+  ],
+  [
+   6.7,
+   "thud"
+  ],
+  [
+   8.0,
+   "whoosh"
+  ],
+  [
+   10.8,
+   "thud"
+  ],
+  [
+   11.1,
+   "ding"
+  ],
+  [
+   13.8,
+   "thud"
+  ],
+  [
+   14.0,
+   "chime"
+  ],
+  [
+   15.1,
+   "whoosh"
+  ]
+ ]
+}

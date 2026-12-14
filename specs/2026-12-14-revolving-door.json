@@ -1,0 +1,689 @@
+{
+ "id": "revolving-door",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 16.6,
+ "fps": 30,
+ "music": "driven",
+ "seed": 142,
+ "source": "PlaySmash and AceOne padel partner communication (the chasing player calls switch, the partner crosses to cover the open side); Padel Rules partner communication (switch call when a lob forces a side swap); The Padel Lounge beginner doubles tactics (switch only when a player is pulled well out of their lane)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     2.8,
+     12.4
+    ],
+    [
+     0.8,
+     2.8,
+     12.4
+    ],
+    [
+     2.0,
+     2.9,
+     13.8
+    ],
+    [
+     5.6,
+     2.9,
+     13.8
+    ],
+    [
+     7.3,
+     7.2,
+     15.6
+    ],
+    [
+     11.0,
+     7.2,
+     15.6
+    ],
+    [
+     11.1,
+     2.8,
+     12.4
+    ],
+    [
+     11.6,
+     2.8,
+     12.4
+    ],
+    [
+     12.7,
+     2.6,
+     16.0
+    ],
+    [
+     16.6,
+     2.6,
+     16.0
+    ]
+   ],
+   "skin": 1
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.2,
+     12.4
+    ],
+    [
+     2.8,
+     7.2,
+     12.4
+    ],
+    [
+     4.0,
+     5.2,
+     16.4
+    ],
+    [
+     5.4,
+     2.7,
+     18.4
+    ],
+    [
+     11.0,
+     2.7,
+     18.4
+    ],
+    [
+     11.1,
+     7.2,
+     12.4
+    ],
+    [
+     11.8,
+     7.2,
+     12.4
+    ],
+    [
+     12.9,
+     7.2,
+     15.6
+    ],
+    [
+     16.6,
+     7.2,
+     15.6
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     2.6,
+     3.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.4,
+     5.0
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   2.6,
+   3.2,
+   0.9,
+   0
+  ],
+  [
+   0.3,
+   2.6,
+   3.2,
+   0.9,
+   5.0
+  ],
+  [
+   2.3,
+   2.4,
+   18.0,
+   0.1,
+   1.0
+  ],
+  [
+   3.4,
+   2.2,
+   19.8,
+   1.4,
+   0.3
+  ],
+  [
+   5.5,
+   2.5,
+   18.0,
+   0.8,
+   0
+  ],
+  [
+   7.6,
+   2.5,
+   18.0,
+   0.8,
+   0
+  ],
+  [
+   7.7,
+   2.5,
+   18.0,
+   0.8,
+   5.0
+  ],
+  [
+   10.0,
+   6.8,
+   2.6,
+   0.1,
+   0.3
+  ],
+  [
+   10.9,
+   7.4,
+   1.0,
+   0.5,
+   0
+  ],
+  [
+   11.1,
+   2.6,
+   3.2,
+   0.9,
+   0
+  ],
+  [
+   11.3,
+   2.6,
+   3.2,
+   0.9,
+   4.0
+  ],
+  [
+   12.8,
+   2.6,
+   15.6,
+   1.0,
+   0
+  ],
+  [
+   12.9,
+   2.6,
+   15.6,
+   1.0,
+   4.0
+  ],
+  [
+   14.6,
+   6.0,
+   3.0,
+   0.1,
+   0.3
+  ],
+  [
+   16.6,
+   6.4,
+   2.0,
+   0.3,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 5.6,
+   "text": "LOB OVER YOUR PARTNER",
+   "color": "warn",
+   "w": 620
+  },
+  {
+   "t0": 5.6,
+   "t1": 11.0,
+   "text": "THE REVOLVING DOOR",
+   "color": "lime",
+   "w": 560
+  },
+  {
+   "t0": 11.1,
+   "t1": 13.6,
+   "text": "THEY CAN REACH IT",
+   "color": "good",
+   "w": 500
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.3,
+   "t1": 2.3,
+   "t2": 4.0,
+   "pts": [
+    [
+     2.6,
+     3.2
+    ],
+    [
+     2.4,
+     18.0
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 2.8,
+   "t1": 5.3,
+   "t2": 11.0,
+   "pts": [
+    [
+     7.2,
+     12.4
+    ],
+    [
+     5.2,
+     16.4
+    ],
+    [
+     2.7,
+     18.4
+    ]
+   ],
+   "color": "sky",
+   "solid": true
+  },
+  {
+   "t0": 5.8,
+   "t1": 7.3,
+   "t2": 11.0,
+   "pts": [
+    [
+     2.9,
+     13.8
+    ],
+    [
+     4.8,
+     13.6
+    ],
+    [
+     7.2,
+     15.6
+    ]
+   ],
+   "color": "lime",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1.6,
+   "t1": 4.2,
+   "pts": [
+    [
+     0.3,
+     16.0
+    ],
+    [
+     5.0,
+     16.0
+    ],
+    [
+     5.0,
+     19.7
+    ],
+    [
+     0.3,
+     19.7
+    ]
+   ],
+   "color": "bad"
+  }
+ ],
+ "marks": [
+  {
+   "t": 13.0,
+   "t1": 13.6,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.0,
+   "t1": 5.6,
+   "at": [
+    6.6,
+    18.9
+   ],
+   "text": "#1 SHOUT SWITCH",
+   "color": "sky",
+   "w": 440
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.2,
+   "at": [
+    5,
+    11.3
+   ],
+   "text": "#2 PARTNER SLIDES ACROSS",
+   "color": "good",
+   "w": 620,
+   "size": 40
+  },
+  {
+   "t0": 8.6,
+   "t1": 11.0,
+   "at": [
+    5,
+    4.6
+   ],
+   "text": "#3 BOTH MOVE, NO GAP",
+   "color": "good",
+   "w": 560,
+   "size": 42
+  },
+  {
+   "t0": 11.5,
+   "t1": 13.6,
+   "at": [
+    5,
+    18.4
+   ],
+   "text": "NO SWITCH: MOVE AS A PAIR",
+   "color": "warn",
+   "w": 640,
+   "size": 40
+  }
+ ],
+ "flashes": [
+  11.05
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "parts": [
+    [
+     "CAN THEY ",
+     "#fff"
+    ],
+    [
+     "SWAP?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 640,
+   "size": 120
+  }
+ ],
+ "end": {
+  "t0": 13.7,
+  "lines": [
+   {
+    "parts": [
+     [
+      "PARTNER STUCK?",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 115
+   },
+   {
+    "parts": [
+     [
+      "SWITCH.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1020,
+    "size": 150
+   },
+   {
+    "parts": [
+     [
+      "PARTNER CAN REACH IT? STAY",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1140,
+    "size": 52
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   2.3,
+   "thud"
+  ],
+  [
+   3.0,
+   "pop"
+  ],
+  [
+   5.8,
+   "whoosh"
+  ],
+  [
+   6.0,
+   "pop"
+  ],
+  [
+   7.7,
+   "thud"
+  ],
+  [
+   8.6,
+   "pop"
+  ],
+  [
+   11.05,
+   "whoosh"
+  ],
+  [
+   12.8,
+   "thud"
+  ],
+  [
+   13.0,
+   "ding"
+  ],
+  [
+   13.7,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Lob over your partner, and they cannot get back?"
+  ],
+  [
+   2.75,
+   "You go behind them. Shout, switch!"
+  ],
+  [
+   5.8,
+   "They slide across to your side."
+  ],
+  [
+   8.3,
+   "Picture a revolving door. No gap."
+  ],
+  [
+   11.4,
+   "If they can reach it, stay home."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.78,
+   "words": [
+    "LOB",
+    "OVER",
+    "YOUR"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 0.78,
+   "t1": 1.59,
+   "words": [
+    "PARTNER,",
+    "AND",
+    "THEY"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 1.59,
+   "t1": 2.36,
+   "words": [
+    "CANNOT",
+    "GET",
+    "BACK?"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 2.75,
+   "t1": 3.85,
+   "words": [
+    "YOU",
+    "GO",
+    "BEHIND"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 3.85,
+   "t1": 5.51,
+   "words": [
+    "THEM.",
+    "SHOUT,",
+    "SWITCH!"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 5.8,
+   "t1": 6.65,
+   "words": [
+    "THEY",
+    "SLIDE",
+    "ACROSS"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 6.65,
+   "t1": 7.31,
+   "words": [
+    "TO",
+    "YOUR",
+    "SIDE."
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 8.3,
+   "t1": 9.79,
+   "words": [
+    "PICTURE",
+    "A",
+    "REVOLVING"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 9.79,
+   "t1": 10.84,
+   "words": [
+    "DOOR.",
+    "NO",
+    "GAP."
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 11.4,
+   "t1": 12.0,
+   "words": [
+    "IF",
+    "THEY",
+    "CAN"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 12.0,
+   "t1": 12.51,
+   "words": [
+    "REACH",
+    "IT,"
+   ],
+   "size": 56,
+   "y": 1070
+  },
+  {
+   "t0": 12.51,
+   "t1": 13.06,
+   "words": [
+    "STAY",
+    "HOME."
+   ],
+   "size": 56,
+   "y": 1070
+  }
+ ]
+}
