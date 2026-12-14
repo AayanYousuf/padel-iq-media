@@ -2,6 +2,10 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-14
+EXPERIMENT: "one picture" board, an invented analogy named on screen (THE REVOLVING DOOR, `revolving-door`, 10:30) for swapping sides when a lob goes over your partner. Compare watch time and saves with plain tactics boards over 2 to 4 weeks.
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00.
+
 ## 2026-12-13 (weekly review, 6 to 13 December)
 Totals (Buffer): Instagram 32 posts, 6,657 views, reach 5,672, 11 shares, 6 saves, 0 follows, average watch 6.6 s. TikTok 30 posts, 881 views, reach 435, 1 share, average watch 4.4 s. Facebook 31 posts, reach 5,714, 3 shares, 17 clicks (no watch time reported).
 Best: `who-plays-left` (10 Dec, 13:00, narrated story, hook "Best player on the left?"): Instagram 1,461 views, reach 1,091, 2 shares, 4 saves, average watch 15.0 s. Most shares: `not-on-the-net` (myth, 13:00) with 5.

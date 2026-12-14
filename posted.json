@@ -402,6 +402,56 @@
    "hook": "They only hit to Priya. What should Tom do?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-14",
+   "id": "rob-flat-out",
+   "look": "6 top-down comic (music only, chill)",
+   "topic": "defending: slow the ball, aim at their feet (ROB REPORT #6)",
+   "slot": "08:00",
+   "source": "LTA padel, why placement beats power (hard shots come off the glass to well placed opponents; softer balls to the feet force an upward return); The Padel School, learn to play slow balls (slow the rally down against hard hitting)",
+   "hook": "Stop blasting from the back",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-14",
+   "id": "revolving-door",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "lob over your partner: when to switch (EXPERIMENT: one picture, revolving door)",
+   "slot": "10:30",
+   "source": "PlaySmash and AceOne padel partner communication (the chasing player calls switch, the partner crosses to cover the open side); Padel Rules partner communication (switch call when a lob forces a side swap); The Padel Lounge beginner doubles tactics (switch only when a player is pulled well out of their lane)",
+   "hook": "Can they swap?",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-14",
+   "id": "off-your-glass",
+   "look": "8 narrated story, Tom and Priya (voiced, bright)",
+   "topic": "ball off your back glass: attack or lob, decided by height and balance",
+   "slot": "13:00",
+   "source": "Padel Underground bajada guide (attack only a high, clean rebound; lift it back if low, tight to the glass or off balance); Padelmesh bajada technique (needs a comfortable height, otherwise play a safer shot); Padel Rules bajada (skip it below knee height or off balance); LTA padel how to play off the back glass",
+   "hook": "Attack it?",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-14",
+   "id": "volley-swing",
+   "look": "5 meme POV (music only, bright)",
+   "topic": "volley with a short punch, not a huge swing",
+   "slot": "16:00",
+   "source": "LTA padel volley tips (short, sharp racket path, contact out in front, step in); Padel Underground padel volley guide (racket kept in front, short punch, a full backswing is a common error)",
+   "hook": "POV: a huge swing at a volley",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-14",
+   "id": "smash-left-court",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "rule: ball bounces and leaves over the side wall, out of court play",
+   "slot": "19:00",
+   "source": "FIP Rules of Padel (rules 13 and 16: out of court play where authorised, ball over the side returned before the second bounce; point lost where not authorised); LTA padel rules page (players may run out through the doors to return a ball that bounced and left the court)",
+   "hook": "Your smash flew out. Point won?",
+   "scheduled": true
   }
  ]
 }
