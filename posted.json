@@ -452,6 +452,61 @@
    "source": "FIP Rules of Padel (rules 13 and 16: out of court play where authorised, ball over the side returned before the second bounce; point lost where not authorised); LTA padel rules page (players may run out through the doors to return a ball that bounced and left the court)",
    "hook": "Your smash flew out. Point won?",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-15",
+   "id": "pick-one-player",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "target one opponent, about 7 in 10",
+   "slot": "08:00",
+   "source": "Padel Browser, how to beat a stronger pair (target the weaker player, about 70 percent of balls, hit behind a stronger partner who covers too much); HEAD padel tactics (focus on one player); Total Padel, the fridge (about 70 to 30, vary the shots)",
+   "hook": "Stop sharing the ball",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-15",
+   "id": "it-was-going-out",
+   "look": "3 myth versus fact (voiced, chill)",
+   "topic": "rule: ball going out touches you before bouncing",
+   "slot": "10:30",
+   "source": "FIP Rules of Padel, rule 13 (point lost if the ball touches a player or anything worn, apart from the racket); LTA padel rules page (you lose the point if the ball touches you, your partner or anything you are wearing)",
+   "hook": "It was going out. Your point?",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-15",
+   "id": "rob-low-racket",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "racket up at chest height at the net (ROB REPORT #7)",
+   "slot": "13:00",
+   "source": "The Padel School, ready position at net (keep the racket up, a low racket means late contact and balls sailing to the back glass, stay ready while your partner plays); PadelPoint common net mistakes (racket ready at chest height)",
+   "hook": "Rob, lift your racket",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-15",
+   "id": "room-off-the-glass",
+   "look": "4 3D explainer with subtitles (voiced, driven)",
+   "topic": "back glass: give the ball room, then step in",
+   "slot": "16:00",
+   "source": "The Padel School, struggling with the back glass (leave space, move back and slightly to the side, you can step forward but cannot fix being cramped); LTA padel, how to play off the back glass (turn side on, early racket, quick small steps, swing low to high)",
+   "hook": "Stop crowding the glass",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-15",
+   "id": "lefty-which-side",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "which side a left handed player takes",
+   "slot": "19:00",
+   "source": "Padel Browser, left side versus right side (a lefty usually plays the right so both forehands cover the middle); JustPadel, left and right positions (mixed handed pairs keep forehands on the inside, left hander on the right)",
+   "hook": "Which side for the lefty?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }

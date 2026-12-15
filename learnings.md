@@ -2,6 +2,9 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-15
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00. The 3D engine now takes `lefty: true` on a player (racket in the other hand). No new experiment (this week's is the 2026-12-14 one picture board). The 2026-12-08 Facebook serve-then-move post still shows an error in Buffer (left in place).
+
 ## 2026-12-14
 EXPERIMENT: "one picture" board, an invented analogy named on screen (THE REVOLVING DOOR, `revolving-door`, 10:30) for swapping sides when a lob goes over your partner. Compare watch time and saves with plain tactics boards over 2 to 4 weeks.
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00.
