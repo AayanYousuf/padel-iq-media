@@ -1,0 +1,660 @@
+{
+ "id": "rob-low-racket",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 16.6,
+ "fps": 30,
+ "music": "bright",
+ "seed": 153,
+ "source": "The Padel School, ready position at net (keep the racket up, a low racket means late contact and balls sailing to the back glass, stay ready while your partner plays); PadelPoint common net mistakes (racket ready at chest height)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     12.2
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.2,
+     12.2
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     3.2
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.2,
+   3.4,
+   1.0,
+   0
+  ],
+  [
+   2.7,
+   3.2,
+   3.4,
+   1.0,
+   0.4
+  ],
+  [
+   3.5,
+   3.0,
+   12.0,
+   0.9,
+   0
+  ],
+  [
+   3.6,
+   3.0,
+   12.0,
+   0.9,
+   3.4
+  ],
+  [
+   5.3,
+   3.4,
+   0.1,
+   1.6,
+   0
+  ],
+  [
+   5.9,
+   3.6,
+   1.2,
+   0.1,
+   0
+  ],
+  [
+   8.4,
+   7.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   8.8,
+   7.0,
+   3.6,
+   1.0,
+   0.4
+  ],
+  [
+   9.8,
+   3.0,
+   12.0,
+   1.4,
+   0
+  ],
+  [
+   9.9,
+   3.0,
+   12.0,
+   1.4,
+   0.2
+  ],
+  [
+   10.7,
+   8.6,
+   6.6,
+   0.1,
+   0.2
+  ],
+  [
+   11.4,
+   9.4,
+   4.6,
+   0.5,
+   0
+  ],
+  [
+   11.6,
+   7.2,
+   12.0,
+   1.2,
+   0
+  ],
+  [
+   12.2,
+   7.2,
+   12.0,
+   1.2,
+   0.8
+  ],
+  [
+   13.4,
+   3.2,
+   3.4,
+   1.0,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 13.6,
+   "text": "ROB REPORT #7",
+   "color": "lime",
+   "w": 380
+  }
+ ],
+ "paths": [
+  {
+   "t0": 2.7,
+   "t1": 3.5,
+   "t2": 8.2,
+   "pts": [
+    [
+     3.2,
+     3.4
+    ],
+    [
+     3.0,
+     12.0
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 3.6,
+   "t1": 5.3,
+   "t2": 8.2,
+   "pts": [
+    [
+     3.0,
+     12.0
+    ],
+    [
+     3.4,
+     0.1
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 8.8,
+   "t1": 9.8,
+   "t2": 11.4,
+   "pts": [
+    [
+     7.0,
+     3.6
+    ],
+    [
+     3.0,
+     12.0
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 9.9,
+   "t1": 10.7,
+   "t2": 13.4,
+   "pts": [
+    [
+     3.0,
+     12.0
+    ],
+    [
+     8.6,
+     6.6
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 5.2,
+   "t1": 7.8,
+   "pts": [
+    [
+     0.6,
+     0.0
+    ],
+    [
+     6.0,
+     0.0
+    ],
+    [
+     6.0,
+     1.4
+    ],
+    [
+     0.6,
+     1.4
+    ]
+   ],
+   "color": "bad"
+  }
+ ],
+ "marks": [
+  {
+   "t": 5.4,
+   "t1": 8.0,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 10.8,
+   "t1": 13.4,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.4,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB, LIFT\nYOUR RACKET",
+   "kind": "sticker",
+   "size": 76,
+   "w": 620,
+   "color": "lime"
+  },
+  {
+   "t0": 0.9,
+   "t1": 2.7,
+   "at": "n1",
+   "text": "Just resting it.",
+   "kind": "think",
+   "w": 360,
+   "dy": 130
+  },
+  {
+   "t0": 3.4,
+   "t1": 4.8,
+   "at": "n1",
+   "text": "Wait, wait!",
+   "kind": "say",
+   "w": 300
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.0,
+   "at": "n2",
+   "text": "Knees, Rob. Really?",
+   "kind": "say",
+   "w": 400,
+   "dy": 130
+  },
+  {
+   "t0": 10.6,
+   "t1": 12.0,
+   "at": "f1",
+   "text": "He was ready?!",
+   "kind": "say",
+   "w": 360
+  },
+  {
+   "t0": 12.0,
+   "t1": 13.5,
+   "at": "n1",
+   "text": "Staying ready, partner!",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.9,
+   "t1": 5.3,
+   "at": [
+    5,
+    16.2
+   ],
+   "text": "RACKET AT HIS KNEES:\nLATE",
+   "color": "bad",
+   "w": 580
+  },
+  {
+   "t0": 5.4,
+   "t1": 8.3,
+   "at": [
+    5,
+    16.2
+   ],
+   "text": "LATE CONTACT:\nTHE BALL SAILS LONG",
+   "color": "bad",
+   "w": 580
+  },
+  {
+   "t0": 8.6,
+   "t1": 11.3,
+   "at": [
+    5,
+    16.2
+   ],
+   "text": "RACKET UP, CHEST HEIGHT",
+   "color": "good",
+   "w": 640
+  },
+  {
+   "t0": 11.5,
+   "t1": 13.5,
+   "at": [
+    5,
+    16.2
+   ],
+   "text": "PARTNER HITTING?\nSTILL UP",
+   "color": "good",
+   "w": 540
+  }
+ ],
+ "flashes": [
+  8.3
+ ],
+ "end": {
+  "t0": 13.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "RACKET UP",
+      "#fff"
+     ]
+    ],
+    "y": 870,
+    "size": 140
+   },
+   {
+    "parts": [
+     [
+      "CHEST HEIGHT",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "BEFORE THEY HIT THE BALL",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1135,
+    "size": 54
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   2.7,
+   "thud"
+  ],
+  [
+   3.5,
+   "thud"
+  ],
+  [
+   5.3,
+   "thud"
+  ],
+  [
+   5.4,
+   "pop"
+  ],
+  [
+   6.0,
+   "pop"
+  ],
+  [
+   8.3,
+   "whoosh"
+  ],
+  [
+   8.8,
+   "thud"
+  ],
+  [
+   9.9,
+   "thud"
+  ],
+  [
+   10.8,
+   "ding"
+  ],
+  [
+   12.2,
+   "thud"
+  ],
+  [
+   13.6,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob is at the net, racket by his knees."
+  ],
+  [
+   2.7,
+   "They drive. Rob is still lifting it."
+  ],
+  [
+   6.0,
+   "Late contact, and it sails long."
+  ],
+  [
+   8.6,
+   "Racket up, chest height, before they hit."
+  ],
+  [
+   11.4,
+   "Even while your partner plays the ball."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.68,
+   "words": [
+    "ROB",
+    "IS",
+    "AT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 0.68,
+   "t1": 1.55,
+   "words": [
+    "THE",
+    "NET,",
+    "RACKET"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.55,
+   "t1": 2.31,
+   "words": [
+    "BY",
+    "HIS",
+    "KNEES."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.7,
+   "t1": 3.92,
+   "words": [
+    "THEY",
+    "DRIVE.",
+    "ROB"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.92,
+   "t1": 4.57,
+   "words": [
+    "IS",
+    "STILL"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.57,
+   "t1": 5.46,
+   "words": [
+    "LIFTING",
+    "IT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.0,
+   "t1": 6.99,
+   "words": [
+    "LATE",
+    "CONTACT,",
+    "AND"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.99,
+   "t1": 7.8,
+   "words": [
+    "IT",
+    "SAILS",
+    "LONG."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.52,
+   "words": [
+    "RACKET",
+    "UP,",
+    "CHEST"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.52,
+   "t1": 10.32,
+   "words": [
+    "HEIGHT,",
+    "BEFORE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.32,
+   "t1": 10.83,
+   "words": [
+    "THEY",
+    "HIT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.4,
+   "t1": 12.08,
+   "words": [
+    "EVEN",
+    "WHILE",
+    "YOUR"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.08,
+   "t1": 12.67,
+   "words": [
+    "PARTNER",
+    "PLAYS"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.67,
+   "t1": 13.08,
+   "words": [
+    "THE",
+    "BALL."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}

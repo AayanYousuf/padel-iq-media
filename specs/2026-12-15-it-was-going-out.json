@@ -1,0 +1,1038 @@
+{
+ "id": "it-was-going-out",
+ "engine": "engine.html",
+ "format": "myth",
+ "duration": 17.0,
+ "fps": 30,
+ "music": "chill",
+ "seed": 152,
+ "source": "FIP Rules of Padel, rule 13 (point lost if the ball touches a player or anything worn, apart from the racket); LTA padel rules page (you lose the point if the ball touches you, your partner or anything you are wearing)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      17.2
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      16.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      6.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      6.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.8,
+    6.0,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.3,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     6.0,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     6.0,
+     1.0,
+     3.0
+    ],
+    [
+     1.8,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     1.9,
+     3.2,
+     17.2,
+     1.3,
+     0.3
+    ],
+    [
+     2.6,
+     3.9,
+     15.2,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.3,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 3.3,
+   "t1": 6.3,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     6.0,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     6.0,
+     1.0,
+     3.0
+    ],
+    [
+     1.8,
+     3.2,
+     17.2,
+     1.5,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.0,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.3,
+     "t1": 3.0,
+     "pts": [
+      [
+       1,
+       18
+      ],
+      [
+       6,
+       18
+      ],
+      [
+       6,
+       20
+      ],
+      [
+       1,
+       20
+      ]
+     ],
+     "color": "#ffb347"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.3,
+     "at": [
+      5,
+      11
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0
+    }
+   ],
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 240
+   }
+  },
+  {
+   "t0": 6.3,
+   "t1": 8.9,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     6.0,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     6.0,
+     1.0,
+     3.0
+    ],
+    [
+     1.8,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     1.9,
+     3.2,
+     17.2,
+     1.3,
+     0.3
+    ],
+    [
+     2.6,
+     3.9,
+     15.2,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.6,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.9,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 2.0,
+    "text": "IT HIT TOM",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 150
+   },
+   "tag": {
+    "text": "WATCH",
+    "color": "#ffb347",
+    "w": 260
+   }
+  },
+  {
+   "t0": 8.9,
+   "t1": 12.0,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.9,
+     15.2,
+     0.1,
+     0
+    ]
+   ],
+   "stamp": {
+    "t": 0.9,
+    "text": "POINT LOST",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 160
+   },
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 3.1,
+     "pts": [
+      [
+       2.2,
+       16.2
+      ],
+      [
+       4.2,
+       16.2
+      ],
+      [
+       4.2,
+       18.2
+      ],
+      [
+       2.2,
+       18.2
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "marks": [
+    {
+     "t": 0.6,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 240
+   }
+  },
+  {
+   "t0": 12.0,
+   "t1": 17.0,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ],
+      [
+       1.0,
+       1.3,
+       16.6
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     6.0,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     6.0,
+     1.0,
+     3.0
+    ],
+    [
+     2.0,
+     3.2,
+     20.0,
+     1.8,
+     0
+    ],
+    [
+     2.6,
+     3.3,
+     19.0,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.4,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.3,
+     "t1": 2.6,
+     "pts": [
+      [
+       0.3,
+       15.6
+      ],
+      [
+       2.4,
+       15.6
+      ],
+      [
+       2.4,
+       17.8
+      ],
+      [
+       0.3,
+       17.8
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 2.0,
+    "text": "YOUR POINT",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 150
+   },
+   "tag": {
+    "text": "DO THIS",
+    "color": "#7dff9a",
+    "w": 290
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "parts": [
+    [
+     "IT WAS ",
+     "#fff"
+    ],
+    [
+     "GOING OUT",
+     "#d6f23a"
+    ]
+   ],
+   "y": 600,
+   "size": 100
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.0,
+   "parts": [
+    [
+     "YOUR POINT?",
+     "#fff"
+    ]
+   ],
+   "y": 735,
+   "size": 130
+  },
+  {
+   "t0": 3.4,
+   "t1": 6.1,
+   "parts": [
+    [
+     "\"IT WAS OUT,",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 100
+  },
+  {
+   "t0": 3.6,
+   "t1": 6.1,
+   "parts": [
+    [
+     "SO WE WIN IT\"",
+     "#ffb347"
+    ]
+   ],
+   "y": 765,
+   "size": 100
+  }
+ ],
+ "end": {
+  "t0": 14.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "NOT BOUNCED YET?",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 104
+   },
+   {
+    "parts": [
+     [
+      "DO NOT TOUCH IT",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1000,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "YOU LOSE THE POINT IF IT HITS YOU",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1120,
+    "size": 48
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   1.9,
+   "thud"
+  ],
+  [
+   3.3,
+   "pop"
+  ],
+  [
+   5.6,
+   "tick"
+  ],
+  [
+   6.3,
+   "whoosh"
+  ],
+  [
+   6.6,
+   "thud"
+  ],
+  [
+   8.2,
+   "thud"
+  ],
+  [
+   9.8,
+   "thud"
+  ],
+  [
+   12.0,
+   "chime"
+  ],
+  [
+   14.0,
+   "ding"
+  ],
+  [
+   14.6,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "It was flying long, and it hit you. Your point?"
+  ],
+  [
+   3.4,
+   "Myth. It was going out, so we win it."
+  ],
+  [
+   6.45,
+   "It clips Tom before it ever bounces."
+  ],
+  [
+   9.05,
+   "Fact. Touch it, and you lose the point."
+  ],
+  [
+   12.2,
+   "So step aside, and let it fly."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.05,
+   "words": [
+    "IT",
+    "WAS",
+    "FLYING"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 1.05,
+   "t1": 1.88,
+   "words": [
+    "LONG,",
+    "AND",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 1.88,
+   "t1": 2.44,
+   "words": [
+    "HIT",
+    "YOU."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 2.44,
+   "t1": 3.2,
+   "words": [
+    "YOUR",
+    "POINT?"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 3.4,
+   "t1": 4.32,
+   "words": [
+    "MYTH.",
+    "IT",
+    "WAS"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 4.32,
+   "t1": 5.32,
+   "words": [
+    "GOING",
+    "OUT,",
+    "SO"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 5.32,
+   "t1": 6.09,
+   "words": [
+    "WE",
+    "WIN",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 6.45,
+   "t1": 7.1,
+   "words": [
+    "IT",
+    "CLIPS",
+    "TOM"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 7.1,
+   "t1": 7.59,
+   "words": [
+    "BEFORE",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 7.59,
+   "t1": 8.3,
+   "words": [
+    "EVER",
+    "BOUNCES."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 9.05,
+   "t1": 10.13,
+   "words": [
+    "FACT.",
+    "TOUCH",
+    "IT,"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 10.13,
+   "t1": 10.99,
+   "words": [
+    "AND",
+    "YOU",
+    "LOSE"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 10.99,
+   "t1": 11.71,
+   "words": [
+    "THE",
+    "POINT."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 12.2,
+   "t1": 13.18,
+   "words": [
+    "SO",
+    "STEP",
+    "ASIDE,"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 13.18,
+   "t1": 13.68,
+   "words": [
+    "AND",
+    "LET"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 13.68,
+   "t1": 14.17,
+   "words": [
+    "IT",
+    "FLY."
+   ],
+   "size": 60,
+   "y": 1400
+  }
+ ]
+}
