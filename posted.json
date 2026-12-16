@@ -507,6 +507,61 @@
    "hook": "Which side for the lefty?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-16",
+   "id": "serve-to-reach-net",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "serve to reach the net: slower or glass serve, move up with your partner",
+   "slot": "08:00",
+   "source": "LTA padel, how to serve (serve is a tactical shot to get to the net, very few serves unreturnable, avoid big power, side glass); HEAD, how to serve in padel (slower or glass serve gives more time to reach the net); Padel Browser, how to serve (serve, split step and advance with your partner)",
+   "hook": "Stop serving for aces",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-16",
+   "id": "read-the-lob",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "read the lob early: racket under the ball, turn side on, step back",
+   "slot": "10:30",
+   "source": "The Padel School, tactics against lobbers (racket under the ball means expect a lob and step back, hitting down means prepare to volley); Ely Padel Club on LTA ClubSpark, how to deal with lobs (watch the racket angle, turn sideways, small balanced steps back)",
+   "hook": "Stop getting caught by the lob",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-16",
+   "id": "second-serve-safe",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "second serve: land it first, flat to the middle, then move up",
+   "slot": "13:00",
+   "source": "HEAD, how to serve in padel (safer second serve, one you can always land, flat to the centre, double fault is a free point); Padel Browser, how to serve (reliability before pace, serve and advance with your partner)",
+   "hook": "Second serve. Should Tom go big?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-16",
+   "id": "rob-decide-early",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "decide the overhead early and commit (ROB REPORT #8)",
+   "slot": "16:00",
+   "source": "Ely Padel Club on LTA ClubSpark, how to deal with lobs (decide the overhead early, pick a shot and stick with it, changing mid swing loses the net); The Padel School, which smash should you use (decide attacking or defending first)",
+   "hook": "Rob, decide early",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-16",
+   "id": "serve-above-waist",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "serve rule: bounce first, contact at or below the waist",
+   "slot": "19:00",
+   "source": "LTA padel official rules (bounce first, underarm, below waist height after the bounce); Padel Browser, illegal padel serves (FIP rule 6.4: at or below waist level, one foot on the ground); HEAD, how to serve in padel (underarm, after one bounce, waist height or below)",
+   "hook": "Serve above your waist. Legal?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }

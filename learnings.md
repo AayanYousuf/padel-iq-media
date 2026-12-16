@@ -2,6 +2,9 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-16
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 8, 6 and 2, none repeating yesterday's look in the same slot). ROB REPORT #8 posted (16:00). No new experiment today (this week's is the 2026-12-14 one picture board). Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it. The 2026-12-08 Facebook serve-then-move post still shows an error in Buffer (left in place).
+
 ## 2026-12-15
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00. The 3D engine now takes `lefty: true` on a player (racket in the other hand). No new experiment (this week's is the 2026-12-14 one picture board). The 2026-12-08 Facebook serve-then-move post still shows an error in Buffer (left in place).
 
