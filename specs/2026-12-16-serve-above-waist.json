@@ -1,0 +1,980 @@
+{
+ "id": "serve-above-waist",
+ "engine": "engine.html",
+ "format": "quiz",
+ "duration": 16.4,
+ "fps": 30,
+ "music": "driven",
+ "seed": 165,
+ "source": "LTA padel official rules (the ball must bounce before you hit it, underarm, below waist height after the bounce); Padel Browser, illegal padel serves and common faults (FIP rule 6.4: contact at or below waist level, with at least one foot on the ground); HEAD, how to serve in padel (serve underarm, after one bounce, at waist height or below)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.4,
+      19.4
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.0,
+      14.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.0,
+      2.2
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      6.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.4,
+    19.4,
+    1.5,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 2.8,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       19.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     19.4,
+     0.1,
+     0
+    ],
+    [
+     0.6,
+     7.4,
+     19.4,
+     1.5,
+     0
+    ],
+    [
+     1.4,
+     7.4,
+     19.4,
+     1.5,
+     0.6
+    ],
+    [
+     2.6,
+     3.0,
+     6.2,
+     0.1,
+     0
+    ]
+   ]
+  },
+  {
+   "t0": 2.8,
+   "t1": 5.4,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       19.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     19.4,
+     1.5,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.6,
+     "at": [
+      2.6,
+      6.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "A: LEGAL",
+     "color": "#7fd4ff",
+     "w": 330,
+     "h": 110,
+     "size": 62
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.6,
+     "at": [
+      7.0,
+      15.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "B: A FAULT",
+     "color": "#ffb347",
+     "w": 430,
+     "h": 110,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "t0": 5.4,
+   "t1": 8.2,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       19.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     19.4,
+     1.3,
+     0
+    ],
+    [
+     0.6,
+     7.4,
+     19.4,
+     0.1,
+     0
+    ],
+    [
+     1.6,
+     7.4,
+     19.4,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 2.7,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "BOUNCE FIRST",
+     "color": "#d6f23a",
+     "w": 400,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "t1": 11.2,
+   "accent": "#ff4d4d",
+   "tag": {
+    "text": "ANSWER: B",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       19.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     19.4,
+     1.5,
+     0
+    ],
+    [
+     0.1,
+     7.4,
+     19.4,
+     1.5,
+     0.7
+    ],
+    [
+     1.3,
+     3.0,
+     6.2,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.8,
+     "at": [
+      5.0,
+      16.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "TOO HIGH",
+     "color": "#ff4d4d",
+     "w": 330,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 0.5,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 0.8,
+    "text": "FAULT",
+    "color": "#ff4d4d",
+    "y": 1130,
+    "size": 150
+   }
+  },
+  {
+   "t0": 11.2,
+   "t1": 13.6,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       19.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     19.4,
+     0.9,
+     0
+    ],
+    [
+     0.1,
+     7.4,
+     19.4,
+     0.9,
+     0.7
+    ],
+    [
+     1.3,
+     3.0,
+     6.2,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.3,
+     "at": [
+      5.0,
+      16.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "WAIST OR LOWER",
+     "color": "#7dff9a",
+     "w": 440,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 0.4,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 0.7,
+    "text": "LEGAL",
+    "color": "#7dff9a",
+    "y": 1130,
+    "size": 150
+   }
+  },
+  {
+   "t0": 13.6,
+   "t1": 16.4,
+   "accent": "#d6f23a",
+   "tag": {
+    "text": "B: A FAULT",
+    "color": "#7dff9a",
+    "w": 400
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       19.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     19.4,
+     1.5,
+     0
+    ]
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.7,
+   "parts": [
+    [
+     "SERVE ABOVE ",
+     "#fff"
+    ],
+    [
+     "YOUR WAIST",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1000,
+   "size": 88
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.7,
+   "parts": [
+    [
+     "LEGAL?",
+     "#fff"
+    ]
+   ],
+   "y": 1135,
+   "size": 140
+  }
+ ],
+ "end": {
+  "t0": 14.0,
+  "lines": [
+   {
+    "parts": [
+     [
+      "B. A FAULT.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 860,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "AT OR BELOW THE WAIST",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 60
+   },
+   {
+    "parts": [
+     [
+      "AFTER ONE BOUNCE",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1075,
+    "size": 58
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A OR B?",
+      "#fff"
+     ]
+    ],
+    "y": 1180,
+    "size": 60
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1280,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.6,
+   "thud"
+  ],
+  [
+   1.4,
+   "thud"
+  ],
+  [
+   2.0,
+   "whoosh"
+  ],
+  [
+   3.0,
+   "pop"
+  ],
+  [
+   3.9,
+   "pop"
+  ],
+  [
+   5.9,
+   "thud"
+  ],
+  [
+   8.3,
+   "thud"
+  ],
+  [
+   9.0,
+   "pop"
+  ],
+  [
+   11.3,
+   "thud"
+  ],
+  [
+   11.9,
+   "ding"
+  ],
+  [
+   14.0,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Serve above your waist. Legal?"
+  ],
+  [
+   2.9,
+   "A, legal. Or B, a fault?"
+  ],
+  [
+   5.8,
+   "The ball must bounce first, then you hit it."
+  ],
+  [
+   8.3,
+   "It is B. Contact at or below the waist."
+  ],
+  [
+   11.3,
+   "Hit above it, and that is a fault."
+  ],
+  [
+   13.7,
+   "So, A or B? It is B."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.51,
+   "words": [
+    "SERVE",
+    "ABOVE",
+    "YOUR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.51,
+   "t1": 2.6,
+   "words": [
+    "WAIST.",
+    "LEGAL?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.9,
+   "t1": 4.35,
+   "words": [
+    "A,",
+    "LEGAL.",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.35,
+   "t1": 5.71,
+   "words": [
+    "B,",
+    "A",
+    "FAULT?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.8,
+   "t1": 6.46,
+   "words": [
+    "THE",
+    "BALL",
+    "MUST"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.46,
+   "t1": 7.33,
+   "words": [
+    "BOUNCE",
+    "FIRST,",
+    "THEN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.33,
+   "t1": 7.91,
+   "words": [
+    "YOU",
+    "HIT",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.3,
+   "t1": 8.78,
+   "words": [
+    "IT",
+    "IS",
+    "B."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.78,
+   "t1": 9.45,
+   "words": [
+    "CONTACT",
+    "AT",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.45,
+   "t1": 10.24,
+   "words": [
+    "BELOW",
+    "THE",
+    "WAIST."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.3,
+   "t1": 11.94,
+   "words": [
+    "HIT",
+    "ABOVE",
+    "IT,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.94,
+   "t1": 12.5,
+   "words": [
+    "AND",
+    "THAT",
+    "IS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.5,
+   "t1": 12.91,
+   "words": [
+    "A",
+    "FAULT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.7,
+   "t1": 14.78,
+   "words": [
+    "SO,",
+    "A",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.78,
+   "t1": 15.5,
+   "words": [
+    "B?",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.5,
+   "t1": 16.22,
+   "words": [
+    "IS",
+    "B."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

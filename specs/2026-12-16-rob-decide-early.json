@@ -1,0 +1,665 @@
+{
+ "id": "rob-decide-early",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 15.8,
+ "fps": 30,
+ "music": "bright",
+ "seed": 164,
+ "source": "Ely Padel Club on LTA ClubSpark, how to deal with lobs (decide your overhead early, pick a shot and stick with it, changing your mind mid swing means poor contact and usually loses the net); The Padel School, which smash should you use (decide first whether you are attacking or defending: defending, aim to get back to the net; attacking, hold the net)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     12.0
+    ],
+    [
+     2.0,
+     3.0,
+     13.6
+    ],
+    [
+     3.0,
+     3.0,
+     14.4
+    ],
+    [
+     8.3,
+     3.0,
+     14.4
+    ],
+    [
+     8.4,
+     3.0,
+     12.0
+    ],
+    [
+     9.6,
+     3.0,
+     14.2
+    ],
+    [
+     12.8,
+     3.0,
+     14.2
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.2,
+     12.0
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     3.4
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.2,
+   3.4,
+   1.0,
+   0
+  ],
+  [
+   0.3,
+   3.2,
+   3.4,
+   1.0,
+   3.8
+  ],
+  [
+   2.4,
+   3.0,
+   15.4,
+   0.1,
+   0
+  ],
+  [
+   2.9,
+   3.0,
+   15.4,
+   0.1,
+   0.5
+  ],
+  [
+   3.9,
+   3.0,
+   14.2,
+   1.0,
+   0
+  ],
+  [
+   4.0,
+   3.0,
+   14.2,
+   1.0,
+   0.3
+  ],
+  [
+   4.8,
+   3.3,
+   9.4,
+   0.5,
+   0
+  ],
+  [
+   5.4,
+   3.3,
+   3.4,
+   0.8,
+   0
+  ],
+  [
+   5.5,
+   3.3,
+   3.4,
+   0.8,
+   1.4
+  ],
+  [
+   6.6,
+   3.0,
+   17.0,
+   0.1,
+   0
+  ],
+  [
+   8.3,
+   3.0,
+   17.0,
+   0.1,
+   0
+  ],
+  [
+   8.4,
+   3.2,
+   3.4,
+   1.0,
+   0
+  ],
+  [
+   8.6,
+   3.2,
+   3.4,
+   1.0,
+   3.8
+  ],
+  [
+   10.6,
+   3.0,
+   15.0,
+   0.1,
+   0
+  ],
+  [
+   11.2,
+   3.0,
+   14.4,
+   1.0,
+   0
+  ],
+  [
+   11.3,
+   3.0,
+   14.4,
+   1.0,
+   0.9
+  ],
+  [
+   12.6,
+   6.8,
+   2.8,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 13.2,
+   "text": "ROB REPORT #8",
+   "color": "lime",
+   "w": 380
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.3,
+   "t1": 2.4,
+   "t2": 3.0,
+   "pts": [
+    [
+     3.2,
+     3.4
+    ],
+    [
+     3.0,
+     15.4
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 4.0,
+   "t1": 4.8,
+   "t2": 6.0,
+   "pts": [
+    [
+     3.0,
+     14.2
+    ],
+    [
+     3.3,
+     9.4
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 11.3,
+   "t1": 12.6,
+   "t2": 13.2,
+   "pts": [
+    [
+     3.0,
+     14.4
+    ],
+    [
+     6.8,
+     2.8
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 4.9,
+   "t1": 8.2,
+   "pts": [
+    [
+     1.0,
+     9.2
+    ],
+    [
+     5.6,
+     9.2
+    ],
+    [
+     5.6,
+     11.4
+    ],
+    [
+     1.0,
+     11.4
+    ]
+   ],
+   "color": "bad"
+  }
+ ],
+ "marks": [
+  {
+   "t": 5.0,
+   "t1": 8.2,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 11.8,
+   "t1": 13.2,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.6,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #8\nDECIDE EARLY",
+   "kind": "sticker",
+   "size": 72,
+   "w": 620,
+   "color": "lime"
+  },
+  {
+   "t0": 0.9,
+   "t1": 2.9,
+   "at": "n1",
+   "text": "Smash? Bandeja? Vibora?",
+   "kind": "think",
+   "w": 460,
+   "dy": 130
+  },
+  {
+   "t0": 3.4,
+   "t1": 5.0,
+   "at": "n1",
+   "text": "Bandeja! No, smash!",
+   "kind": "say",
+   "w": 420
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.0,
+   "at": "n2",
+   "text": "Rob, pick one.",
+   "kind": "say",
+   "w": 360,
+   "dy": 130
+  },
+  {
+   "t0": 11.4,
+   "t1": 13.0,
+   "at": "n1",
+   "text": "Decided early. Done.",
+   "kind": "say",
+   "w": 400,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.0,
+   "t1": 5.5,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "CHANGED HIS MIND\nMID SWING",
+   "color": "bad",
+   "w": 580
+  },
+  {
+   "t0": 5.6,
+   "t1": 8.2,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "POOR CONTACT,\nTHE NET IS LOST",
+   "color": "bad",
+   "w": 580
+  },
+  {
+   "t0": 8.5,
+   "t1": 11.1,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "ATTACKING OR\nDEFENDING? DECIDE FIRST",
+   "color": "good",
+   "w": 700,
+   "size": 40
+  },
+  {
+   "t0": 11.3,
+   "t1": 13.1,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "PICK ONE AND COMMIT",
+   "color": "good",
+   "w": 600
+  }
+ ],
+ "flashes": [
+  8.3
+ ],
+ "end": {
+  "t0": 13.2,
+  "lines": [
+   {
+    "parts": [
+     [
+      "DECIDE EARLY",
+      "#fff"
+     ]
+    ],
+    "y": 870,
+    "size": 126
+   },
+   {
+    "parts": [
+     [
+      "THEN COMMIT",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "ATTACK OR DEFEND? PICK FIRST",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1135,
+    "size": 50
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   2.4,
+   "thud"
+  ],
+  [
+   4.0,
+   "thud"
+  ],
+  [
+   4.8,
+   "pop"
+  ],
+  [
+   5.5,
+   "thud"
+  ],
+  [
+   8.3,
+   "whoosh"
+  ],
+  [
+   8.6,
+   "thud"
+  ],
+  [
+   11.3,
+   "thud"
+  ],
+  [
+   11.8,
+   "ding"
+  ],
+  [
+   13.2,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob sees a lob. He has no plan."
+  ],
+  [
+   3.1,
+   "He keeps changing his mind."
+  ],
+  [
+   6.0,
+   "Poor contact, and the net is gone."
+  ],
+  [
+   8.5,
+   "Decide early. Attacking or defending?"
+  ],
+  [
+   11.2,
+   "Pick the shot, and stick with it."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.07,
+   "words": [
+    "ROB",
+    "SEES",
+    "A"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.07,
+   "t1": 2.06,
+   "words": [
+    "LOB.",
+    "HE",
+    "HAS"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.06,
+   "t1": 2.79,
+   "words": [
+    "NO",
+    "PLAN."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.1,
+   "t1": 3.99,
+   "words": [
+    "HE",
+    "KEEPS",
+    "CHANGING"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.99,
+   "t1": 4.49,
+   "words": [
+    "HIS",
+    "MIND."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.0,
+   "t1": 6.9,
+   "words": [
+    "POOR",
+    "CONTACT,",
+    "AND"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.9,
+   "t1": 7.33,
+   "words": [
+    "THE",
+    "NET"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 7.33,
+   "t1": 7.8,
+   "words": [
+    "IS",
+    "GONE."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.5,
+   "t1": 10.13,
+   "words": [
+    "DECIDE",
+    "EARLY.",
+    "ATTACKING"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.13,
+   "t1": 11.09,
+   "words": [
+    "OR",
+    "DEFENDING?"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.2,
+   "t1": 11.86,
+   "words": [
+    "PICK",
+    "THE",
+    "SHOT,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.86,
+   "t1": 12.31,
+   "words": [
+    "AND",
+    "STICK"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.31,
+   "t1": 12.71,
+   "words": [
+    "WITH",
+    "IT."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}

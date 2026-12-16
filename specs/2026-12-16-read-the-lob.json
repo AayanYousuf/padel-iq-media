@@ -1,0 +1,663 @@
+{
+ "id": "read-the-lob",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 16.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 162,
+ "source": "The Padel School, tactics against lobbers (watch the contact point: underneath the ball means expect a lob and step back, hitting down means prepare to volley); Ely Padel Club on LTA ClubSpark, how to deal with lobs (watch the racket angle as they get under the ball, turn sideways, small balanced steps back)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     12.0
+    ],
+    [
+     5.4,
+     3.0,
+     12.0
+    ],
+    [
+     6.4,
+     3.0,
+     13.8
+    ],
+    [
+     8.0,
+     3.0,
+     13.8
+    ],
+    [
+     9.4,
+     3.0,
+     15.6
+    ]
+   ],
+   "skin": 1
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     12.0
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.0,
+     3.6
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   0.3,
+   3.0,
+   3.6,
+   1.0,
+   3.6
+  ],
+  [
+   2.0,
+   3.1,
+   18.0,
+   0.1,
+   0
+  ],
+  [
+   2.4,
+   3.1,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   5.2,
+   3.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   5.4,
+   3.0,
+   3.6,
+   1.0,
+   3.6
+  ],
+  [
+   7.0,
+   3.0,
+   18.4,
+   0.1,
+   0
+  ],
+  [
+   8.2,
+   3.0,
+   19.4,
+   0.7,
+   0
+  ],
+  [
+   9.4,
+   3.0,
+   16.0,
+   1.0,
+   0
+  ],
+  [
+   9.5,
+   3.0,
+   16.0,
+   1.0,
+   1.6
+  ],
+  [
+   10.4,
+   7.0,
+   3.8,
+   0.6,
+   0
+  ],
+  [
+   11.0,
+   7.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   11.1,
+   7.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   11.8,
+   7.0,
+   11.8,
+   0.9,
+   0
+  ],
+  [
+   11.9,
+   7.0,
+   11.8,
+   0.9,
+   0.4
+  ],
+  [
+   12.9,
+   3.0,
+   3.2,
+   0.5,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "text": "THE MISTAKE: WATCHING",
+   "color": "bad",
+   "w": 620
+  },
+  {
+   "t0": 2.4,
+   "t1": 10.4,
+   "text": "READ IT EARLY",
+   "color": "lime",
+   "w": 440
+  },
+  {
+   "t0": 10.4,
+   "t1": 13.1,
+   "text": "HITTING DOWN",
+   "color": "good",
+   "w": 420
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.3,
+   "t1": 2.0,
+   "t2": 2.6,
+   "pts": [
+    [
+     3.0,
+     3.6
+    ],
+    [
+     3.1,
+     18.0
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 5.4,
+   "t1": 7.0,
+   "t2": 9.0,
+   "pts": [
+    [
+     3.0,
+     3.6
+    ],
+    [
+     3.0,
+     18.4
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 9.5,
+   "t1": 10.4,
+   "t2": 12.0,
+   "pts": [
+    [
+     3.0,
+     16.0
+    ],
+    [
+     7.0,
+     3.8
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 11.1,
+   "t1": 11.8,
+   "t2": 12.6,
+   "pts": [
+    [
+     7.0,
+     3.6
+    ],
+    [
+     7.0,
+     11.8
+    ]
+   ],
+   "color": "warn"
+  }
+ ],
+ "cones": [
+  {
+   "t0": 2.5,
+   "t1": 5.3,
+   "from": [
+    3.0,
+    3.6
+   ],
+   "to": [
+    3.0,
+    10.0
+   ],
+   "spread": 28,
+   "color": "warn"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 5.6,
+   "t1": 10.2,
+   "pts": [
+    [
+     1.6,
+     13.4
+    ],
+    [
+     4.4,
+     13.4
+    ],
+    [
+     4.4,
+     17.6
+    ],
+    [
+     1.6,
+     17.6
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.6,
+   "t1": 5.3,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "#1 RACKET UNDER THE BALL\nMEANS A LOB",
+   "color": "warn",
+   "w": 700,
+   "size": 40
+  },
+  {
+   "t0": 5.5,
+   "t1": 8.0,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "#2 TURN SIDE ON,\nSTEP BACK EARLY",
+   "color": "good",
+   "w": 620
+  },
+  {
+   "t0": 8.1,
+   "t1": 10.3,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "#3 SMALL, BALANCED STEPS",
+   "color": "good",
+   "w": 700
+  },
+  {
+   "t0": 10.5,
+   "t1": 13.0,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "HITTING DOWN?\nGET READY TO VOLLEY",
+   "color": "good",
+   "w": 640
+  }
+ ],
+ "marks": [
+  {
+   "t": 1.8,
+   "t1": 2.4,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 9.6,
+   "t1": 10.4,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "flashes": [
+  2.4
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.1,
+   "parts": [
+    [
+     "STOP GETTING ",
+     "#fff"
+    ]
+   ],
+   "y": 1300,
+   "size": 100
+  },
+  {
+   "t0": 0.1,
+   "t1": 2.1,
+   "parts": [
+    [
+     "LOBBED",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1440,
+   "size": 140
+  }
+ ],
+ "end": {
+  "t0": 13.1,
+  "lines": [
+   {
+    "parts": [
+     [
+      "READ THE RACKET",
+      "#fff"
+     ]
+    ],
+    "y": 850,
+    "size": 104
+   },
+   {
+    "parts": [
+     [
+      "UNDER THE BALL = LOB",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 76
+   },
+   {
+    "parts": [
+     [
+      "TURN SIDE ON, STEP BACK",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1120,
+    "size": 52
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   2.0,
+   "thud"
+  ],
+  [
+   2.4,
+   "pop"
+  ],
+  [
+   2.7,
+   "pop"
+  ],
+  [
+   5.4,
+   "thud"
+  ],
+  [
+   5.6,
+   "pop"
+  ],
+  [
+   7.0,
+   "thud"
+  ],
+  [
+   8.2,
+   "thud"
+  ],
+  [
+   9.5,
+   "thud"
+  ],
+  [
+   9.6,
+   "ding"
+  ],
+  [
+   11.0,
+   "thud"
+  ],
+  [
+   11.8,
+   "thud"
+  ],
+  [
+   13.1,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stop getting caught by the lob."
+  ],
+  [
+   2.5,
+   "Watch the racket. Under the ball means lob."
+  ],
+  [
+   5.6,
+   "Turn side on, and step back early."
+  ],
+  [
+   8.1,
+   "Small, balanced steps."
+  ],
+  [
+   10.5,
+   "Hitting down? Get ready to volley."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.09,
+   "words": [
+    "STOP",
+    "GETTING",
+    "CAUGHT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.09,
+   "t1": 1.66,
+   "words": [
+    "BY",
+    "THE",
+    "LOB."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.5,
+   "t1": 3.62,
+   "words": [
+    "WATCH",
+    "THE",
+    "RACKET."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.62,
+   "t1": 4.59,
+   "words": [
+    "UNDER",
+    "THE",
+    "BALL"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.59,
+   "t1": 5.28,
+   "words": [
+    "MEANS",
+    "LOB."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.35,
+   "words": [
+    "TURN",
+    "SIDE",
+    "ON,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.35,
+   "t1": 6.83,
+   "words": [
+    "AND",
+    "STEP"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.83,
+   "t1": 7.45,
+   "words": [
+    "BACK",
+    "EARLY."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.1,
+   "t1": 9.54,
+   "words": [
+    "SMALL,",
+    "BALANCED",
+    "STEPS."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.5,
+   "t1": 11.7,
+   "words": [
+    "HITTING",
+    "DOWN?",
+    "GET"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.7,
+   "t1": 12.85,
+   "words": [
+    "READY",
+    "TO",
+    "VOLLEY."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}
