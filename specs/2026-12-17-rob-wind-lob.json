@@ -1,0 +1,682 @@
+{
+ "id": "rob-wind-lob",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 17.2,
+ "fps": 30,
+ "music": "bright",
+ "seed": 173,
+ "source": "The Padel School, padel tactics for outside (adjust your lob to the wind: wind at your back, hit with less power; facing the wind, hit harder); padel-rules.pages.dev, playing padel in wind (a lob with the wind behind carries further so use less power or it sails over the back wall; into the wind it drops short, so hit with more force and aim deeper)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     12.0
+    ],
+    [
+     2.0,
+     3.0,
+     13.6
+    ],
+    [
+     3.0,
+     3.0,
+     14.4
+    ],
+    [
+     8.4,
+     3.0,
+     14.4
+    ],
+    [
+     8.6,
+     3.0,
+     12.0
+    ],
+    [
+     9.6,
+     3.0,
+     14.2
+    ],
+    [
+     14.2,
+     3.0,
+     14.2
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.2,
+     12.0
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     3.4
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.2,
+   3.4,
+   1.0,
+   0
+  ],
+  [
+   0.3,
+   3.2,
+   3.4,
+   1.0,
+   3.8
+  ],
+  [
+   2.4,
+   3.0,
+   15.0,
+   0.1,
+   0
+  ],
+  [
+   2.9,
+   3.0,
+   15.0,
+   0.1,
+   0.5
+  ],
+  [
+   3.6,
+   3.0,
+   14.4,
+   1.0,
+   0
+  ],
+  [
+   3.7,
+   3.0,
+   14.4,
+   1.0,
+   6.0
+  ],
+  [
+   5.4,
+   3.0,
+   0.5,
+   3.8,
+   0
+  ],
+  [
+   8.2,
+   3.0,
+   0.5,
+   3.8,
+   0
+  ],
+  [
+   8.7,
+   3.2,
+   3.4,
+   1.0,
+   0
+  ],
+  [
+   8.9,
+   3.2,
+   3.4,
+   1.0,
+   3.8
+  ],
+  [
+   10.4,
+   3.0,
+   14.4,
+   1.0,
+   0
+  ],
+  [
+   10.5,
+   3.0,
+   14.4,
+   1.0,
+   3.0
+  ],
+  [
+   11.8,
+   3.0,
+   2.4,
+   0.1,
+   0
+  ],
+  [
+   12.4,
+   3.0,
+   1.0,
+   0.1,
+   0
+  ],
+  [
+   14.8,
+   3.0,
+   1.0,
+   0.1,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 14.9,
+   "text": "ROB REPORT #9",
+   "color": "lime",
+   "w": 380
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.3,
+   "t1": 2.4,
+   "t2": 3.0,
+   "pts": [
+    [
+     3.2,
+     3.4
+    ],
+    [
+     3.0,
+     15.0
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 3.7,
+   "t1": 5.3,
+   "t2": 6.2,
+   "pts": [
+    [
+     3.0,
+     14.4
+    ],
+    [
+     3.0,
+     0.6
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 8.9,
+   "t1": 10.4,
+   "t2": 11.0,
+   "pts": [
+    [
+     3.2,
+     3.4
+    ],
+    [
+     3.0,
+     14.4
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 10.5,
+   "t1": 11.8,
+   "t2": 13.0,
+   "pts": [
+    [
+     3.0,
+     14.4
+    ],
+    [
+     3.0,
+     2.4
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 5.3,
+   "t1": 8.2,
+   "pts": [
+    [
+     0.6,
+     0.0
+    ],
+    [
+     5.4,
+     0.0
+    ],
+    [
+     5.4,
+     1.8
+    ],
+    [
+     0.6,
+     1.8
+    ]
+   ],
+   "color": "bad",
+   "label": "OUT"
+  }
+ ],
+ "marks": [
+  {
+   "t": 5.5,
+   "t1": 8.2,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 11.8,
+   "t1": 14.9,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.8,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #9\nTHE WIND",
+   "kind": "sticker",
+   "size": 72,
+   "w": 620,
+   "color": "lime"
+  },
+  {
+   "t0": 3.0,
+   "t1": 4.8,
+   "at": "n1",
+   "text": "Full power!",
+   "kind": "say",
+   "w": 340,
+   "dy": 130
+  },
+  {
+   "t0": 5.6,
+   "t1": 8.0,
+   "at": "n2",
+   "text": "Rob, the wind!",
+   "kind": "say",
+   "w": 380,
+   "dy": 130
+  },
+  {
+   "t0": 9.6,
+   "t1": 11.3,
+   "at": "n1",
+   "text": "Easy. Less power.",
+   "kind": "say",
+   "w": 400,
+   "dy": 130
+  },
+  {
+   "t0": 12.6,
+   "t1": 14.6,
+   "at": "n1",
+   "text": "Wind checked. In!",
+   "kind": "say",
+   "w": 400,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.4,
+   "t1": 5.5,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "FULL POWER, WIND\nAT HIS BACK",
+   "color": "bad",
+   "w": 620
+  },
+  {
+   "t0": 5.7,
+   "t1": 8.2,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "THE LOB SAILS OVER\nTHE BACK WALL",
+   "color": "bad",
+   "w": 620
+  },
+  {
+   "t0": 8.7,
+   "t1": 11.2,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "WIND BEHIND?\nLESS POWER",
+   "color": "good",
+   "w": 560
+  },
+  {
+   "t0": 11.4,
+   "t1": 14.6,
+   "at": [
+    5,
+    17.2
+   ],
+   "text": "INTO THE WIND?\nMORE POWER, AIM DEEPER",
+   "color": "good",
+   "w": 700,
+   "size": 40
+  }
+ ],
+ "flashes": [
+  8.5
+ ],
+ "end": {
+  "t0": 14.8,
+  "lines": [
+   {
+    "parts": [
+     [
+      "CHECK THE WIND",
+      "#fff"
+     ]
+    ],
+    "y": 870,
+    "size": 112
+   },
+   {
+    "parts": [
+     [
+      "THEN LOB",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "BEHIND: LESS POWER. INTO IT: MORE",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1135,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   2.4,
+   "thud"
+  ],
+  [
+   3.7,
+   "thud"
+  ],
+  [
+   5.4,
+   "whoosh"
+  ],
+  [
+   5.6,
+   "pop"
+  ],
+  [
+   8.5,
+   "whoosh"
+  ],
+  [
+   8.9,
+   "thud"
+  ],
+  [
+   10.5,
+   "thud"
+  ],
+  [
+   11.8,
+   "thud"
+  ],
+  [
+   12.0,
+   "ding"
+  ],
+  [
+   14.8,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob lobs with the wind behind him. Full power."
+  ],
+  [
+   3.2,
+   "It sails over the back wall."
+  ],
+  [
+   5.8,
+   "Out. A free point."
+  ],
+  [
+   8.6,
+   "Wind behind you? Less power."
+  ],
+  [
+   11.3,
+   "Into the wind? More power, and aim deeper."
+  ],
+  [
+   14.4,
+   "Rob. Check the wind first."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.07,
+   "words": [
+    "ROB",
+    "LOBS",
+    "WITH"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.07,
+   "t1": 2.13,
+   "words": [
+    "THE",
+    "WIND",
+    "BEHIND"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.13,
+   "t1": 3.25,
+   "words": [
+    "HIM.",
+    "FULL",
+    "POWER."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.2,
+   "t1": 3.85,
+   "words": [
+    "IT",
+    "SAILS",
+    "OVER"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.85,
+   "t1": 4.54,
+   "words": [
+    "THE",
+    "BACK",
+    "WALL."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.8,
+   "t1": 7.65,
+   "words": [
+    "OUT.",
+    "A",
+    "FREE",
+    "POINT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.89,
+   "words": [
+    "WIND",
+    "BEHIND",
+    "YOU?"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.89,
+   "t1": 10.81,
+   "words": [
+    "LESS",
+    "POWER."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.3,
+   "t1": 12.33,
+   "words": [
+    "INTO",
+    "THE",
+    "WIND?"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.33,
+   "t1": 13.43,
+   "words": [
+    "MORE",
+    "POWER,",
+    "AND"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 13.43,
+   "t1": 14.25,
+   "words": [
+    "AIM",
+    "DEEPER."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 14.4,
+   "t1": 15.63,
+   "words": [
+    "ROB.",
+    "CHECK",
+    "THE"
+   ],
+   "size": 56,
+   "y": 1340
+  },
+  {
+   "t0": 15.63,
+   "t1": 16.61,
+   "words": [
+    "WIND",
+    "FIRST."
+   ],
+   "size": 56,
+   "y": 1340
+  }
+ ]
+}

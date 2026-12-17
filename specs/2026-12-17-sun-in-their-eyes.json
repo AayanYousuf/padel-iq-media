@@ -1,0 +1,688 @@
+{
+ "id": "sun-in-their-eyes",
+ "format": "meme",
+ "duration": 16.8,
+ "fps": 30,
+ "music": "bright",
+ "seed": 172,
+ "source": "The Padel School, padel tactics for outside (when opponents keep looking into the sun, lob often); PadelPoint, influence of the sun on padel matches (a pair facing into the sun struggles to return lobs and high smashes; play high balls to force errors)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.0,
+      14.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      2.8,
+      13.6
+     ]
+    ],
+    "skin": 3
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      7.6
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      7.6
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.0,
+    13.8,
+    1.1,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 560,
+   "size": 150,
+   "t0": 0,
+   "t1": 2.4
+  },
+  {
+   "parts": [
+    [
+     "THE SUN IS IN",
+     "#fff"
+    ]
+   ],
+   "y": 740,
+   "size": 110,
+   "t0": 0.05,
+   "t1": 2.4
+  },
+  {
+   "parts": [
+    [
+     "THEIR ",
+     "#fff"
+    ],
+    [
+     "EYES",
+     "#d6f23a"
+    ]
+   ],
+   "y": 880,
+   "size": 120,
+   "t0": 0.1,
+   "t1": 2.4
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.4,
+   "t1": 8.6,
+   "tag": {
+    "text": "YOU",
+    "color": "#ff4d4d",
+    "w": 240
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.0,
+       14.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       13.6
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       7.6
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.6
+      ],
+      [
+       0.6,
+       6.8,
+       7.4
+      ],
+      [
+       5.8,
+       6.8,
+       7.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.0,
+     13.8,
+     1.1,
+     0
+    ],
+    [
+     0.8,
+     6.0,
+     13.8,
+     1.1,
+     0.3
+    ],
+    [
+     1.8,
+     6.5,
+     7.6,
+     1.3,
+     0
+    ],
+    [
+     2.1,
+     6.5,
+     7.6,
+     1.3,
+     0.3
+    ],
+    [
+     3.2,
+     5.2,
+     16.4,
+     0.1,
+     0
+    ],
+    [
+     4.0,
+     5.0,
+     18.4,
+     0.2,
+     0
+    ],
+    [
+     6.2,
+     5.0,
+     18.4,
+     0.2,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 6.2,
+     "at": [
+      5.0,
+      1.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "LOW SUN",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 0.5,
+     "t1": 2.0,
+     "at": "f2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "SQUINTING",
+     "color": "#ffb347",
+     "w": 330,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.4,
+     "t1": 6.2,
+     "at": "f2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "EASY VOLLEY",
+     "color": "#ff4d4d",
+     "w": 360,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.4,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.5,
+     "parts": [
+      [
+       "SUN IN ",
+       "#ff4d4d"
+      ],
+      [
+       "THEIR EYES",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.7,
+     "parts": [
+      [
+       "YOU DRIVE ",
+       "#ff4d4d"
+      ],
+      [
+       "IT FLAT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.0,
+     "parts": [
+      [
+       "THE SUN ",
+       "#ff4d4d"
+      ],
+      [
+       "IS WASTED",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.6,
+    "text": "WASTED",
+    "color": "#ff4d4d",
+    "y": 1180,
+    "size": 150
+   }
+  },
+  {
+   "t0": 8.6,
+   "t1": 14.0,
+   "tag": {
+    "text": "THE FIX",
+    "color": "#7dff9a",
+    "w": 280
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.0,
+       14.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       13.6
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       7.6
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.6
+      ],
+      [
+       1.4,
+       6.6,
+       7.6
+      ],
+      [
+       2.4,
+       6.2,
+       5.0
+      ],
+      [
+       5.4,
+       6.0,
+       4.4
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.0,
+     13.8,
+     1.1,
+     0
+    ],
+    [
+     0.8,
+     6.0,
+     13.8,
+     1.1,
+     5.0
+    ],
+    [
+     2.8,
+     5.6,
+     2.2,
+     0.1,
+     0
+    ],
+    [
+     3.6,
+     5.4,
+     0.8,
+     0.1,
+     0
+    ],
+    [
+     5.4,
+     5.4,
+     0.8,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 5.2,
+     "at": [
+      5.0,
+      1.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "LOW SUN",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.4,
+     "at": "n1",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "LOB IT HIGH",
+     "color": "#7dff9a",
+     "w": 380,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.2,
+     "t1": 5.2,
+     "at": "f2",
+     "dz": 2.3,
+     "dy": -10,
+     "text": "CAN'T FOLLOW IT",
+     "color": "#7dff9a",
+     "w": 460,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "zones": [
+    {
+     "t0": 2.6,
+     "t1": 5.2,
+     "pts": [
+      [
+       3.0,
+       0.4
+      ],
+      [
+       8.0,
+       0.4
+      ],
+      [
+       8.0,
+       3.2
+      ],
+      [
+       3.0,
+       3.2
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.8,
+     "at": "f2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.4,
+     "parts": [
+      [
+       "LOB ",
+       "#7dff9a"
+      ],
+      [
+       "IT HIGH",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.7,
+     "parts": [
+      [
+       "FACING THE SUN, ",
+       "#7dff9a"
+      ],
+      [
+       "LOBS ARE HARD",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.0,
+     "parts": [
+      [
+       "THEY ",
+       "#7dff9a"
+      ],
+      [
+       "STRUGGLE TO RETURN",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.0,
+    "text": "LOB IT",
+    "color": "#7dff9a",
+    "y": 1180,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.0,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SUN IN THEIR EYES?",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 84
+   },
+   {
+    "parts": [
+     [
+      "LOB IT HIGH.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 140
+   },
+   {
+    "parts": [
+     [
+      "THEY STRUGGLE WITH HIGH BALLS",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1150,
+    "size": 46
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ONE WHO DRIVES EVERYTHING",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 38
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   2.0,
+   "thud"
+  ],
+  [
+   2.5,
+   "thud"
+  ],
+  [
+   3.9,
+   "thud"
+  ],
+  [
+   6.2,
+   "ding"
+  ],
+  [
+   8.6,
+   "whoosh"
+  ],
+  [
+   9.4,
+   "thud"
+  ],
+  [
+   11.4,
+   "thud"
+  ],
+  [
+   11.6,
+   "chime"
+  ],
+  [
+   14.0,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "The sun is in their eyes. What do you hit?"
+  ],
+  [
+   2.9,
+   "A flat drive wastes the sun."
+  ],
+  [
+   5.5,
+   "They simply volley it back."
+  ],
+  [
+   8.8,
+   "Lob it high. A pair facing the sun struggles with lobs."
+  ],
+  [
+   14.2,
+   "Sun in their eyes? Lob it high."
+  ]
+ ]
+}

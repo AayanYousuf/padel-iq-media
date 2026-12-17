@@ -1,0 +1,843 @@
+{
+ "id": "cold-court-smash",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 17.6,
+ "fps": 30,
+ "music": "driven",
+ "seed": 171,
+ "source": "LTA padel, top five tips for playing padel in winter (cold balls lose bounce and liveliness, expect more bandejas than flat smashes, aim a flat smash deeper past the service line); PadelPoint, cold impact on padel ball bounce (cold lowers the bounce, smashes lose effectiveness, play for angles and control rather than power); The Padel School, playing in cold conditions (smashes are harder to finish, rallies reward patience and placement over power)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     12.0
+    ],
+    [
+     1.8,
+     3.0,
+     13.6
+    ],
+    [
+     4.2,
+     3.0,
+     13.6
+    ],
+    [
+     5.4,
+     3.0,
+     12.0
+    ],
+    [
+     6.6,
+     3.0,
+     13.8
+    ],
+    [
+     8.4,
+     3.0,
+     13.8
+    ],
+    [
+     8.6,
+     3.0,
+     12.0
+    ],
+    [
+     9.6,
+     3.0,
+     13.8
+    ],
+    [
+     13.0,
+     3.0,
+     13.8
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     12.0
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.0,
+     3.6
+    ],
+    [
+     3.1,
+     3.0,
+     3.6
+    ],
+    [
+     3.7,
+     3.3,
+     4.9
+    ],
+    [
+     5.4,
+     3.3,
+     4.9
+    ],
+    [
+     5.5,
+     3.0,
+     3.6
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   0.3,
+   3.0,
+   3.6,
+   1.0,
+   4.0
+  ],
+  [
+   2.2,
+   3.0,
+   14.0,
+   1.0,
+   0
+  ],
+  [
+   2.3,
+   3.0,
+   14.0,
+   1.0,
+   0.3
+  ],
+  [
+   3.0,
+   3.4,
+   5.6,
+   0.1,
+   0
+  ],
+  [
+   3.6,
+   3.3,
+   4.9,
+   0.1,
+   0
+  ],
+  [
+   3.7,
+   3.3,
+   4.9,
+   0.6,
+   0
+  ],
+  [
+   4.6,
+   3.0,
+   16.0,
+   0.1,
+   0
+  ],
+  [
+   5.3,
+   3.0,
+   16.0,
+   0.1,
+   0
+  ],
+  [
+   5.5,
+   3.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   5.7,
+   3.0,
+   3.6,
+   1.0,
+   4.0
+  ],
+  [
+   7.2,
+   3.0,
+   13.8,
+   1.0,
+   0
+  ],
+  [
+   7.3,
+   3.0,
+   13.8,
+   1.0,
+   1.4
+  ],
+  [
+   8.3,
+   7.0,
+   3.7,
+   0.1,
+   0
+  ],
+  [
+   8.5,
+   7.0,
+   3.0,
+   0.1,
+   0
+  ],
+  [
+   8.7,
+   3.0,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   8.9,
+   3.0,
+   3.6,
+   1.0,
+   4.0
+  ],
+  [
+   10.2,
+   3.0,
+   13.8,
+   1.0,
+   0
+  ],
+  [
+   10.3,
+   3.0,
+   13.8,
+   1.0,
+   0.3
+  ],
+  [
+   10.9,
+   3.2,
+   2.0,
+   0.1,
+   0
+  ],
+  [
+   11.5,
+   3.2,
+   0.7,
+   0.1,
+   0
+  ],
+  [
+   13.0,
+   3.2,
+   0.7,
+   0.1,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 5.4,
+   "text": "THE MISTAKE: FLAT SMASH",
+   "color": "bad",
+   "w": 680
+  },
+  {
+   "t0": 5.4,
+   "t1": 8.6,
+   "text": "BANDEJA FIRST",
+   "color": "lime",
+   "w": 440
+  },
+  {
+   "t0": 8.6,
+   "t1": 14.5,
+   "text": "FLAT? GO DEEP",
+   "color": "good",
+   "w": 440
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.3,
+   "t1": 2.2,
+   "t2": 2.8,
+   "pts": [
+    [
+     3.0,
+     3.6
+    ],
+    [
+     3.0,
+     14.0
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 2.3,
+   "t1": 3.0,
+   "t2": 4.8,
+   "pts": [
+    [
+     3.0,
+     14.0
+    ],
+    [
+     3.4,
+     5.6
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 5.7,
+   "t1": 7.2,
+   "t2": 7.8,
+   "pts": [
+    [
+     3.0,
+     3.6
+    ],
+    [
+     3.0,
+     13.8
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 7.3,
+   "t1": 8.3,
+   "t2": 9.2,
+   "pts": [
+    [
+     3.0,
+     13.8
+    ],
+    [
+     7.0,
+     3.7
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 8.9,
+   "t1": 10.2,
+   "t2": 10.8,
+   "pts": [
+    [
+     3.0,
+     3.6
+    ],
+    [
+     3.0,
+     13.8
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 10.3,
+   "t1": 10.9,
+   "t2": 12.4,
+   "pts": [
+    [
+     3.0,
+     13.8
+    ],
+    [
+     3.2,
+     2.0
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 3.0,
+   "t1": 5.3,
+   "pts": [
+    [
+     1.0,
+     4.2
+    ],
+    [
+     5.4,
+     4.2
+    ],
+    [
+     5.4,
+     7.0
+    ],
+    [
+     1.0,
+     7.0
+    ]
+   ],
+   "color": "bad",
+   "label": "SITS UP"
+  },
+  {
+   "t0": 10.8,
+   "t1": 14.4,
+   "pts": [
+    [
+     0.2,
+     0.2
+    ],
+    [
+     5.4,
+     0.2
+    ],
+    [
+     5.4,
+     3.05
+    ],
+    [
+     0.2,
+     3.05
+    ]
+   ],
+   "color": "good",
+   "label": "DEEP"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.6,
+   "t1": 5.2,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "#1 COLD BALL BOUNCES\nLOWER AND SLOWER",
+   "color": "warn",
+   "w": 700,
+   "size": 40
+  },
+  {
+   "t0": 5.6,
+   "t1": 8.3,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "#2 BANDEJA FIRST,\nKEEP THE NET",
+   "color": "good",
+   "w": 620
+  },
+  {
+   "t0": 8.7,
+   "t1": 11.8,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "#3 FLAT SMASH? AIM DEEP,\nPAST THE SERVICE LINE",
+   "color": "good",
+   "w": 700,
+   "size": 40
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.4,
+   "at": [
+    5,
+    17.0
+   ],
+   "text": "PATIENCE AND PLACEMENT\nBEAT POWER",
+   "color": "good",
+   "w": 700,
+   "size": 40
+  }
+ ],
+ "marks": [
+  {
+   "t": 3.4,
+   "t1": 5.3,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 10.8,
+   "t1": 14.4,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "flashes": [
+  5.4,
+  8.6
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.2,
+   "parts": [
+    [
+     "STOP SMASHING ",
+     "#fff"
+    ]
+   ],
+   "y": 1300,
+   "size": 100
+  },
+  {
+   "t0": 0.1,
+   "t1": 2.2,
+   "parts": [
+    [
+     "FLAT IN THE COLD",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1440,
+   "size": 96
+  }
+ ],
+ "end": {
+  "t0": 14.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "COLD COURT?",
+      "#fff"
+     ]
+    ],
+    "y": 850,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "BANDEJA FIRST",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "FLAT SMASH? AIM DEEP",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1115,
+    "size": 56
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1240,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   2.2,
+   "thud"
+  ],
+  [
+   3.0,
+   "thud"
+  ],
+  [
+   3.7,
+   "pop"
+  ],
+  [
+   5.4,
+   "pop"
+  ],
+  [
+   5.7,
+   "thud"
+  ],
+  [
+   7.3,
+   "thud"
+  ],
+  [
+   8.3,
+   "thud"
+  ],
+  [
+   8.6,
+   "pop"
+  ],
+  [
+   8.9,
+   "thud"
+  ],
+  [
+   10.3,
+   "thud"
+  ],
+  [
+   10.9,
+   "thud"
+  ],
+  [
+   11.0,
+   "ding"
+  ],
+  [
+   14.6,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stop smashing flat in the cold."
+  ],
+  [
+   2.5,
+   "Cold balls bounce lower, so flat smashes are hard to finish."
+  ],
+  [
+   5.6,
+   "Play the bandeja first, and keep the net."
+  ],
+  [
+   8.6,
+   "Going flat? Aim deep, past the service line."
+  ],
+  [
+   12.0,
+   "Be patient. Placement beats power."
+  ],
+  [
+   14.7,
+   "Cold court. Bandeja first."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.15,
+   "words": [
+    "STOP",
+    "SMASHING",
+    "FLAT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.15,
+   "t1": 1.81,
+   "words": [
+    "IN",
+    "THE",
+    "COLD."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.5,
+   "t1": 3.41,
+   "words": [
+    "COLD",
+    "BALLS",
+    "BOUNCE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.41,
+   "t1": 4.16,
+   "words": [
+    "LOWER,",
+    "SO",
+    "FLAT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.16,
+   "t1": 5.02,
+   "words": [
+    "SMASHES",
+    "ARE",
+    "HARD"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.02,
+   "t1": 5.57,
+   "words": [
+    "TO",
+    "FINISH."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.48,
+   "words": [
+    "PLAY",
+    "THE",
+    "BANDEJA"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.48,
+   "t1": 7.32,
+   "words": [
+    "FIRST,",
+    "AND",
+    "KEEP"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 7.32,
+   "t1": 7.78,
+   "words": [
+    "THE",
+    "NET."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.75,
+   "words": [
+    "GOING",
+    "FLAT?",
+    "AIM"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.75,
+   "t1": 10.83,
+   "words": [
+    "DEEP,",
+    "PAST",
+    "THE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.83,
+   "t1": 11.84,
+   "words": [
+    "SERVICE",
+    "LINE."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.0,
+   "t1": 13.54,
+   "words": [
+    "BE",
+    "PATIENT.",
+    "PLACEMENT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 13.54,
+   "t1": 14.45,
+   "words": [
+    "BEATS",
+    "POWER."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 14.7,
+   "t1": 17.2,
+   "words": [
+    "COLD",
+    "COURT.",
+    "BANDEJA",
+    "FIRST."
+   ],
+   "size": 56,
+   "y": 1340
+  }
+ ]
+}
