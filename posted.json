@@ -562,6 +562,61 @@
    "hook": "Serve above your waist. Legal?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-17",
+   "id": "cold-court-smash",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "cold court: bandeja first, flat smash aimed deep",
+   "slot": "08:00",
+   "source": "LTA padel, top five tips for playing padel in winter; PadelPoint, cold impact on padel ball bounce; The Padel School, playing in cold conditions",
+   "hook": "Stop smashing flat in the cold",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-17",
+   "id": "sun-in-their-eyes",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "sun in their eyes: lob high instead of driving",
+   "slot": "10:30",
+   "source": "The Padel School, padel tactics for outside; PadelPoint, influence of the sun on padel matches",
+   "hook": "The sun is in their eyes. What do you hit?",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-17",
+   "id": "rob-wind-lob",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "lob and the wind: less power with it behind, more power and deeper into it (ROB REPORT #9)",
+   "slot": "13:00",
+   "source": "The Padel School, padel tactics for outside; padel-rules.pages.dev, playing padel in wind",
+   "hook": "Rob lobs with the wind behind him",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-17",
+   "id": "serve-clips-net",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "serve rule: net cord serve landing in the correct box is replayed",
+   "slot": "16:00",
+   "source": "FIP Rules of Padel rules 7 and 9; Padel1969, repeat service let and net; padel-rules.pages.dev, faults and lets",
+   "hook": "Serve clips the net, and lands in. Replay or fault?",
+   "format": "quiz",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-17",
+   "id": "tom-drop-shot-back",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "drop shot: when they are deep, from the net or middle of the court, not the baseline",
+   "slot": "19:00",
+   "source": "PadelPoint, when to risk the drop shot; HEAD, beginners guide to padel shots; padel-backup.pages.dev, the drop shot",
+   "hook": "Tom is at the back. Drop shot, or not?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }
