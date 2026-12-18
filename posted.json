@@ -617,6 +617,61 @@
    "hook": "Tom is at the back. Drop shot, or not?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-18",
+   "id": "deep-return-go-up",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "return of serve: after a deep return both players go up together",
+   "slot": "08:00",
+   "source": "The Padel School, moving as a pair; padelbrowser.com, how to return serve; padel-rules.pages.dev, padel doubles positioning",
+   "hook": "Deep return. Now what?",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-18",
+   "id": "pulled-wide-middle",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "partner pulled wide: slide inside and close the middle",
+   "slot": "10:30",
+   "source": "The Padel School, moving as a pair; padelbrowser.com, positioning and court coverage; padel-backup.pages.dev, basic court positions",
+   "hook": "Partner pulled wide?",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-18",
+   "id": "tom-smash-everything",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "smash: pick your spots, a flat out smash that does not clear the glass comes back",
+   "slot": "13:00",
+   "source": "padelbrowser.com, how to hit a smash; LTA Padel, why placement beats power; The Padel School, when to hit a powerful smash",
+   "hook": "Tom smashes every lob. Good idea?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-18",
+   "id": "rob-lob-alone",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "lob too good: both players go back together, not alone (ROB REPORT #10)",
+   "slot": "16:00",
+   "source": "The Padel School, moving as a pair; padelbrowser.com, positioning and court coverage; padel-rules.pages.dev, padel doubles positioning",
+   "hook": "Rob chases the lob. Alone.",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-18",
+   "id": "foot-on-the-line",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "serve rule: the server may not touch the service line with a foot",
+   "slot": "19:00",
+   "source": "FIP Rules of Padel, rules 6 and 7; padelbrowser.com, illegal serves and common faults; LTA Padel, official rules explained",
+   "hook": "The server's foot touches the line. Fault, or fine?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }
