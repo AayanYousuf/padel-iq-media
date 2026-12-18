@@ -1,0 +1,1022 @@
+{
+ "id": "foot-on-the-line",
+ "engine": "engine.html",
+ "format": "quiz",
+ "duration": 19.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 181,
+ "source": "FIP Rules of Padel, rule 6 (the server may not touch the service line with the feet, nor the imaginary central line; keep one foot behind the line until the ball is served) and rule 7 (infringing rule 6 is a fault); padelbrowser.com, illegal padel serves and common faults (foot faults: touching the service line or the central line; at least one foot on the ground at contact); LTA Padel, official padel rules explained (stand behind the service line to serve, keep one foot on the ground behind the line)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.4,
+      17.0
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.0,
+      14.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.0,
+      2.2
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      6.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.4,
+    17.0,
+    1.4,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.2,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       17.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     17.0,
+     1.4,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.3,
+     "t1": 4.0,
+     "pts": [
+      [
+       0.3,
+       16.8
+      ],
+      [
+       9.7,
+       16.8
+      ],
+      [
+       9.7,
+       17.1
+      ],
+      [
+       0.3,
+       17.1
+      ]
+     ],
+     "color": "#ffb347"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.4,
+     "t1": 4.0,
+     "at": [
+      3.5,
+      18.3
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "FOOT ON THE LINE",
+     "color": "#ffb347",
+     "w": 560,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "t0": 4.2,
+   "t1": 7.6,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       17.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     17.0,
+     1.4,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.3,
+     "at": [
+      2.6,
+      6.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "A: A FAULT",
+     "color": "#7fd4ff",
+     "w": 470,
+     "h": 110,
+     "size": 62
+    },
+    {
+     "t0": 1.2,
+     "t1": 3.3,
+     "at": [
+      7.0,
+      15.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "B: FINE",
+     "color": "#ffb347",
+     "w": 430,
+     "h": 110,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "t0": 7.6,
+   "t1": 10.6,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       17.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     17.0,
+     1.4,
+     0
+    ],
+    [
+     0.6,
+     7.4,
+     17.0,
+     0.9,
+     0
+    ],
+    [
+     1.3,
+     5.2,
+     10.0,
+     0.95,
+     0
+    ],
+    [
+     1.9,
+     3.0,
+     6.2,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 2.9,
+     "pts": [
+      [
+       0.3,
+       16.8
+      ],
+      [
+       9.7,
+       16.8
+      ],
+      [
+       9.7,
+       17.1
+      ],
+      [
+       0.3,
+       17.1
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.5,
+     "t1": 2.9,
+     "at": [
+      3.5,
+      18.3
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "TOUCHES THE LINE",
+     "color": "#ff4d4d",
+     "w": 560,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "t0": 10.6,
+   "t1": 13.4,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       17.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     17.0,
+     0.9,
+     0
+    ],
+    [
+     0.5,
+     5.2,
+     10.0,
+     0.95,
+     0
+    ],
+    [
+     1.0,
+     3.0,
+     6.2,
+     0.1,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "ANSWER: A",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "marks": [
+    {
+     "t": 0.6,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 0.9,
+    "text": "FAULT",
+    "color": "#ff4d4d",
+    "y": 1130,
+    "size": 150
+   }
+  },
+  {
+   "t0": 13.4,
+   "t1": 16.0,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       18.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.4,
+     18.6,
+     0.9,
+     0
+    ],
+    [
+     0.5,
+     5.2,
+     10.0,
+     0.95,
+     0
+    ],
+    [
+     1.0,
+     3.0,
+     6.2,
+     0.1,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "pts": [
+      [
+       0.3,
+       16.8
+      ],
+      [
+       9.7,
+       16.8
+      ],
+      [
+       9.7,
+       17.1
+      ],
+      [
+       0.3,
+       17.1
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 2.4,
+     "at": [
+      3.5,
+      18.9
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "BEHIND THE LINE",
+     "color": "#7dff9a",
+     "w": 560,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 0.7,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 19.0,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       18.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       2.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "tag": {
+    "text": "A: A FAULT",
+    "color": "#7dff9a",
+    "w": 440
+   },
+   "ball": [
+    [
+     0,
+     7.4,
+     18.6,
+     1.4,
+     0
+    ]
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 4.1,
+   "parts": [
+    [
+     "FOOT ON THE LINE",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 84
+  },
+  {
+   "t0": 0.2,
+   "t1": 4.1,
+   "parts": [
+    [
+     "FAULT?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 775,
+   "size": 140
+  }
+ ],
+ "end": {
+  "t0": 16.1,
+  "lines": [
+   {
+    "parts": [
+     [
+      "A. A FAULT.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 860,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "NO TOUCHING THE SERVICE LINE",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 48
+   },
+   {
+    "parts": [
+     [
+      "STAY BEHIND IT",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1075,
+    "size": 58
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A OR B?",
+      "#fff"
+     ]
+    ],
+    "y": 1180,
+    "size": 60
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1280,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.6,
+   "thud"
+  ],
+  [
+   2.0,
+   "tick"
+  ],
+  [
+   4.4,
+   "tick"
+  ],
+  [
+   5.6,
+   "tick"
+  ],
+  [
+   7.0,
+   "tick"
+  ],
+  [
+   8.7,
+   "thud"
+  ],
+  [
+   9.5,
+   "thud"
+  ],
+  [
+   11.2,
+   "thud"
+  ],
+  [
+   11.5,
+   "pop"
+  ],
+  [
+   13.9,
+   "ding"
+  ],
+  [
+   16.1,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "The server's foot touches the line. Fault, or fine?"
+  ],
+  [
+   4.2,
+   "A, a fault. Or B, fine?"
+  ],
+  [
+   7.6,
+   "The server may not touch the service line with a foot."
+  ],
+  [
+   10.6,
+   "It is A. That is a fault."
+  ],
+  [
+   13.4,
+   "Stay behind the line, and do not touch it."
+  ],
+  [
+   16.0,
+   "So, A or B? It is A."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.94,
+   "words": [
+    "THE",
+    "SERVER'S",
+    "FOOT",
+    "TOUCHES"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.94,
+   "t1": 2.58,
+   "words": [
+    "THE",
+    "LINE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.58,
+   "t1": 3.65,
+   "words": [
+    "FAULT,",
+    "OR",
+    "FINE?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.2,
+   "t1": 5.63,
+   "words": [
+    "A,",
+    "A",
+    "FAULT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.63,
+   "t1": 7.06,
+   "words": [
+    "OR",
+    "B,",
+    "FINE?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.6,
+   "t1": 8.43,
+   "words": [
+    "THE",
+    "SERVER",
+    "MAY",
+    "NOT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.43,
+   "t1": 9.45,
+   "words": [
+    "TOUCH",
+    "THE",
+    "SERVICE",
+    "LINE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.45,
+   "t1": 10.0,
+   "words": [
+    "WITH",
+    "A",
+    "FOOT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.6,
+   "t1": 11.33,
+   "words": [
+    "IT",
+    "IS",
+    "A."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.33,
+   "t1": 12.78,
+   "words": [
+    "THAT",
+    "IS",
+    "A",
+    "FAULT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.4,
+   "t1": 14.49,
+   "words": [
+    "STAY",
+    "BEHIND",
+    "THE",
+    "LINE,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.49,
+   "t1": 15.54,
+   "words": [
+    "AND",
+    "DO",
+    "NOT",
+    "TOUCH",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 16.0,
+   "t1": 17.45,
+   "words": [
+    "SO,",
+    "A",
+    "OR",
+    "B?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 17.45,
+   "t1": 18.5,
+   "words": [
+    "IT",
+    "IS",
+    "A."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}
