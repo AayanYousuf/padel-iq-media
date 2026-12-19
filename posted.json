@@ -672,6 +672,61 @@
    "hook": "The server's foot touches the line. Fault, or fine?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-19",
+   "id": "lob-the-net-pair",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "lob deep over a net pair, then both move forward",
+   "slot": "08:00",
+   "source": "LTA Padel, tips to play and improve padel lobs; HEAD, padel tactics to improve your game",
+   "hook": "Stop driving at the net pair",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-19",
+   "id": "split-step-late",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "split step: small hop, land as the opponent hits",
+   "slot": "10:30",
+   "source": "The Padel School, footwork guide; padel-rules.pages.dev, padel footwork",
+   "hook": "POV: the ball is already past you",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-19",
+   "id": "rob-twenty-seconds",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "rule: 20 seconds maximum between points (ROB REPORT #11)",
+   "slot": "13:00",
+   "source": "FIP Rules of Padel, rule 2; padel-rules.pages.dev, timings; Minter Dial, padel communication",
+   "hook": "Rob takes forty seconds between points",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-19",
+   "id": "glass-before-bounce",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "rule: a volley that hits their glass before bouncing is out",
+   "slot": "16:00",
+   "source": "FIP Rules of Padel, rules 13.1 and 14.1; LTA Padel, official rules explained; Wilson, how do you score a point in padel",
+   "hook": "Your volley hits their glass first. Point?",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-19",
+   "id": "priya-miss-talk",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "after a partner's miss: one quick positive word between points, longer chat at the change of ends",
+   "slot": "19:00",
+   "source": "HEAD, how to communicate in padel; Minter Dial, padel communication; FIP Rules of Padel, rule 2",
+   "hook": "Priya misses. What does Tom say?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }

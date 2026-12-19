@@ -2,6 +2,9 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-19
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 7, 5, 6, 4 and 8, none repeating yesterday's look in the same slot). ROB REPORT #11 posted (13:00, rule: 20 seconds between points). Topic families used: lobs against a net pair, split step footwork, timing rules, glass rules, partner talk timing. Story (Tom and Priya) at 19:00 with a question hook answered last. No new experiment today (this week's is the 2026-12-18 pair movement family). Not a Sunday, so no weekly review (due 2026-12-20). Buffer still shows a limit of 10 scheduled posts but has not enforced it.
+
 ## 2026-12-18
 EXPERIMENT: new topic family, moving as a pair (return then go up together at 08:00, partner pulled wide at 10:30, ROB REPORT #10 retreating from a lob alone at 16:00). Compare watch time, sends and saves with the single player tactics topics over 2 to 4 weeks.
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 8, 6 and 2, none repeating yesterday's look in the same slot). Rule quiz at 19:00 (service line foot fault, A or B). Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it. Board specs get no `subs` because the 2D court fills the lower frame; use pills only.
