@@ -1,0 +1,589 @@
+{
+ "id": "lob-the-net-pair",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 19.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 191,
+ "source": "LTA Padel, tips to play and improve padel lobs (lobs work well against opponents at the net, push them back and give you time to move forward; clear their heads, bounce beyond the service line before the back glass); HEAD, padel tactics to improve your game (lobbing when defending against a net pair gives you and your partner time to move forward and take control)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.5,
+     17.6
+    ],
+    [
+     8.6,
+     3.5,
+     17.6
+    ],
+    [
+     8.8,
+     3.5,
+     17.6
+    ],
+    [
+     10.0,
+     3.5,
+     17.6
+    ],
+    [
+     13.2,
+     3.8,
+     12.6
+    ],
+    [
+     19,
+     3.8,
+     12.6
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     17.0
+    ],
+    [
+     10.0,
+     7.0,
+     17.0
+    ],
+    [
+     13.2,
+     6.6,
+     12.4
+    ],
+    [
+     19,
+     6.6,
+     12.4
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.5,
+     8.2
+    ],
+    [
+     8.8,
+     3.5,
+     8.2
+    ],
+    [
+     10.8,
+     3.5,
+     8.2
+    ],
+    [
+     12.4,
+     3.8,
+     2.6
+    ],
+    [
+     19,
+     3.8,
+     2.6
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.5,
+     8.2
+    ],
+    [
+     8.8,
+     6.5,
+     8.2
+    ],
+    [
+     10.8,
+     6.5,
+     8.2
+    ],
+    [
+     12.4,
+     6.2,
+     2.8
+    ],
+    [
+     19,
+     6.2,
+     2.8
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.5,
+   17.8,
+   0.9,
+   0
+  ],
+  [
+   0.8,
+   3.5,
+   17.8,
+   0.9,
+   0
+  ],
+  [
+   0.9,
+   3.5,
+   17.8,
+   0.9,
+   0.4
+  ],
+  [
+   2.2,
+   3.5,
+   8.6,
+   0.9,
+   0
+  ],
+  [
+   2.5,
+   3.5,
+   8.6,
+   0.9,
+   0
+  ],
+  [
+   2.6,
+   3.5,
+   8.6,
+   0.9,
+   0.5
+  ],
+  [
+   4.0,
+   6.2,
+   16.2,
+   0.2,
+   0
+  ],
+  [
+   4.8,
+   6.8,
+   19.0,
+   0.2,
+   0
+  ],
+  [
+   8.6,
+   6.8,
+   19.0,
+   0.2,
+   0
+  ],
+  [
+   8.8,
+   3.5,
+   17.8,
+   0.9,
+   0
+  ],
+  [
+   9.9,
+   3.5,
+   17.8,
+   0.9,
+   0
+  ],
+  [
+   10.0,
+   3.5,
+   17.8,
+   0.9,
+   3.8
+  ],
+  [
+   11.9,
+   5.0,
+   1.6,
+   0.1,
+   0
+  ],
+  [
+   12.5,
+   5.0,
+   0.4,
+   0.6,
+   0
+  ],
+  [
+   19,
+   5.0,
+   0.4,
+   0.6,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 2.2,
+   "t1": 8.8,
+   "text": "THE DRIVE",
+   "color": "bad",
+   "w": 300
+  },
+  {
+   "t0": 8.8,
+   "t1": 15.2,
+   "text": "THE LOB",
+   "color": "good",
+   "w": 300
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.9,
+   "t1": 2.2,
+   "t2": 8.6,
+   "pts": [
+    [
+     3.5,
+     17.8
+    ],
+    [
+     3.5,
+     8.6
+    ]
+   ],
+   "color": "warn",
+   "solid": true
+  },
+  {
+   "t0": 2.6,
+   "t1": 4.0,
+   "t2": 8.6,
+   "pts": [
+    [
+     3.5,
+     8.6
+    ],
+    [
+     5.0,
+     12.5
+    ],
+    [
+     6.2,
+     16.2
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 10.0,
+   "t1": 11.9,
+   "t2": 15.2,
+   "pts": [
+    [
+     3.5,
+     17.8
+    ],
+    [
+     4.4,
+     10
+    ],
+    [
+     5.0,
+     1.6
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1.4,
+   "t1": 8.6,
+   "pts": [
+    [
+     1.5,
+     7.0
+    ],
+    [
+     8.5,
+     7.0
+    ],
+    [
+     8.5,
+     9.8
+    ],
+    [
+     1.5,
+     9.8
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 10.6,
+   "t1": 15.2,
+   "pts": [
+    [
+     2.5,
+     0.4
+    ],
+    [
+     7.5,
+     0.4
+    ],
+    [
+     7.5,
+     3.0
+    ],
+    [
+     2.5,
+     3.0
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 4.3,
+   "t1": 8.6,
+   "at": [
+    5.0,
+    13.6
+   ],
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 12.6,
+   "t1": 15.2,
+   "at": [
+    5.0,
+    5.4
+   ],
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.4,
+   "t1": 8.6,
+   "at": [
+    5,
+    12.4
+   ],
+   "text": "#1 THEY ARE AT THE NET",
+   "color": "bad",
+   "w": 520
+  },
+  {
+   "t0": 4.0,
+   "t1": 8.6,
+   "at": [
+    5,
+    14.0
+   ],
+   "text": "#2 A DRIVE IS EASY TO VOLLEY",
+   "color": "bad",
+   "w": 620
+  },
+  {
+   "t0": 9.0,
+   "t1": 15.2,
+   "at": [
+    5,
+    5.8
+   ],
+   "text": "#1 THEY ARE AT THE NET",
+   "color": "good",
+   "w": 520
+  },
+  {
+   "t0": 10.9,
+   "t1": 15.2,
+   "at": [
+    5,
+    7.4
+   ],
+   "text": "#2 LOB DEEP OVER THEM",
+   "color": "good",
+   "w": 560
+  },
+  {
+   "t0": 13.0,
+   "t1": 15.2,
+   "at": [
+    5,
+    15.6
+   ],
+   "text": "#3 BOTH GO FORWARD",
+   "color": "good",
+   "w": 520
+  }
+ ],
+ "flashes": [
+  8.7
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.2,
+   "parts": [
+    [
+     "STOP DRIVING",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 120
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.2,
+   "parts": [
+    [
+     "AT THE ",
+     "#fff"
+    ],
+    [
+     "NET PAIR",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 120
+  }
+ ],
+ "end": {
+  "t0": 15.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "NET PAIR?",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "LOB DEEP.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1020,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "THEN GO FORWARD TOGETHER",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1150,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   0.9,
+   "thud"
+  ],
+  [
+   2.2,
+   "thud"
+  ],
+  [
+   2.6,
+   "thud"
+  ],
+  [
+   4.0,
+   "thud"
+  ],
+  [
+   8.7,
+   "whoosh"
+  ],
+  [
+   10.0,
+   "thud"
+  ],
+  [
+   11.9,
+   "thud"
+  ],
+  [
+   12.6,
+   "ding"
+  ],
+  [
+   15.4,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Both opponents are at the net."
+  ],
+  [
+   2.2,
+   "You drive straight at them? They volley it away."
+  ],
+  [
+   6.0,
+   "That is the ball they want."
+  ],
+  [
+   8.9,
+   "Lob over their heads, and make it deep."
+  ],
+  [
+   12.0,
+   "Now both of you go forward."
+  ],
+  [
+   14.4,
+   "Net pair? Lob them."
+  ]
+ ]
+}

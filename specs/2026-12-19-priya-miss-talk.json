@@ -1,0 +1,992 @@
+{
+ "id": "priya-miss-talk",
+ "engine": "engine.html",
+ "format": "story-narrated",
+ "duration": 19.8,
+ "fps": 30,
+ "music": "chill",
+ "seed": 195,
+ "source": "HEAD, how to communicate in padel (stay composed, keep a positive rapport, and quickly encourage your partner when they miss); Minter Dial, improving your communication on the padel court (keep encouraging after mistakes, use the time between points for quick constructive exchanges, save longer discussion for the change of sides); FIP Rules of Padel, rule 2 (twenty seconds between points, up to ninety seconds at a change of ends)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      12.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      12.4
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      3.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      3.4
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.2,
+    3.4,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 9.0,
+   "title": "PRIYA MISSES",
+   "sub": "WHAT DOES TOM SAY?",
+   "color": "#d6f23a"
+  },
+  {
+   "t0": 9.0,
+   "t1": 14.8,
+   "title": "TOM'S FIX",
+   "sub": "ONE QUICK WORD",
+   "color": "#7dff9a"
+  },
+  {
+   "t0": 14.8,
+   "t1": 19.8,
+   "title": "THE LONG CHAT",
+   "sub": "AT THE CHANGE OF ENDS",
+   "color": "#d6f23a"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "parts": [
+    [
+     "WHAT DOES",
+     "#fff"
+    ]
+   ],
+   "y": 660,
+   "size": 120
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.0,
+   "parts": [
+    [
+     "TOM ",
+     "#fff"
+    ],
+    [
+     "SAY?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 800,
+   "size": 130
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.4,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       3.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     3.4,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     3.4,
+     1.0,
+     2.4
+    ],
+    [
+     1.6,
+     7.0,
+     12.2,
+     1.0,
+     0
+    ],
+    [
+     2.0,
+     7.0,
+     12.0,
+     1.0,
+     0
+    ],
+    [
+     2.5,
+     7.0,
+     16.5,
+     0.1,
+     0
+    ],
+    [
+     3.4,
+     7.0,
+     19.0,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.4,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 3.4,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.0,
+     "t1": 3.4,
+     "at": "n2",
+     "dz": 2.6,
+     "dy": -10,
+     "text": "MISS",
+     "color": "#ff4d4d",
+     "w": 200,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 9.0,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ],
+      [
+       1.0,
+       3.2,
+       12.2
+      ],
+      [
+       2.2,
+       6.0,
+       12.4
+      ],
+      [
+       5.6,
+       6.0,
+       12.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       3.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     19.0,
+     0.3,
+     0
+    ],
+    [
+     5.6,
+     7.0,
+     19.0,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.6,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.6,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.8,
+     "t1": 5.6,
+     "at": "n1",
+     "dz": 2.6,
+     "dy": -10,
+     "text": "WAY TOO LONG",
+     "color": "#ff4d4d",
+     "w": 420,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.8,
+     "at": "n2",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.2
+    }
+   ],
+   "stamp": {
+    "t": 3.0,
+    "text": "TOO LONG",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 120
+   }
+  },
+  {
+   "t0": 9.0,
+   "t1": 14.8,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ],
+      [
+       1.0,
+       3.2,
+       12.2
+      ],
+      [
+       1.8,
+       6.0,
+       12.4
+      ],
+      [
+       2.8,
+       3.4,
+       12.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       3.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     3.4,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.0,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.0,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.6,
+     "t1": 3.4,
+     "at": "n1",
+     "dz": 2.6,
+     "dy": -10,
+     "text": "NEXT ONE",
+     "color": "#7dff9a",
+     "w": 320,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.2,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.2
+    }
+   ],
+   "stamp": {
+    "t": 3.0,
+    "text": "NEXT ONE",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 120
+   }
+  },
+  {
+   "t0": 14.8,
+   "t1": 19.8,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       12.2
+      ],
+      [
+       2.0,
+       9.0,
+       10.6
+      ],
+      [
+       5.8,
+       9.0,
+       10.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       12.4
+      ],
+      [
+       2.0,
+       9.4,
+       11.4
+      ],
+      [
+       5.8,
+       9.4,
+       11.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       3.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     3.4,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.8,
+     "t1": 5.8,
+     "at": "n1",
+     "dz": 2.6,
+     "dy": -10,
+     "text": "LONGER CHAT",
+     "color": "#7dff9a",
+     "w": 400,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  }
+ ],
+ "end": {
+  "t0": 16.8,
+  "lines": [
+   {
+    "parts": [
+     [
+      "QUICK WORD.",
+      "#fff"
+     ]
+    ],
+    "y": 840,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "NEXT ONE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 970,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "LONGER CHAT AT THE CHANGE OF ENDS",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1090,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 50
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   0.4,
+   "thud"
+  ],
+  [
+   1.6,
+   "thud"
+  ],
+  [
+   2.5,
+   "thud"
+  ],
+  [
+   6.0,
+   "tick"
+  ],
+  [
+   9.0,
+   "whoosh"
+  ],
+  [
+   12.4,
+   "chime"
+  ],
+  [
+   14.0,
+   "whoosh"
+  ],
+  [
+   17.0,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Priya misses an easy volley. What does Tom say?"
+  ],
+  [
+   3.6,
+   "He lists everything she did wrong, right now."
+  ],
+  [
+   6.6,
+   "The twenty seconds are gone, and nobody is ready."
+  ],
+  [
+   9.1,
+   "Tom's fix. One quick word, then play."
+  ],
+  [
+   12.6,
+   "Next one. Short and positive."
+  ],
+  [
+   15.0,
+   "The long chat waits for the change of ends."
+  ],
+  [
+   17.0,
+   "So, what does Tom say? Next one."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.16,
+   "words": [
+    "PRIYA",
+    "MISSES",
+    "AN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.16,
+   "t1": 2.3,
+   "words": [
+    "EASY",
+    "VOLLEY.",
+    "WHAT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.3,
+   "t1": 3.17,
+   "words": [
+    "DOES",
+    "TOM",
+    "SAY?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.6,
+   "t1": 4.51,
+   "words": [
+    "HE",
+    "LISTS",
+    "EVERYTHING"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.51,
+   "t1": 5.18,
+   "words": [
+    "SHE",
+    "DID",
+    "WRONG,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.18,
+   "t1": 5.66,
+   "words": [
+    "RIGHT",
+    "NOW."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.6,
+   "t1": 7.48,
+   "words": [
+    "THE",
+    "TWENTY",
+    "SECONDS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.48,
+   "t1": 8.12,
+   "words": [
+    "ARE",
+    "GONE,",
+    "AND"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.12,
+   "t1": 8.9,
+   "words": [
+    "NOBODY",
+    "IS",
+    "READY."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.1,
+   "t1": 10.35,
+   "words": [
+    "TOM'S",
+    "FIX.",
+    "ONE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.35,
+   "t1": 11.33,
+   "words": [
+    "QUICK",
+    "WORD,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.33,
+   "t1": 12.22,
+   "words": [
+    "THEN",
+    "PLAY."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.6,
+   "t1": 13.82,
+   "words": [
+    "NEXT",
+    "ONE.",
+    "SHORT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.82,
+   "t1": 14.88,
+   "words": [
+    "AND",
+    "POSITIVE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.0,
+   "t1": 15.59,
+   "words": [
+    "THE",
+    "LONG",
+    "CHAT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.59,
+   "t1": 16.17,
+   "words": [
+    "WAITS",
+    "FOR",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 16.17,
+   "t1": 16.85,
+   "words": [
+    "CHANGE",
+    "OF",
+    "ENDS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 17.0,
+   "t1": 18.21,
+   "words": [
+    "SO,",
+    "WHAT",
+    "DOES"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 18.21,
+   "t1": 18.95,
+   "words": [
+    "TOM",
+    "SAY?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 18.95,
+   "t1": 19.78,
+   "words": [
+    "NEXT",
+    "ONE."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

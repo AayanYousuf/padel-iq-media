@@ -1,0 +1,546 @@
+{
+ "id": "rob-twenty-seconds",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 17.2,
+ "fps": 30,
+ "music": "bright",
+ "seed": 193,
+ "source": "FIP Rules of Padel, rule 2 (a maximum of twenty seconds between points, up to ninety seconds to change sides); padel-rules.pages.dev, tournament timings (rule 2.4: 20 seconds between points); Minter Dial, improving your communication on the padel court (use the time between points for quick, constructive exchanges)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.5,
+     17.0
+    ],
+    [
+     1.0,
+     3.5,
+     17.0
+    ],
+    [
+     3.0,
+     0.9,
+     14.2
+    ],
+    [
+     8.4,
+     0.9,
+     14.2
+    ],
+    [
+     8.6,
+     3.5,
+     17.0
+    ],
+    [
+     9.4,
+     3.5,
+     17.0
+    ],
+    [
+     10.6,
+     4.6,
+     17.0
+    ],
+    [
+     15,
+     4.6,
+     17.0
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     17.0
+    ],
+    [
+     8.4,
+     7.0,
+     17.0
+    ],
+    [
+     8.6,
+     7.0,
+     17.0
+    ],
+    [
+     9.4,
+     7.0,
+     17.0
+    ],
+    [
+     10.6,
+     6.0,
+     17.0
+    ],
+    [
+     15,
+     6.0,
+     17.0
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     3.0
+    ],
+    [
+     15,
+     3.2,
+     3.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     3.4
+    ],
+    [
+     15,
+     6.8,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.2,
+   3.2,
+   1.0,
+   0
+  ],
+  [
+   11.6,
+   3.2,
+   3.2,
+   1.0,
+   0
+  ],
+  [
+   11.7,
+   3.2,
+   3.2,
+   1.0,
+   0.5
+  ],
+  [
+   13.0,
+   4.8,
+   16.0,
+   0.2,
+   0
+  ],
+  [
+   15,
+   4.8,
+   19.0,
+   0.3,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 15,
+   "text": "ROB REPORT #11",
+   "color": "lime",
+   "w": 400
+  }
+ ],
+ "zones": [
+  {
+   "t0": 9.2,
+   "t1": 15,
+   "pts": [
+    [
+     3.4,
+     15.6
+    ],
+    [
+     7.6,
+     15.6
+    ],
+    [
+     7.6,
+     18.4
+    ],
+    [
+     3.4,
+     18.4
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 7.6,
+   "t1": 8.4,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 13.2,
+   "t1": 15,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.8,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #11\nTHE SLOW ONE",
+   "kind": "sticker",
+   "size": 72,
+   "w": 660,
+   "color": "lime"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.2,
+   "at": "n1",
+   "text": "One sec. My shoes.",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 5.4,
+   "t1": 8.0,
+   "at": "f1",
+   "text": "Ready when you are...",
+   "kind": "think",
+   "w": 460,
+   "dy": 130
+  },
+  {
+   "t0": 9.4,
+   "t1": 11.2,
+   "at": "n2",
+   "text": "Next ball. Short.",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 13.0,
+   "t1": 14.8,
+   "at": "n1",
+   "text": "Twenty. Got it.",
+   "kind": "say",
+   "w": 400,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 1.0,
+   "t1": 2.4,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "10 SECONDS",
+   "color": "warn",
+   "w": 380
+  },
+  {
+   "t0": 2.4,
+   "t1": 4.0,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "20 SECONDS",
+   "color": "warn",
+   "w": 380
+  },
+  {
+   "t0": 4.0,
+   "t1": 6.0,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "30 SECONDS",
+   "color": "bad",
+   "w": 380
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.4,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "40 SECONDS: TOO SLOW",
+   "color": "bad",
+   "w": 640
+  },
+  {
+   "t0": 9.2,
+   "t1": 15,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "20 SECONDS MAX",
+   "color": "good",
+   "w": 560
+  }
+ ],
+ "flashes": [
+  8.5
+ ],
+ "end": {
+  "t0": 15.2,
+  "lines": [
+   {
+    "parts": [
+     [
+      "TWENTY ",
+      "#fff"
+     ]
+    ],
+    "y": 870,
+    "size": 112
+   },
+   {
+    "parts": [
+     [
+      "SECONDS",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "MAXIMUM BETWEEN POINTS",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1135,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   1.0,
+   "tick"
+  ],
+  [
+   2.4,
+   "tick"
+  ],
+  [
+   4.0,
+   "tick"
+  ],
+  [
+   6.0,
+   "tick"
+  ],
+  [
+   7.6,
+   "whoosh"
+  ],
+  [
+   8.5,
+   "whoosh"
+  ],
+  [
+   11.7,
+   "thud"
+  ],
+  [
+   13.2,
+   "ding"
+  ],
+  [
+   15.2,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob takes forty seconds between points."
+  ],
+  [
+   3.4,
+   "Chatting. Retying his shoes."
+  ],
+  [
+   6.2,
+   "The limit is twenty seconds."
+  ],
+  [
+   9.0,
+   "A quick word with your partner, then play."
+  ],
+  [
+   12.4,
+   "Rob. Twenty seconds."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.97,
+   "words": [
+    "ROB",
+    "TAKES",
+    "FORTY"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 0.97,
+   "t1": 2.24,
+   "words": [
+    "SECONDS",
+    "BETWEEN",
+    "POINTS."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.4,
+   "t1": 4.84,
+   "words": [
+    "CHATTING.",
+    "RETYING"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.84,
+   "t1": 5.68,
+   "words": [
+    "HIS",
+    "SHOES."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.2,
+   "t1": 6.85,
+   "words": [
+    "THE",
+    "LIMIT",
+    "IS"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.85,
+   "t1": 7.66,
+   "words": [
+    "TWENTY",
+    "SECONDS."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.0,
+   "t1": 9.59,
+   "words": [
+    "A",
+    "QUICK",
+    "WORD"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.59,
+   "t1": 10.48,
+   "words": [
+    "WITH",
+    "YOUR",
+    "PARTNER,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.48,
+   "t1": 10.97,
+   "words": [
+    "THEN",
+    "PLAY."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.4,
+   "t1": 14.44,
+   "words": [
+    "ROB.",
+    "TWENTY",
+    "SECONDS."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}

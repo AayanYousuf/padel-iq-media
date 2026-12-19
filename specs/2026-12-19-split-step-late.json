@@ -1,0 +1,654 @@
+{
+ "id": "split-step-late",
+ "format": "meme",
+ "duration": 17.2,
+ "fps": 30,
+ "music": "bright",
+ "seed": 192,
+ "source": "The Padel School, the one padel skill you are ignoring (split step: a small hop timed to land just as your opponent makes contact, so you can react in any direction; skipping it is a common mistake); padel-rules.pages.dev, padel footwork (hop just before the opponent's racket makes contact, land balanced, then push off once you read the direction; too early or too late loses the benefit)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.0,
+      13.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      14.0
+     ]
+    ],
+    "skin": 3
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      7.6
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      7.6
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.6,
+    7.4,
+    1.1,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 560,
+   "size": 150,
+   "t0": 0,
+   "t1": 2.6
+  },
+  {
+   "parts": [
+    [
+     "THE BALL IS",
+     "#fff"
+    ]
+   ],
+   "y": 740,
+   "size": 110,
+   "t0": 0.05,
+   "t1": 2.6
+  },
+  {
+   "parts": [
+    [
+     "ALREADY ",
+     "#fff"
+    ],
+    [
+     "PAST YOU",
+     "#d6f23a"
+    ]
+   ],
+   "y": 880,
+   "size": 110,
+   "t0": 0.1,
+   "t1": 2.6
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.6,
+   "t1": 8.8,
+   "tag": {
+    "text": "YOU",
+    "color": "#ff4d4d",
+    "w": 240
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.2
+      ],
+      [
+       1.4,
+       3.0,
+       12.2
+      ],
+      [
+       4.0,
+       3.0,
+       12.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       14.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       7.6
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.6
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     7.4,
+     1.1,
+     0
+    ],
+    [
+     0.6,
+     6.6,
+     7.4,
+     1.1,
+     0
+    ],
+    [
+     0.7,
+     6.6,
+     7.4,
+     1.1,
+     0.5
+    ],
+    [
+     1.7,
+     2.2,
+     13.0,
+     0.9,
+     0
+    ],
+    [
+     2.2,
+     1.4,
+     17.0,
+     0.2,
+     0
+    ],
+    [
+     3.0,
+     1.0,
+     19.4,
+     0.4,
+     0
+    ],
+    [
+     6.2,
+     1.0,
+     19.4,
+     0.4,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 1.4,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "WALKING IN",
+     "color": "#ff4d4d",
+     "w": 330,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.4,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "STILL MOVING",
+     "color": "#ff4d4d",
+     "w": 360,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.2,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.4,
+     "parts": [
+      [
+       "YOU KEEP ",
+       "#ff4d4d"
+      ],
+      [
+       "WALKING",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.6,
+     "parts": [
+      [
+       "THEY HIT, ",
+       "#ff4d4d"
+      ],
+      [
+       "YOU ARE MOVING",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.0,
+     "parts": [
+      [
+       "THE BALL ",
+       "#ff4d4d"
+      ],
+      [
+       "IS PAST YOU",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.4,
+    "text": "TOO LATE",
+    "color": "#ff4d4d",
+    "y": 1180,
+    "size": 150
+   }
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.2,
+   "tag": {
+    "text": "THE FIX",
+    "color": "#7dff9a",
+    "w": 280
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       12.2
+      ],
+      [
+       1.4,
+       3.0,
+       12.2
+      ],
+      [
+       3.0,
+       2.4,
+       12.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       14.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       7.6
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.6
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     7.4,
+     1.1,
+     0
+    ],
+    [
+     1.0,
+     6.6,
+     7.4,
+     1.1,
+     0
+    ],
+    [
+     1.1,
+     6.6,
+     7.4,
+     1.1,
+     0.5
+    ],
+    [
+     2.0,
+     2.4,
+     12.0,
+     1.0,
+     0
+    ],
+    [
+     2.1,
+     2.4,
+     12.0,
+     1.0,
+     0.5
+    ],
+    [
+     3.3,
+     5.4,
+     2.4,
+     0.1,
+     0
+    ],
+    [
+     5.4,
+     5.4,
+     2.4,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 1.2,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "SMALL HOP",
+     "color": "#7dff9a",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.1,
+     "t1": 2.6,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "LAND AS THEY HIT",
+     "color": "#7dff9a",
+     "w": 470,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.6,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "READY EITHER WAY",
+     "color": "#7dff9a",
+     "w": 460,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.4,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.4,
+     "parts": [
+      [
+       "SMALL ",
+       "#7dff9a"
+      ],
+      [
+       "HOP",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.4,
+     "parts": [
+      [
+       "LAND AS ",
+       "#7dff9a"
+      ],
+      [
+       "THEY HIT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.8,
+     "parts": [
+      [
+       "READY TO ",
+       "#7dff9a"
+      ],
+      [
+       "GO EITHER WAY",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 2.6,
+    "text": "SPLIT STEP",
+    "color": "#7dff9a",
+    "y": 1180,
+    "size": 130
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.2,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SPLIT STEP.",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "LAND AS THEY HIT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "NOT EARLY, NOT LATE",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1140,
+    "size": 46
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ONE WHO KEEPS WALKING",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   2.2,
+   "thud"
+  ],
+  [
+   3.0,
+   "thud"
+  ],
+  [
+   3.8,
+   "whoosh"
+  ],
+  [
+   8.8,
+   "whoosh"
+  ],
+  [
+   9.8,
+   "thud"
+  ],
+  [
+   10.9,
+   "thud"
+  ],
+  [
+   11.4,
+   "chime"
+  ],
+  [
+   14.2,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "The ball is already past you."
+  ],
+  [
+   2.9,
+   "You kept walking while they hit it."
+  ],
+  [
+   6.0,
+   "Too late to move."
+  ],
+  [
+   8.9,
+   "Hop, and land as they hit it."
+  ],
+  [
+   12.0,
+   "Now you can go either way."
+  ],
+  [
+   14.4,
+   "Split step. Land as they hit."
+  ]
+ ]
+}

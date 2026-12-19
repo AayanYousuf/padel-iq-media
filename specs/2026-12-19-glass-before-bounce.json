@@ -1,0 +1,577 @@
+{
+ "id": "glass-before-bounce",
+ "engine": "engine.html",
+ "format": "explainer",
+ "duration": 15.8,
+ "fps": 30,
+ "music": "bright",
+ "seed": 194,
+ "source": "FIP Rules of Padel, rules 13.1 and 14.1 (a return that hits the opponents' wall or fence without bouncing first loses the point; a ball that bounces in their court and then hits the fence is a good return); LTA Padel, official padel rules explained (the ball is out if it hits the opponents' wall or cage before bouncing in their court); Wilson, how do you score a point in padel (a point is scored when the ball hits a wall or fence without first bouncing on the receiving side)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      5.0,
+      12.4
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      14.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      4.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      4.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    5.0,
+    12.2,
+    1.2,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.8,
+   "parts": [
+    [
+     "VOLLEY HITS",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 120
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.8,
+   "parts": [
+    [
+     "THEIR ",
+     "#fff"
+    ],
+    [
+     "GLASS?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 760,
+   "size": 140
+  },
+  {
+   "t0": 3.1,
+   "t1": 6.4,
+   "parts": [
+    [
+     "NO BOUNCE ",
+     "#ff4d4d"
+    ],
+    [
+     "FIRST: OUT",
+     "#fff"
+    ]
+   ],
+   "y": 1330,
+   "size": 62
+  },
+  {
+   "t0": 6.6,
+   "t1": 11.0,
+   "parts": [
+    [
+     "BOUNCE FIRST, ",
+     "#7dff9a"
+    ],
+    [
+     "THEN GLASS: IN",
+     "#fff"
+    ]
+   ],
+   "y": 1330,
+   "size": 58
+  },
+  {
+   "t0": 11.2,
+   "t1": 13.2,
+   "parts": [
+    [
+     "BOUNCE ",
+     "#d6f23a"
+    ],
+    [
+     "THEN GLASS",
+     "#fff"
+    ]
+   ],
+   "y": 1330,
+   "size": 72
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 3.0,
+   "t1": 6.5,
+   "tag": {
+    "text": "OUT",
+    "color": "#ff4d4d",
+    "w": 240
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       5.0,
+       12.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       4.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     5.0,
+     12.2,
+     1.2,
+     0
+    ],
+    [
+     0.2,
+     5.0,
+     12.2,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     5.0,
+     12.2,
+     1.2,
+     0.3
+    ],
+    [
+     1.3,
+     5.0,
+     0.1,
+     1.3,
+     0
+    ],
+    [
+     3.4,
+     5.0,
+     0.1,
+     1.3,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 3.4,
+     "pts": [
+      [
+       2.5,
+       0.2
+      ],
+      [
+       7.5,
+       0.2
+      ],
+      [
+       7.5,
+       3.0
+      ],
+      [
+       2.5,
+       3.0
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 1.2,
+     "t1": 3.4,
+     "at": [
+      5.0,
+      5.2
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "NO BOUNCE",
+     "color": "#ff4d4d",
+     "w": 340,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.5,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 1.4,
+    "text": "POINT LOST",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 110
+   }
+  },
+  {
+   "t0": 6.5,
+   "t1": 11.0,
+   "tag": {
+    "text": "IN",
+    "color": "#7dff9a",
+    "w": 220
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       5.0,
+       12.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       4.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     5.0,
+     12.2,
+     1.2,
+     0
+    ],
+    [
+     0.2,
+     5.0,
+     12.2,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     5.0,
+     12.2,
+     1.2,
+     0.6
+    ],
+    [
+     1.2,
+     5.0,
+     3.6,
+     0.1,
+     0
+    ],
+    [
+     1.9,
+     5.0,
+     0.2,
+     0.9,
+     0
+    ],
+    [
+     4.6,
+     5.0,
+     0.2,
+     0.9,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 4.6,
+     "pts": [
+      [
+       2.5,
+       0.2
+      ],
+      [
+       7.5,
+       0.2
+      ],
+      [
+       7.5,
+       3.0
+      ],
+      [
+       2.5,
+       3.0
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 1.1,
+     "t1": 2.8,
+     "at": [
+      5.0,
+      3.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "BOUNCE",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.0,
+     "t1": 4.6,
+     "at": [
+      5.0,
+      1.2
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "THEN GLASS",
+     "color": "#7dff9a",
+     "w": 340,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.2,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 2.0,
+    "text": "POINT GOES ON",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 100
+   }
+  }
+ ],
+ "end": {
+  "t0": 13.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "BOUNCE FIRST.",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "THEN THE GLASS.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "SEND IT TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1170,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   3.1,
+   "thud"
+  ],
+  [
+   4.1,
+   "thud"
+  ],
+  [
+   4.4,
+   "whoosh"
+  ],
+  [
+   6.2,
+   "whoosh"
+  ],
+  [
+   6.5,
+   "thud"
+  ],
+  [
+   7.4,
+   "thud"
+  ],
+  [
+   8.1,
+   "ding"
+  ],
+  [
+   13.4,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Your volley hits their glass first. Point?"
+  ],
+  [
+   3.1,
+   "No. It is out. You lose the point."
+  ],
+  [
+   6.5,
+   "Bounce on their side first, then the glass? The point goes on."
+  ],
+  [
+   11.2,
+   "Bounce first. Then the glass."
+  ]
+ ]
+}
