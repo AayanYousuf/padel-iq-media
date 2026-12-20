@@ -1,0 +1,566 @@
+{
+ "id": "rob-six-points",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 17.4,
+ "fps": 30,
+ "music": "bright",
+ "seed": 204,
+ "source": "FIP Rules of Padel, rule 5.2 (in the tie break the players change ends after every 6 points); padel-rules.pages.dev, changes of sides (tie break: change ends every 6 points); Padel Tip: Change of Sides, padel1969.com (in a tie break change sides every 6 points)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.5,
+     17.0
+    ],
+    [
+     15.6,
+     3.5,
+     17.0
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     17.0
+    ],
+    [
+     15.6,
+     7.0,
+     17.0
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     3.0
+    ],
+    [
+     15.6,
+     3.2,
+     3.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     3.4
+    ],
+    [
+     15.6,
+     6.8,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.2,
+   3.2,
+   1.0,
+   0
+  ],
+  [
+   11.6,
+   3.2,
+   3.2,
+   1.0,
+   0
+  ],
+  [
+   11.7,
+   3.2,
+   3.2,
+   1.0,
+   0.5
+  ],
+  [
+   13.0,
+   4.8,
+   16.0,
+   0.2,
+   0
+  ],
+  [
+   15,
+   4.8,
+   19.0,
+   0.3,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 15.6,
+   "text": "ROB REPORT #12",
+   "color": "lime",
+   "w": 400
+  }
+ ],
+ "paths": [
+  {
+   "t0": 9.8,
+   "t1": 11.4,
+   "t2": 15.0,
+   "pts": [
+    [
+     3.0,
+     16.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 9.8,
+   "t1": 11.4,
+   "t2": 15.0,
+   "pts": [
+    [
+     7.4,
+     16.0
+    ],
+    [
+     7.4,
+     4.0
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 9.8,
+   "t1": 11.4,
+   "t2": 15.0,
+   "pts": [
+    [
+     4.4,
+     4.0
+    ],
+    [
+     4.4,
+     16.0
+    ]
+   ],
+   "color": "warn",
+   "solid": true
+  },
+  {
+   "t0": 9.8,
+   "t1": 11.4,
+   "t2": 15.0,
+   "pts": [
+    [
+     6.0,
+     4.0
+    ],
+    [
+     6.0,
+     16.0
+    ]
+   ],
+   "color": "warn",
+   "solid": true
+  }
+ ],
+ "marks": [
+  {
+   "t": 7.6,
+   "t1": 8.5,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 13.2,
+   "t1": 15.6,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.8,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #12\nTHE SAME SIDE",
+   "kind": "sticker",
+   "size": 72,
+   "w": 680,
+   "color": "lime"
+  },
+  {
+   "t0": 3.5,
+   "t1": 5.8,
+   "at": "n1",
+   "text": "Keep going. Same side.",
+   "kind": "say",
+   "w": 480,
+   "dy": 130
+  },
+  {
+   "t0": 5.8,
+   "t1": 8.2,
+   "at": "f1",
+   "text": "Six points. Swap?",
+   "kind": "think",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 11.6,
+   "t1": 13.4,
+   "at": "n2",
+   "text": "Swap. Then play.",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 13.6,
+   "t1": 15.4,
+   "at": "n1",
+   "text": "Six. Got it.",
+   "kind": "say",
+   "w": 360,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 0.9,
+   "t1": 1.6,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "POINT 4",
+   "color": "warn",
+   "w": 340
+  },
+  {
+   "t0": 1.6,
+   "t1": 2.3,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "POINT 5",
+   "color": "warn",
+   "w": 340
+  },
+  {
+   "t0": 2.3,
+   "t1": 4.2,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "POINT 6",
+   "color": "bad",
+   "w": 340
+  },
+  {
+   "t0": 4.2,
+   "t1": 8.4,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "SAME SIDE: WRONG",
+   "color": "bad",
+   "w": 560
+  },
+  {
+   "t0": 9.6,
+   "t1": 15.6,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "EVERY 6 POINTS: SWAP",
+   "color": "good",
+   "w": 660
+  }
+ ],
+ "flashes": [
+  8.6
+ ],
+ "end": {
+  "t0": 15.8,
+  "lines": [
+   {
+    "parts": [
+     [
+      "EVERY SIX POINTS",
+      "#fff"
+     ]
+    ],
+    "y": 870,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "SWAP ENDS.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "IN A TIE BREAK",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1135,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.9,
+   "tick"
+  ],
+  [
+   1.6,
+   "tick"
+  ],
+  [
+   2.3,
+   "tick"
+  ],
+  [
+   7.6,
+   "whoosh"
+  ],
+  [
+   8.6,
+   "whoosh"
+  ],
+  [
+   9.8,
+   "whoosh"
+  ],
+  [
+   11.7,
+   "thud"
+  ],
+  [
+   13.2,
+   "ding"
+  ],
+  [
+   15.8,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob has played six points of the tie-break."
+  ],
+  [
+   3.4,
+   "He carries on, on the same side."
+  ],
+  [
+   6.2,
+   "The rule: change ends after every six points."
+  ],
+  [
+   9.4,
+   "Six points played? Swap sides, then play on."
+  ],
+  [
+   13.0,
+   "Rob. Six points. Swap."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.84,
+   "words": [
+    "ROB",
+    "HAS",
+    "PLAYED"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 0.84,
+   "t1": 1.49,
+   "words": [
+    "SIX",
+    "POINTS",
+    "OF"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.49,
+   "t1": 2.14,
+   "words": [
+    "THE",
+    "TIE-BREAK."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.4,
+   "t1": 4.19,
+   "words": [
+    "HE",
+    "CARRIES",
+    "ON,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.19,
+   "t1": 5.15,
+   "words": [
+    "ON",
+    "THE",
+    "SAME",
+    "SIDE."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.2,
+   "t1": 7.12,
+   "words": [
+    "THE",
+    "RULE:",
+    "CHANGE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 7.12,
+   "t1": 8.05,
+   "words": [
+    "ENDS",
+    "AFTER",
+    "EVERY"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.05,
+   "t1": 8.7,
+   "words": [
+    "SIX",
+    "POINTS."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.4,
+   "t1": 10.85,
+   "words": [
+    "SIX",
+    "POINTS",
+    "PLAYED?"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.85,
+   "t1": 12.18,
+   "words": [
+    "SWAP",
+    "SIDES,",
+    "THEN"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.18,
+   "t1": 12.9,
+   "words": [
+    "PLAY",
+    "ON."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 13.0,
+   "t1": 16.05,
+   "words": [
+    "ROB.",
+    "SIX",
+    "POINTS.",
+    "SWAP."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}

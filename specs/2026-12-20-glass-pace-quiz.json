@@ -1,0 +1,1090 @@
+{
+ "id": "glass-pace-quiz",
+ "engine": "engine.html",
+ "format": "quiz",
+ "duration": 19.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 205,
+ "source": "LTA Padel, how to play off the back glass in padel (after the rebound the ball is already heading back toward the net, so it often needs little pace, just enough to get it over; turn side on, racket back early); Tennis Warehouse, using the walls in padel (hit hard enough to clear the net but not so hard that it sails over the opponent's back wall)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.5,
+      18.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.4,
+      12.6
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      2.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      3.4
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.5,
+    18.0,
+    0.9,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.3,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       18.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.4,
+     2.8,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.4,
+     2.8,
+     1.0,
+     2.4
+    ],
+    [
+     1.5,
+     3.5,
+     16.4,
+     0.1,
+     0
+    ],
+    [
+     2.4,
+     3.5,
+     19.9,
+     0.9,
+     0
+    ],
+    [
+     3.4,
+     3.5,
+     18.0,
+     0.9,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.3,
+     "t1": 4.0,
+     "pts": [
+      [
+       1.5,
+       19.2
+      ],
+      [
+       5.5,
+       19.2
+      ],
+      [
+       5.5,
+       19.9
+      ],
+      [
+       1.5,
+       19.9
+      ]
+     ],
+     "color": "#d6f23a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.4,
+     "t1": 4.0,
+     "at": [
+      3.5,
+      15.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "OFF YOUR GLASS",
+     "color": "#d6f23a",
+     "w": 520,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "t0": 4.3,
+   "t1": 7.7,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       18.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     18.0,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.3,
+     "at": [
+      2.6,
+      4.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "A: BIG SWING",
+     "color": "#7fd4ff",
+     "w": 520,
+     "h": 110,
+     "size": 58
+    },
+    {
+     "t0": 1.4,
+     "t1": 3.3,
+     "at": [
+      7.2,
+      9.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "B: JUST CLEAR IT",
+     "color": "#ffb347",
+     "w": 600,
+     "h": 110,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "t0": 7.7,
+   "t1": 10.7,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       18.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     18.0,
+     0.9,
+     0
+    ],
+    [
+     0.5,
+     3.5,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.6,
+     3.5,
+     17.6,
+     1.0,
+     4.0
+    ],
+    [
+     1.9,
+     3.5,
+     -1.5,
+     2.6,
+     0
+    ],
+    [
+     3.0,
+     3.5,
+     -1.5,
+     2.6,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 2.9,
+     "pts": [
+      [
+       2.0,
+       0.2
+      ],
+      [
+       5.0,
+       0.2
+      ],
+      [
+       5.0,
+       1.2
+      ],
+      [
+       2.0,
+       1.2
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 1.0,
+     "t1": 2.9,
+     "at": [
+      3.5,
+      3.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "OVER THE GLASS",
+     "color": "#ff4d4d",
+     "w": 560,
+     "h": 72,
+     "size": 44
+    }
+   ]
+  },
+  {
+   "t0": 10.7,
+   "t1": 13.5,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       18.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     18.0,
+     0.9,
+     0
+    ],
+    [
+     0.4,
+     3.5,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.5,
+     3.5,
+     17.6,
+     1.0,
+     2.0
+    ],
+    [
+     1.5,
+     4.6,
+     3.2,
+     0.1,
+     0
+    ],
+    [
+     2.8,
+     4.6,
+     3.2,
+     0.1,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "ANSWER: B",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "marks": [
+    {
+     "t": 1.2,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 1.0,
+    "text": "CLEARS THE NET",
+    "color": "#7dff9a",
+    "y": 1130,
+    "size": 90
+   }
+  },
+  {
+   "t0": 13.5,
+   "t1": 16.1,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       18.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     18.0,
+     0.9,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 2.5,
+     "pts": [
+      [
+       2.0,
+       16.8
+      ],
+      [
+       5.0,
+       16.8
+      ],
+      [
+       5.0,
+       19.2
+      ],
+      [
+       2.0,
+       19.2
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 2.5,
+     "at": [
+      3.5,
+      15.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "SIDE ON, RACKET BACK",
+     "color": "#7dff9a",
+     "w": 660,
+     "h": 72,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "t0": 16.1,
+   "t1": 19.0,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       18.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.4,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       2.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.5,
+     18.0,
+     0.9,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "B: JUST CLEAR IT",
+    "color": "#7dff9a",
+    "w": 560
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 4.2,
+   "parts": [
+    [
+     "OFF YOUR GLASS:",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 84
+  },
+  {
+   "t0": 0.2,
+   "t1": 4.2,
+   "parts": [
+    [
+     "HOW HARD?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 775,
+   "size": 140
+  }
+ ],
+ "end": {
+  "t0": 16.2,
+  "lines": [
+   {
+    "parts": [
+     [
+      "B. JUST CLEAR",
+      "#7dff9a"
+     ]
+    ],
+    "y": 860,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "THE NET.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 980,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "THE GLASS HAS DONE THE WORK",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1100,
+    "size": 44
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A OR B?",
+      "#fff"
+     ]
+    ],
+    "y": 1190,
+    "size": 60
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1290,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.4,
+   "thud"
+  ],
+  [
+   1.5,
+   "thud"
+  ],
+  [
+   2.4,
+   "thud"
+  ],
+  [
+   4.5,
+   "tick"
+  ],
+  [
+   5.7,
+   "tick"
+  ],
+  [
+   7.0,
+   "tick"
+  ],
+  [
+   8.3,
+   "thud"
+  ],
+  [
+   9.6,
+   "whoosh"
+  ],
+  [
+   11.2,
+   "thud"
+  ],
+  [
+   11.6,
+   "pop"
+  ],
+  [
+   12.0,
+   "ding"
+  ],
+  [
+   16.2,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "The ball comes off your back glass. How hard do you hit it?"
+  ],
+  [
+   4.3,
+   "A, big swing. Or B, just clear it?"
+  ],
+  [
+   7.7,
+   "After the rebound the ball is already heading back to the net."
+  ],
+  [
+   10.7,
+   "It is B. Just clear the net."
+  ],
+  [
+   13.6,
+   "Side on, racket back early, then guide it."
+  ],
+  [
+   16.1,
+   "So, A or B? It is B."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.02,
+   "words": [
+    "THE",
+    "BALL",
+    "COMES"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.02,
+   "t1": 1.84,
+   "words": [
+    "OFF",
+    "YOUR",
+    "BACK"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.84,
+   "t1": 2.76,
+   "words": [
+    "GLASS.",
+    "HOW",
+    "HARD"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.76,
+   "t1": 3.68,
+   "words": [
+    "DO",
+    "YOU",
+    "HIT",
+    "IT?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.3,
+   "t1": 5.51,
+   "words": [
+    "A,",
+    "BIG",
+    "SWING."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.51,
+   "t1": 6.51,
+   "words": [
+    "OR",
+    "B,",
+    "JUST"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.51,
+   "t1": 7.37,
+   "words": [
+    "CLEAR",
+    "IT?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.7,
+   "t1": 8.44,
+   "words": [
+    "AFTER",
+    "THE",
+    "REBOUND"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.44,
+   "t1": 8.97,
+   "words": [
+    "THE",
+    "BALL",
+    "IS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.97,
+   "t1": 9.81,
+   "words": [
+    "ALREADY",
+    "HEADING",
+    "BACK"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.81,
+   "t1": 10.34,
+   "words": [
+    "TO",
+    "THE",
+    "NET."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.7,
+   "t1": 11.45,
+   "words": [
+    "IT",
+    "IS",
+    "B."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.45,
+   "t1": 12.96,
+   "words": [
+    "JUST",
+    "CLEAR",
+    "THE",
+    "NET."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.6,
+   "t1": 14.48,
+   "words": [
+    "SIDE",
+    "ON,",
+    "RACKET"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.48,
+   "t1": 15.4,
+   "words": [
+    "BACK",
+    "EARLY,",
+    "THEN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.4,
+   "t1": 15.95,
+   "words": [
+    "GUIDE",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 16.1,
+   "t1": 17.18,
+   "words": [
+    "SO,",
+    "A",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 17.18,
+   "t1": 18.62,
+   "words": [
+    "B?",
+    "IT",
+    "IS",
+    "B."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

@@ -1,0 +1,696 @@
+{
+ "id": "wall-exit-glass",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 19.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 202,
+ "source": "LTA Padel, how to play off the back glass in padel (play the ball after it rebounds off the glass, turn side on, racket back early, the ball is already heading back so it needs little pace); Tennis Warehouse, using the walls in padel (let the ball hit the back wall and rise rather than half volleying from the back court, which gives opponents an easy smash; hit hard enough to clear the net but not so hard it sails over their back wall). Default rule: a ball that dies on the glass has to be played",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.5,
+     18.2
+    ],
+    [
+     1.6,
+     3.5,
+     18.2
+    ],
+    [
+     2.0,
+     3.5,
+     16.6
+    ],
+    [
+     8.6,
+     3.5,
+     16.6
+    ],
+    [
+     8.8,
+     3.4,
+     17.8
+    ],
+    [
+     12.6,
+     3.4,
+     17.6
+    ],
+    [
+     19,
+     3.4,
+     17.6
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     15.2
+    ],
+    [
+     19,
+     7.0,
+     15.2
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.5,
+     3.0
+    ],
+    [
+     3.0,
+     3.5,
+     3.0
+    ],
+    [
+     3.4,
+     4.2,
+     7.2
+    ],
+    [
+     8.8,
+     4.2,
+     7.2
+    ],
+    [
+     9.0,
+     3.5,
+     3.0
+    ],
+    [
+     19,
+     3.5,
+     3.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     3.4
+    ],
+    [
+     19,
+     6.8,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.5,
+   3.0,
+   1.0,
+   0
+  ],
+  [
+   0.3,
+   3.5,
+   3.0,
+   1.0,
+   2.2
+  ],
+  [
+   1.5,
+   3.5,
+   16.6,
+   0.2,
+   0
+  ],
+  [
+   2.0,
+   3.5,
+   16.6,
+   0.5,
+   0
+  ],
+  [
+   2.1,
+   3.5,
+   16.6,
+   0.5,
+   0.5
+  ],
+  [
+   3.3,
+   4.2,
+   8.2,
+   0.9,
+   0
+  ],
+  [
+   3.4,
+   4.2,
+   8.2,
+   0.9,
+   0
+  ],
+  [
+   3.5,
+   4.2,
+   8.2,
+   0.9,
+   0.4
+  ],
+  [
+   4.5,
+   6.0,
+   16.4,
+   0.1,
+   0
+  ],
+  [
+   5.0,
+   6.4,
+   19.3,
+   0.4,
+   0
+  ],
+  [
+   8.6,
+   6.4,
+   19.3,
+   0.4,
+   0
+  ],
+  [
+   8.8,
+   3.5,
+   3.0,
+   1.0,
+   0
+  ],
+  [
+   9.7,
+   3.5,
+   3.0,
+   1.0,
+   0
+  ],
+  [
+   9.8,
+   3.5,
+   3.0,
+   1.0,
+   2.4
+  ],
+  [
+   11.0,
+   3.5,
+   16.0,
+   0.2,
+   0
+  ],
+  [
+   11.8,
+   3.5,
+   19.9,
+   0.8,
+   0
+  ],
+  [
+   12.6,
+   3.4,
+   17.6,
+   0.9,
+   0
+  ],
+  [
+   12.7,
+   3.4,
+   17.6,
+   0.9,
+   0.4
+  ],
+  [
+   13.9,
+   5.0,
+   9.0,
+   0.9,
+   0
+  ],
+  [
+   14.8,
+   5.0,
+   1.8,
+   0.1,
+   0
+  ],
+  [
+   19,
+   5.0,
+   0.4,
+   0.6,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 2.0,
+   "t1": 8.8,
+   "text": "THE RUSH",
+   "color": "bad",
+   "w": 300
+  },
+  {
+   "t0": 8.8,
+   "t1": 15.2,
+   "text": "THE FIX",
+   "color": "good",
+   "w": 300
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.3,
+   "t1": 1.5,
+   "t2": 8.6,
+   "pts": [
+    [
+     3.5,
+     3.0
+    ],
+    [
+     3.5,
+     10
+    ],
+    [
+     3.5,
+     16.6
+    ]
+   ],
+   "color": "warn",
+   "solid": true
+  },
+  {
+   "t0": 2.1,
+   "t1": 3.3,
+   "t2": 8.6,
+   "pts": [
+    [
+     3.5,
+     16.6
+    ],
+    [
+     3.9,
+     12.5
+    ],
+    [
+     4.2,
+     8.2
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 3.5,
+   "t1": 4.5,
+   "t2": 8.6,
+   "pts": [
+    [
+     4.2,
+     8.2
+    ],
+    [
+     5.2,
+     12.5
+    ],
+    [
+     6.0,
+     16.4
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 9.8,
+   "t1": 11.0,
+   "t2": 15.2,
+   "pts": [
+    [
+     3.5,
+     3.0
+    ],
+    [
+     3.5,
+     10
+    ],
+    [
+     3.5,
+     16.0
+    ]
+   ],
+   "color": "warn",
+   "solid": true
+  },
+  {
+   "t0": 11.0,
+   "t1": 11.8,
+   "t2": 15.2,
+   "pts": [
+    [
+     3.5,
+     16.0
+    ],
+    [
+     3.5,
+     19.9
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 12.7,
+   "t1": 14.8,
+   "t2": 15.2,
+   "pts": [
+    [
+     3.4,
+     17.6
+    ],
+    [
+     4.4,
+     10
+    ],
+    [
+     5.0,
+     1.8
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1.6,
+   "t1": 8.6,
+   "pts": [
+    [
+     2.0,
+     15.2
+    ],
+    [
+     5.0,
+     15.2
+    ],
+    [
+     5.0,
+     17.2
+    ],
+    [
+     2.0,
+     17.2
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 9.6,
+   "t1": 15.2,
+   "pts": [
+    [
+     1.5,
+     18.8
+    ],
+    [
+     5.5,
+     18.8
+    ],
+    [
+     5.5,
+     19.9
+    ],
+    [
+     1.5,
+     19.9
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 4.8,
+   "t1": 8.6,
+   "at": [
+    5.0,
+    13.6
+   ],
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 13.0,
+   "t1": 15.2,
+   "at": [
+    4.0,
+    13.6
+   ],
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.4,
+   "t1": 8.6,
+   "at": [
+    5,
+    10.6
+   ],
+   "text": "#1 YOU HIT IT EARLY",
+   "color": "bad",
+   "w": 520
+  },
+  {
+   "t0": 5.4,
+   "t1": 8.6,
+   "at": [
+    5,
+    12.2
+   ],
+   "text": "#2 EASY SMASH FOR THEM",
+   "color": "bad",
+   "w": 600
+  },
+  {
+   "t0": 9.2,
+   "t1": 15.2,
+   "at": [
+    5,
+    8.6
+   ],
+   "text": "#1 LET IT HIT THE GLASS",
+   "color": "good",
+   "w": 560
+  },
+  {
+   "t0": 10.4,
+   "t1": 15.2,
+   "at": [
+    5,
+    10.2
+   ],
+   "text": "#2 SIDE ON, RACKET BACK",
+   "color": "good",
+   "w": 580
+  },
+  {
+   "t0": 12.6,
+   "t1": 15.2,
+   "at": [
+    5,
+    11.8
+   ],
+   "text": "#3 LITTLE PACE, CLEAR THE NET",
+   "color": "good",
+   "w": 700
+  }
+ ],
+ "flashes": [
+  8.7
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.2,
+   "parts": [
+    [
+     "STOP HITTING IT",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 104
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.2,
+   "parts": [
+    [
+     "BEFORE THE ",
+     "#fff"
+    ],
+    [
+     "GLASS",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 120
+  }
+ ],
+ "end": {
+  "t0": 15.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "LET IT COME",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "OFF THE GLASS.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "UNLESS IT DIES ON THE GLASS",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1120,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "SEND IT TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   0.4,
+   "thud"
+  ],
+  [
+   1.5,
+   "thud"
+  ],
+  [
+   2.1,
+   "thud"
+  ],
+  [
+   3.5,
+   "thud"
+  ],
+  [
+   4.5,
+   "thud"
+  ],
+  [
+   8.7,
+   "whoosh"
+  ],
+  [
+   9.8,
+   "thud"
+  ],
+  [
+   11.8,
+   "thud"
+  ],
+  [
+   12.7,
+   "thud"
+  ],
+  [
+   13.6,
+   "ding"
+  ],
+  [
+   15.4,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stop hitting it before the glass."
+  ],
+  [
+   2.6,
+   "You rush it, and it sits up short."
+  ],
+  [
+   5.6,
+   "That is an easy smash for them."
+  ],
+  [
+   9.1,
+   "Let it hit the glass. Turn side on, racket back early."
+  ],
+  [
+   13.0,
+   "Little pace. Just clear the net."
+  ],
+  [
+   15.6,
+   "Let it come off the glass."
+  ]
+ ]
+}

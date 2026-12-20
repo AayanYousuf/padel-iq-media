@@ -1,0 +1,642 @@
+{
+ "id": "stay-level-gap",
+ "engine": "engine.html",
+ "format": "explainer",
+ "duration": 15.8,
+ "fps": 30,
+ "music": "bright",
+ "seed": 201,
+ "source": "The Padel School, moving as a pair (move together towards the net after the return; if one partner stays back a large diagonal gap opens in the middle); padel-rules.pages.dev, padel doubles positioning (go up or back together, side by side; a split with one up and one back leaves a diagonal gap); LTA Padel, padel match tactics (if your partner goes back you go back, staying at the net leaves a gap the other pair can hit through). Default rule: a short ball or a pinned opponent changes what is safe",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.5,
+      11.8
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      15.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      3.5
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      3.5
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.4,
+    3.6,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "parts": [
+    [
+     "ONE UP,",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 130
+  },
+  {
+   "t0": 0.25,
+   "t1": 3.0,
+   "parts": [
+    [
+     "ONE BACK?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 760,
+   "size": 140
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 3.2,
+   "t1": 9.0,
+   "tag": {
+    "text": "THE GAP",
+    "color": "#ff4d4d",
+    "w": 300
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       11.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       15.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       3.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.4,
+     3.6,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.4,
+     3.6,
+     1.0,
+     0.8
+    ],
+    [
+     1.3,
+     5.2,
+     13.4,
+     0.8,
+     0
+    ],
+    [
+     2.2,
+     5.4,
+     19.0,
+     0.3,
+     0
+    ],
+    [
+     5.8,
+     5.4,
+     19.0,
+     0.3,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.5,
+     "t1": 5.8,
+     "pts": [
+      [
+       4.2,
+       12.2
+      ],
+      [
+       5.9,
+       12.2
+      ],
+      [
+       6.3,
+       14.8
+      ],
+      [
+       4.7,
+       14.8
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.7,
+     "t1": 5.8,
+     "at": [
+      5.2,
+      13.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "GAP",
+     "color": "#ff4d4d",
+     "w": 200,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": "n2",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 1.8,
+    "text": "BALL GETS THROUGH",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 84
+   }
+  },
+  {
+   "t0": 9.0,
+   "t1": 13.0,
+   "tag": {
+    "text": "LEVEL",
+    "color": "#7dff9a",
+    "w": 280
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.5,
+       11.8
+      ],
+      [
+       1.0,
+       3.5,
+       11.8
+      ],
+      [
+       1.4,
+       3.2,
+       11.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       11.8
+      ],
+      [
+       1.0,
+       6.8,
+       11.8
+      ],
+      [
+       1.4,
+       5.7,
+       11.8
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       3.5
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.5
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.4,
+     3.6,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.4,
+     3.6,
+     1.0,
+     0.8
+    ],
+    [
+     1.3,
+     5.2,
+     11.6,
+     0.9,
+     0
+    ],
+    [
+     1.4,
+     5.2,
+     11.6,
+     0.9,
+     0.4
+    ],
+    [
+     2.4,
+     5.0,
+     2.0,
+     0.1,
+     0
+    ],
+    [
+     4.0,
+     5.0,
+     0.6,
+     0.5,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.4,
+     "t1": 4.0,
+     "pts": [
+      [
+       2.5,
+       11.2
+      ],
+      [
+       7.5,
+       11.2
+      ],
+      [
+       7.5,
+       12.4
+      ],
+      [
+       2.5,
+       12.4
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.8,
+     "t1": 4.0,
+     "at": [
+      5.0,
+      13.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "LEVEL",
+     "color": "#7dff9a",
+     "w": 220,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.8,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 1.6,
+    "text": "NO GAP",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 110
+   }
+  }
+ ],
+ "end": {
+  "t0": 13.2,
+  "lines": [
+   {
+    "parts": [
+     [
+      "STAY LEVEL.",
+      "#fff"
+     ]
+    ],
+    "y": 880,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "NO DIAGONAL GAP.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 86
+   },
+   {
+    "parts": [
+     [
+      "SEND IT TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1170,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   3.5,
+   "thud"
+  ],
+  [
+   4.5,
+   "whoosh"
+  ],
+  [
+   5.0,
+   "thud"
+  ],
+  [
+   9.3,
+   "thud"
+  ],
+  [
+   10.4,
+   "thud"
+  ],
+  [
+   11.4,
+   "ding"
+  ],
+  [
+   13.2,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "One up, one back. What happens?"
+  ],
+  [
+   3.3,
+   "A big diagonal gap opens in the middle."
+  ],
+  [
+   6.6,
+   "Every ball through it beats you both."
+  ],
+  [
+   9.1,
+   "Stay level with your partner."
+  ],
+  [
+   12.3,
+   "Up together. Back together."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.24,
+   "words": [
+    "ONE",
+    "UP,",
+    "ONE"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 1.24,
+   "t1": 2.84,
+   "words": [
+    "BACK.",
+    "WHAT",
+    "HAPPENS?"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 3.3,
+   "t1": 3.99,
+   "words": [
+    "A",
+    "BIG",
+    "DIAGONAL"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 3.99,
+   "t1": 4.61,
+   "words": [
+    "GAP",
+    "OPENS",
+    "IN"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 4.61,
+   "t1": 5.15,
+   "words": [
+    "THE",
+    "MIDDLE."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 6.6,
+   "t1": 7.4,
+   "words": [
+    "EVERY",
+    "BALL",
+    "THROUGH"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 7.4,
+   "t1": 8.23,
+   "words": [
+    "IT",
+    "BEATS",
+    "YOU",
+    "BOTH."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 9.1,
+   "t1": 9.8,
+   "words": [
+    "STAY",
+    "LEVEL",
+    "WITH"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 9.8,
+   "t1": 10.4,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 12.3,
+   "t1": 14.27,
+   "words": [
+    "UP",
+    "TOGETHER.",
+    "BACK",
+    "TOGETHER."
+   ],
+   "size": 64,
+   "y": 1290
+  }
+ ]
+}
