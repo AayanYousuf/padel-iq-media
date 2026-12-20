@@ -727,6 +727,61 @@
    "hook": "Priya misses. What does Tom say?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-20",
+   "id": "stay-level-gap",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "partner positioning: stay level, one up and one back leaves a diagonal gap",
+   "slot": "08:00",
+   "source": "The Padel School, moving as a pair; padel-rules.pages.dev, padel doubles positioning; LTA Padel, padel match tactics",
+   "hook": "One up, one back? What happens?",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-20",
+   "id": "wall-exit-glass",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "back glass: let the ball come off the glass, side on, little pace; the rushed early hit gives an easy smash",
+   "slot": "10:30",
+   "source": "LTA Padel, how to play off the back glass in padel; Tennis Warehouse, using the walls in padel",
+   "hook": "Stop hitting it before the glass",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-20",
+   "id": "change-ends-odd",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: change ends after the 1st game, the 3rd and every odd game",
+   "slot": "13:00",
+   "source": "FIP Rules of Padel, rule 5.1; padel-rules.pages.dev, changes of sides; padel1969.com, change of sides",
+   "hook": "One game all. Do they change ends?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-20",
+   "id": "rob-six-points",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "rule: change ends every 6 points in a tie-break (ROB REPORT #12)",
+   "slot": "16:00",
+   "source": "FIP Rules of Padel, rule 5.2; padel-rules.pages.dev, changes of sides; padel1969.com, change of sides",
+   "hook": "Rob has played six points of the tie-break",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-20",
+   "id": "glass-pace-quiz",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "back glass: little pace, just clear the net",
+   "slot": "19:00",
+   "source": "LTA Padel, how to play off the back glass in padel; Tennis Warehouse, using the walls in padel",
+   "hook": "Off your glass: how hard?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }

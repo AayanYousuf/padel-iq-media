@@ -2,6 +2,17 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-20 (weekly review, 13 to 20 December)
+Totals (Buffer, 13 Dec 00:00 to 20 Dec 05:30): Instagram 35 posts, 9,731 views, reach 8,480, 22 shares, 5 saves, 0 follows, average watch 6.0 s. TikTok 31 posts, 2,979 views, reach 1,819, 0 shares, average watch 4.5 s. Facebook 35 posts, reach 12,524, 0 shares, 7 clicks (no watch time reported).
+Best: `serve-tactics` post of 16 Dec 08:00 (3D explainer, "stop serving for aces"): Instagram 1,324 views, reach 1,054, 2 shares, 1 save, average watch 9.4 s. Most shares: `servers-partner-abc` (13 Dec 13:00, three option quiz) and `pick-one-player` (15 Dec 08:00, board) with 6 each; most saves: `servers-partner-abc` with 3. Longest watch: `cross-or-line` (13 Dec 08:00, board) 9.9 s.
+Worst with enough data: `rob-low-racket` (15 Dec 13:00, comic) 114 views, watch 3.0 s, and `touched-the-net` (13 Dec 10:30) 127 views, watch 4.0 s. Several 16:00 and 10:30 posts sit at 4 to 5 s.
+Slot: all four posts above 1,100 views were posted at 08:00 or 13:00 (13, 15, 16 Dec), but 17 to 19 Dec at 08:00 returned only 120 to 166 views, so the early lift is not reliable yet. Evening slots (16:00, 19:00) stayed at 115 to 145 views with watch 4.3 to 5.7 s on Instagram, below 08:00 and 13:00 (about 6.5 s). No slot change yet because format and slot are mixed.
+Format (Instagram median views, 13 to 19 Dec): board about 165, narrated story about 125, 3D explainer about 122, quiz about 124, comic about 120, meme about 128. Boards still lead on the first two days of the week but the daily boards of 17 to 19 Dec did not repeat that.
+Hooks to carry forward: a command about a tactics mistake with a partner angle (`stop sharing the ball between you`, `serve to the opponent, not for an ace`) and a three option quiz about where a partner stands.
+CHANGE (one this week): none. Last week's change (a board every day, rally at most once a week) is judged on 2026-12-27. Daily boards on 17 to 19 Dec have so far not matched 13 to 15 Dec.
+EXPERIMENT: a rules pair on the same theme, changing ends. 13:00 story (change after the 1st game, the 3rd and every odd game) and 16:00 ROB REPORT #12 (every 6 points in a tie-break), three hours apart. Compare watch time and sends with other rules posts over 2 to 4 weeks.
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 8, 6 and 2, none repeating yesterday's look in the same slot). A third ball (server team's third shot) video was dropped because no two sources supported a specific rule. Buffer showed no other scheduled posts, still limit 10 stated, not enforced. Facebook watch time and saves are not reported by Buffer.
+
 ## 2026-12-19
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 7, 5, 6, 4 and 8, none repeating yesterday's look in the same slot). ROB REPORT #11 posted (13:00, rule: 20 seconds between points). Topic families used: lobs against a net pair, split step footwork, timing rules, glass rules, partner talk timing. Story (Tom and Priya) at 19:00 with a question hook answered last. No new experiment today (this week's is the 2026-12-18 pair movement family). Not a Sunday, so no weekly review (due 2026-12-20). Buffer still shows a limit of 10 scheduled posts but has not enforced it.
 
