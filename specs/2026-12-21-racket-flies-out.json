@@ -1,0 +1,584 @@
+{
+ "id": "racket-flies-out",
+ "engine": "engine.html",
+ "format": "meme",
+ "duration": 15.4,
+ "fps": 30,
+ "music": "bright",
+ "seed": 216,
+ "source": "LTA Padel, Rules of Padel (the racket safety cord is non elastic, 35 cm at most, fixed to the handle and put around the wrist, its use is obligatory); FIP Rules of Padel, racket section item 9 (non elastic cord, maximum 35 cm, around the wrist, its use is obligatory); The Padel School, 4 padel rules you probably didn't know about (the racket wrist strap is part of the official equipment rules and should be worn during play)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      15.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      15.0
+     ]
+    ],
+    "skin": 3
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      5.0
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      5.0
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   }
+  ],
+  "ball": [
+   [
+    0,
+    4.0,
+    14.6,
+    1.1,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 560,
+   "size": 150,
+   "t0": 0,
+   "t1": 2.4
+  },
+  {
+   "parts": [
+    [
+     "YOUR RACKET",
+     "#fff"
+    ]
+   ],
+   "y": 740,
+   "size": 110,
+   "t0": 0.05,
+   "t1": 2.4
+  },
+  {
+   "parts": [
+    [
+     "FLIES ",
+     "#fff"
+    ],
+    [
+     "OUT",
+     "#d6f23a"
+    ]
+   ],
+   "y": 880,
+   "size": 120,
+   "t0": 0.1,
+   "t1": 2.4
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.5,
+   "t1": 6.6,
+   "tag": {
+    "text": "NO STRAP",
+    "color": "#ff4d4d",
+    "w": 320
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       5.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     14.6,
+     1.1,
+     0
+    ],
+    [
+     0.5,
+     4.0,
+     14.6,
+     1.1,
+     0.4
+    ],
+    [
+     1.4,
+     5.0,
+     5.0,
+     0.8,
+     0
+    ],
+    [
+     4.0,
+     5.0,
+     5.0,
+     0.2,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.6,
+     "t1": 4.0,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "NO STRAP",
+     "color": "#ff4d4d",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.6,
+     "t1": 4.0,
+     "at": [
+      8.2,
+      11.0
+     ],
+     "dz": 1.2,
+     "dy": 0,
+     "text": "RACKET GONE",
+     "color": "#ffb347",
+     "w": 400,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.4,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "YOU SWING ",
+       "#ff4d4d"
+      ],
+      [
+       "HARD",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.3,
+     "parts": [
+      [
+       "THE RACKET ",
+       "#ff4d4d"
+      ],
+      [
+       "FLIES OUT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 2.4,
+     "parts": [
+      [
+       "THERE WAS ",
+       "#ff4d4d"
+      ],
+      [
+       "NO STRAP",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 2.2,
+    "text": "GONE",
+    "color": "#ff4d4d",
+    "y": 1180,
+    "size": 150
+   }
+  },
+  {
+   "t0": 6.6,
+   "t1": 12.0,
+   "tag": {
+    "text": "COMPULSORY",
+    "color": "#7dff9a",
+    "w": 400
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       5.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     14.6,
+     1.1,
+     0
+    ],
+    [
+     0.5,
+     4.0,
+     14.6,
+     1.1,
+     0.4
+    ],
+    [
+     1.4,
+     5.0,
+     5.0,
+     0.8,
+     0
+    ],
+    [
+     4.0,
+     5.0,
+     5.0,
+     0.2,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.6,
+     "t1": 5.0,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "WRIST STRAP",
+     "color": "#7dff9a",
+     "w": 400,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 3.2,
+     "t1": 5.0,
+     "at": "n2",
+     "dz": 2.4,
+     "dy": -100,
+     "text": "35 CM AT MOST",
+     "color": "#7dff9a",
+     "w": 460,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.5,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "STRAP ON, ",
+       "#7dff9a"
+      ],
+      [
+       "EVERY MATCH",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.7,
+     "parts": [
+      [
+       "NON ELASTIC ",
+       "#7dff9a"
+      ],
+      [
+       "CORD",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.1,
+     "parts": [
+      [
+       "35 CM ",
+       "#7dff9a"
+      ],
+      [
+       "AT MOST",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.4,
+    "text": "COMPULSORY",
+    "color": "#7dff9a",
+    "y": 1180,
+    "size": 120
+   }
+  }
+ ],
+ "end": {
+  "t0": 12.0,
+  "lines": [
+   {
+    "parts": [
+     [
+      "RACKET STRAP?",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 90
+   },
+   {
+    "parts": [
+     [
+      "COMPULSORY.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1010,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "NON ELASTIC CORD, 35 CM AT MOST",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1150,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ONE WHO FORGETS IT",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 38
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   1.9,
+   "thud"
+  ],
+  [
+   3.0,
+   "thud"
+  ],
+  [
+   4.0,
+   "pop"
+  ],
+  [
+   6.6,
+   "whoosh"
+  ],
+  [
+   8.1,
+   "chime"
+  ],
+  [
+   9.6,
+   "pop"
+  ],
+  [
+   10.4,
+   "chime"
+  ],
+  [
+   12.0,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "POV: your racket flies out of your hand."
+  ],
+  [
+   2.7,
+   "You forgot the wrist strap."
+  ],
+  [
+   4.8,
+   "It is not optional."
+  ],
+  [
+   7.0,
+   "The cord must be non elastic, and 35 centimetres at most."
+  ],
+  [
+   10.6,
+   "Strap on, every match."
+  ],
+  [
+   12.3,
+   "Tag the one who forgets it."
+  ]
+ ]
+}

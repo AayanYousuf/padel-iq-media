@@ -1,0 +1,956 @@
+{
+ "id": "tom-priya-both-swing",
+ "engine": "engine.html",
+ "format": "story-narrated",
+ "duration": 17.8,
+ "fps": 30,
+ "music": "chill",
+ "seed": 218,
+ "source": "FIP Rules of Padel, rule 13 point o (if both players simultaneously or consecutively hit the ball, the point is lost; only one member of the team may play the ball); LTA Padel, Rules of Padel, rule 13 (teammates both hitting the ball loses the point); padel-rules.pages.dev, net play strategy (call it before you cross, and the partner covers the side you left); padeladdict.com, when to invade your partner's side (agree who takes the middle balls, keep talking)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.6,
+      12.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.4,
+      12.4
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      3.8
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      4.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.6,
+    4.0,
+    0.9,
+    0
+   ]
+  ]
+ },
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 4.4,
+   "title": "BOTH SWING",
+   "sub": "WHOSE POINT IS IT?",
+   "color": "#d6f23a"
+  },
+  {
+   "t0": 4.4,
+   "t1": 8.2,
+   "title": "TWO HITS",
+   "sub": "ONE BALL, TWO RACKETS",
+   "color": "#ff4d4d"
+  },
+  {
+   "t0": 8.2,
+   "t1": 14.0,
+   "title": "PRIYA'S RULE",
+   "sub": "CALL IT EARLY",
+   "color": "#7dff9a"
+  },
+  {
+   "t0": 14.0,
+   "t1": 17.8,
+   "title": "WHOSE POINT?",
+   "sub": "CALL IT, ONE SWINGS",
+   "color": "#d6f23a"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 4.2,
+   "parts": [
+    [
+     "BOTH ",
+     "#fff"
+    ],
+    [
+     "SWING.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 660,
+   "size": 120
+  },
+  {
+   "t0": 0.2,
+   "t1": 4.2,
+   "parts": [
+    [
+     "WHOSE POINT?",
+     "#fff"
+    ]
+   ],
+   "y": 800,
+   "size": 110
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.4,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.6,
+       12.2
+      ],
+      [
+       2.0,
+       4.5,
+       12.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.4,
+       12.4
+      ],
+      [
+       2.0,
+       5.5,
+       12.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       3.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     4.0,
+     0.9,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     4.0,
+     0.9,
+     0
+    ],
+    [
+     0.5,
+     6.6,
+     4.0,
+     0.9,
+     1.4
+    ],
+    [
+     2.4,
+     5.0,
+     12.0,
+     0.9,
+     0
+    ],
+    [
+     4.4,
+     5.0,
+     12.0,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 4.4,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 4.4,
+     "at": "n2",
+     "dz": 0,
+     "dy": 125,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 4.4,
+   "t1": 8.2,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.5,
+       12.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       5.5,
+       12.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       3.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     5.0,
+     12.0,
+     0.9,
+     0
+    ],
+    [
+     3.8,
+     5.0,
+     12.0,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.8,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 3.8,
+     "at": "n2",
+     "dz": 0,
+     "dy": 125,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.5,
+     "t1": 3.8,
+     "at": [
+      5.0,
+      10.7
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "BOTH HIT IT",
+     "color": "#ff4d4d",
+     "w": 400,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.3,
+     "t1": 3.8,
+     "pts": [
+      [
+       3.9,
+       11.2
+      ],
+      [
+       6.1,
+       11.2
+      ],
+      [
+       6.1,
+       12.8
+      ],
+      [
+       3.9,
+       12.8
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "marks": [
+    {
+     "t": 0.8,
+     "at": [
+      5.0,
+      12.0
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 2.8
+    }
+   ],
+   "stamp": {
+    "t": 1.2,
+    "text": "POINT LOST",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 120
+   }
+  },
+  {
+   "t0": 8.2,
+   "t1": 14.0,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.6,
+       12.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.4,
+       12.4
+      ],
+      [
+       1.4,
+       5.2,
+       12.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       3.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     4.0,
+     0.9,
+     0
+    ],
+    [
+     0.3,
+     6.6,
+     4.0,
+     0.9,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     4.0,
+     0.9,
+     1.4
+    ],
+    [
+     2.2,
+     5.2,
+     12.0,
+     0.9,
+     0
+    ],
+    [
+     2.3,
+     5.2,
+     12.0,
+     0.9,
+     1.0
+    ],
+    [
+     3.6,
+     3.8,
+     4.2,
+     0.3,
+     0
+    ],
+    [
+     5.8,
+     3.8,
+     4.2,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 5.8,
+     "at": "n2",
+     "dz": 0,
+     "dy": 125,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.4,
+     "t1": 3.0,
+     "at": "n2",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "MINE",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.2,
+     "t1": 3.6,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "LEAVES IT",
+     "color": "#d6f23a",
+     "w": 340,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.4,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 2.6,
+    "text": "ONE HIT",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 130
+   }
+  },
+  {
+   "t0": 14.0,
+   "t1": 17.8,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.6,
+       12.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       5.2,
+       12.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       3.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.8,
+     4.2,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.8,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 2.8,
+     "at": "n2",
+     "dz": 0,
+     "dy": 125,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  }
+ ],
+ "end": {
+  "t0": 14.2,
+  "lines": [
+   {
+    "parts": [
+     [
+      "ONE BALL.",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "CALL IT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 950,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "ONE SWINGS. THE PARTNER LETS IT GO",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1075,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 50
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   0.6,
+   "thud"
+  ],
+  [
+   2.4,
+   "thud"
+  ],
+  [
+   5.2,
+   "thud"
+  ],
+  [
+   5.6,
+   "pop"
+  ],
+  [
+   6.2,
+   "thud"
+  ],
+  [
+   8.2,
+   "whoosh"
+  ],
+  [
+   8.8,
+   "thud"
+  ],
+  [
+   9.5,
+   "pop"
+  ],
+  [
+   10.6,
+   "thud"
+  ],
+  [
+   10.9,
+   "ding"
+  ],
+  [
+   14.2,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "A ball floats down the middle. Both swing. Whose point?"
+  ],
+  [
+   4.6,
+   "Neither. Both hit it, so the pair loses the point."
+  ],
+  [
+   8.4,
+   "Priya's rule. Call it early. Mine. Then your partner lets it go."
+  ],
+  [
+   14.2,
+   "One ball. Call it, and only one swings."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.52,
+   "words": [
+    "A",
+    "BALL",
+    "FLOATS",
+    "DOWN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.52,
+   "t1": 2.39,
+   "words": [
+    "THE",
+    "MIDDLE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.39,
+   "t1": 3.26,
+   "words": [
+    "BOTH",
+    "SWING."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.26,
+   "t1": 4.2,
+   "words": [
+    "WHOSE",
+    "POINT?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.6,
+   "t1": 5.98,
+   "words": [
+    "NEITHER.",
+    "BOTH",
+    "HIT",
+    "IT,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.98,
+   "t1": 7.1,
+   "words": [
+    "SO",
+    "THE",
+    "PAIR",
+    "LOSES"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.1,
+   "t1": 7.79,
+   "words": [
+    "THE",
+    "POINT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.53,
+   "words": [
+    "PRIYA'S",
+    "RULE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.53,
+   "t1": 10.75,
+   "words": [
+    "CALL",
+    "IT",
+    "EARLY."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.75,
+   "t1": 12.69,
+   "words": [
+    "MINE.",
+    "THEN",
+    "YOUR",
+    "PARTNER"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.69,
+   "t1": 13.66,
+   "words": [
+    "LETS",
+    "IT",
+    "GO."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.2,
+   "t1": 14.92,
+   "words": [
+    "ONE",
+    "BALL."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.92,
+   "t1": 15.57,
+   "words": [
+    "CALL",
+    "IT,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.57,
+   "t1": 17.09,
+   "words": [
+    "AND",
+    "ONLY",
+    "ONE",
+    "SWINGS."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

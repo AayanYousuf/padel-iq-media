@@ -1,0 +1,1068 @@
+{
+ "id": "wet-court-hit-harder",
+ "engine": "engine.html",
+ "format": "myth",
+ "duration": 17.6,
+ "fps": 30,
+ "music": "chill",
+ "seed": 213,
+ "source": "PadelPoint, strategies for playing padel on wet courts (the game slows, the ball is heavier and loses bounce, play less risky shots and attack the net more often, focus on precision); The Padel School, padel tactics for outside (on wet ground balls get heavier, bounce lower and play slows, wet glass makes the ball slide down); LTA Padel, top five tips for playing padel in winter (slippery glass makes the ball bounce unpredictably, so use shots that avoid the glass and move forward to the net more often)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      17.2
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      16.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      6.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      6.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.8,
+    6.0,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.2,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     6.0,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     6.0,
+     1.0,
+     3.0
+    ],
+    [
+     1.8,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     3.0,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40,
+     "t1": 3.2
+    },
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "at": [
+      5.0,
+      12.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "WET COURT",
+     "color": "#7fd4ff",
+     "w": 420,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 3.2,
+     "pts": [
+      [
+       0.3,
+       10.4
+      ],
+      [
+       9.7,
+       10.4
+      ],
+      [
+       9.7,
+       19.7
+      ],
+      [
+       0.3,
+       19.7
+      ]
+     ],
+     "color": "#7fd4ff"
+    }
+   ]
+  },
+  {
+   "t0": 3.2,
+   "t1": 6.2,
+   "accent": "#ff4d4d",
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 240
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     0.4,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     0.5,
+     3.2,
+     17.2,
+     1.3,
+     2.4
+    ],
+    [
+     1.7,
+     3.8,
+     6.4,
+     0.1,
+     0
+    ],
+    [
+     2.0,
+     3.8,
+     5.6,
+     0.2,
+     0.2
+    ],
+    [
+     2.9,
+     3.8,
+     4.4,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40,
+     "t1": 2.9
+    },
+    {
+     "t0": 0.2,
+     "t1": 2.0,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "HIT HARDER",
+     "color": "#ff4d4d",
+     "w": 380,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.7,
+     "t1": 2.9,
+     "at": [
+      5.4,
+      7.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "HEAVY BALL",
+     "color": "#ffb347",
+     "w": 380,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.8,
+     "at": [
+      3.8,
+      6.4
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 2.9,
+     "pts": [
+      [
+       0.3,
+       10.4
+      ],
+      [
+       9.7,
+       10.4
+      ],
+      [
+       9.7,
+       19.7
+      ],
+      [
+       0.3,
+       19.7
+      ]
+     ],
+     "color": "#7fd4ff"
+    }
+   ]
+  },
+  {
+   "t0": 6.2,
+   "t1": 10.6,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 240
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     6.0,
+     0.6,
+     0
+    ],
+    [
+     0.5,
+     6.8,
+     6.0,
+     0.6,
+     0
+    ],
+    [
+     0.6,
+     6.8,
+     6.0,
+     0.6,
+     0.5
+    ],
+    [
+     1.6,
+     4.4,
+     13.0,
+     0.1,
+     0.1
+    ],
+    [
+     2.2,
+     4.2,
+     14.4,
+     0.1,
+     0.1
+    ],
+    [
+     4.2,
+     4.2,
+     14.4,
+     0.1,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 4.2,
+     "at": [
+      5.0,
+      12.8
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "SLOWER",
+     "color": "#7dff9a",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.4,
+     "t1": 4.2,
+     "at": [
+      5.0,
+      15.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "LOWER BOUNCE",
+     "color": "#7dff9a",
+     "w": 460,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.2,
+     "at": [
+      6.2,
+      18.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "SLIPPERY GLASS",
+     "color": "#ffb347",
+     "w": 500,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 4.2,
+     "pts": [
+      [
+       0.3,
+       10.4
+      ],
+      [
+       9.7,
+       10.4
+      ],
+      [
+       9.7,
+       19.7
+      ],
+      [
+       0.3,
+       19.7
+      ]
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.2,
+     "pts": [
+      [
+       9.0,
+       11.0
+      ],
+      [
+       9.8,
+       11.0
+      ],
+      [
+       9.8,
+       19.7
+      ],
+      [
+       9.0,
+       19.7
+      ]
+     ],
+     "color": "#ffb347"
+    }
+   ],
+   "stamp": {
+    "t": 1.0,
+    "text": "SLOWER, LOWER",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 100
+   }
+  },
+  {
+   "t0": 10.6,
+   "t1": 14.4,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "DO THIS",
+    "color": "#7dff9a",
+    "w": 290
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ],
+      [
+       1.4,
+       3.2,
+       12.4
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ],
+      [
+       1.4,
+       6.8,
+       12.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       6.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     6.0,
+     1.0,
+     0
+    ],
+    [
+     2.4,
+     6.8,
+     6.0,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.2,
+     "t1": 3.8,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "TAKE THE NET",
+     "color": "#7dff9a",
+     "w": 420,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "zones": [
+    {
+     "t0": 1.4,
+     "t1": 3.8,
+     "pts": [
+      [
+       0.3,
+       10.6
+      ],
+      [
+       9.7,
+       10.6
+      ],
+      [
+       9.7,
+       13.6
+      ],
+      [
+       0.3,
+       13.6
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 2.2,
+    "text": "NET MORE",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 130
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "parts": [
+    [
+     "WET ",
+     "#fff"
+    ],
+    [
+     "COURT?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 600,
+   "size": 110
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.0,
+   "parts": [
+    [
+     "HIT HARDER?",
+     "#fff"
+    ]
+   ],
+   "y": 735,
+   "size": 120
+  },
+  {
+   "t0": 3.3,
+   "t1": 6.0,
+   "parts": [
+    [
+     "\"POWER FIXES",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 100
+  },
+  {
+   "t0": 3.5,
+   "t1": 6.0,
+   "parts": [
+    [
+     "A WET COURT\"",
+     "#ffb347"
+    ]
+   ],
+   "y": 765,
+   "size": 100
+  }
+ ],
+ "end": {
+  "t0": 14.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "WET COURT?",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "PRECISION, ",
+      "#d6f23a"
+     ],
+     [
+      "NOT POWER",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1000,
+    "size": 84
+   },
+   {
+    "parts": [
+     [
+      "SLOWER, LOWER BALL. AVOID THE GLASS.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1120,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   1.9,
+   "thud"
+  ],
+  [
+   3.2,
+   "pop"
+  ],
+  [
+   3.7,
+   "thud"
+  ],
+  [
+   5.2,
+   "thud"
+  ],
+  [
+   6.2,
+   "chime"
+  ],
+  [
+   7.8,
+   "thud"
+  ],
+  [
+   9.2,
+   "tick"
+  ],
+  [
+   10.6,
+   "whoosh"
+  ],
+  [
+   12.8,
+   "ding"
+  ],
+  [
+   14.4,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "The court is wet. Hit harder?"
+  ],
+  [
+   3.35,
+   "Myth. Power is not the answer."
+  ],
+  [
+   6.4,
+   "Fact. The ball is slower and lower, and the glass is slippery."
+  ],
+  [
+   10.7,
+   "So play it safe, avoid the glass, and go to the net more."
+  ],
+  [
+   14.6,
+   "Wet court? Precision, not power."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.42,
+   "words": [
+    "THE",
+    "COURT",
+    "IS",
+    "WET."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.42,
+   "t1": 2.27,
+   "words": [
+    "HIT",
+    "HARDER?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.35,
+   "t1": 4.73,
+   "words": [
+    "MYTH.",
+    "POWER",
+    "IS",
+    "NOT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.73,
+   "t1": 5.61,
+   "words": [
+    "THE",
+    "ANSWER."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.4,
+   "t1": 7.42,
+   "words": [
+    "FACT.",
+    "THE",
+    "BALL",
+    "IS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.42,
+   "t1": 8.45,
+   "words": [
+    "SLOWER",
+    "AND",
+    "LOWER,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.45,
+   "t1": 9.25,
+   "words": [
+    "AND",
+    "THE",
+    "GLASS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.25,
+   "t1": 9.99,
+   "words": [
+    "IS",
+    "SLIPPERY."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.7,
+   "t1": 11.53,
+   "words": [
+    "SO",
+    "PLAY",
+    "IT",
+    "SAFE,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.53,
+   "t1": 12.35,
+   "words": [
+    "AVOID",
+    "THE",
+    "GLASS,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.35,
+   "t1": 13.03,
+   "words": [
+    "AND",
+    "GO",
+    "TO",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.03,
+   "t1": 13.52,
+   "words": [
+    "NET",
+    "MORE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.6,
+   "t1": 15.45,
+   "words": [
+    "WET",
+    "COURT?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.45,
+   "t1": 17.16,
+   "words": [
+    "PRECISION,",
+    "NOT",
+    "POWER."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

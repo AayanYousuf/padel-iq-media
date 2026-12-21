@@ -1,0 +1,921 @@
+{
+ "id": "very-deep-lob-abc",
+ "engine": "engine.html",
+ "format": "quiz",
+ "duration": 18.2,
+ "fps": 30,
+ "music": "driven",
+ "seed": 217,
+ "source": "The Padel School, how to deal with lobs (a deep lob should be allowed to bounce and played after the back glass, a central lob gets a bandeja or vibora, a short lob an attacking shot); LTA padel on ClubSpark (Ely Padel Club), how to deal with lobs in padel (deep lob: let it bounce and play it after the back glass, central lob: bandeja, short lob: vibora, topspin smash or flat smash); padel-rules.pages.dev, dealing with lobs in padel (smash when the lob is short, around or inside the service line; bandeja when it is past the service line and dropping; let it bounce when it is very deep)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.4,
+      11.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.2,
+      11.4
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      6.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      7.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    5.2,
+    19.5,
+    0.2,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.2,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.4,
+       11.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       11.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.4,
+     6.4,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     3.4,
+     6.4,
+     1.0,
+     0
+    ],
+    [
+     0.5,
+     3.4,
+     6.4,
+     1.0,
+     4.2
+    ],
+    [
+     2.4,
+     5.2,
+     18.6,
+     0.3,
+     0
+    ],
+    [
+     3.0,
+     5.2,
+     19.7,
+     0.6,
+     0.3
+    ],
+    [
+     4.4,
+     5.2,
+     19.5,
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "t0": 4.2,
+   "t1": 7.9,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.4,
+       11.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       11.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     5.2,
+     19.5,
+     0.2,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.6,
+     "at": [
+      2.6,
+      5.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "A: SMASH",
+     "color": "#7fd4ff",
+     "w": 470,
+     "h": 110,
+     "size": 62
+    },
+    {
+     "t0": 0.9,
+     "t1": 3.6,
+     "at": [
+      7.2,
+      9.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "B: BANDEJA",
+     "color": "#ffb347",
+     "w": 520,
+     "h": 110,
+     "size": 62
+    },
+    {
+     "t0": 1.7,
+     "t1": 3.6,
+     "at": [
+      5.0,
+      14.2
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "C: LET IT BOUNCE",
+     "color": "#7dff9a",
+     "w": 640,
+     "h": 110,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "t0": 7.9,
+   "t1": 14.4,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "ANSWER: C",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.4,
+       11.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       11.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     5.2,
+     19.5,
+     0.2,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.8,
+     "t1": 6.4,
+     "pts": [
+      [
+       0.5,
+       18.0
+      ],
+      [
+       9.5,
+       18.0
+      ],
+      [
+       9.5,
+       19.8
+      ],
+      [
+       0.5,
+       19.8
+      ]
+     ],
+     "color": "#7dff9a"
+    },
+    {
+     "t0": 3.0,
+     "t1": 6.4,
+     "pts": [
+      [
+       0.5,
+       15.0
+      ],
+      [
+       9.5,
+       15.0
+      ],
+      [
+       9.5,
+       18.0
+      ],
+      [
+       0.5,
+       18.0
+      ]
+     ],
+     "color": "#7fd4ff"
+    },
+    {
+     "t0": 4.8,
+     "t1": 6.4,
+     "pts": [
+      [
+       0.5,
+       10.8
+      ],
+      [
+       9.5,
+       10.8
+      ],
+      [
+       9.5,
+       15.0
+      ],
+      [
+       0.5,
+       15.0
+      ]
+     ],
+     "color": "#ffb347"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.8,
+     "t1": 6.4,
+     "at": [
+      5.0,
+      18.9
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "VERY DEEP: LET IT BOUNCE",
+     "color": "#7dff9a",
+     "w": 700,
+     "h": 66,
+     "size": 38
+    },
+    {
+     "t0": 3.0,
+     "t1": 6.4,
+     "at": [
+      5.0,
+      16.5
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "CENTRAL: BANDEJA",
+     "color": "#7fd4ff",
+     "w": 520,
+     "h": 66,
+     "size": 38
+    },
+    {
+     "t0": 4.8,
+     "t1": 6.4,
+     "at": [
+      5.0,
+      13.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "SHORT: ATTACK",
+     "color": "#ffb347",
+     "w": 460,
+     "h": 66,
+     "size": 38
+    }
+   ]
+  },
+  {
+   "t0": 14.4,
+   "t1": 18.2,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "ANSWER: C",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.4,
+       11.2
+      ],
+      [
+       1.4,
+       5.0,
+       17.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       11.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     5.2,
+     19.5,
+     0.2,
+     0
+    ],
+    [
+     0.5,
+     5.2,
+     19.8,
+     0.4,
+     0
+    ],
+    [
+     1.2,
+     5.0,
+     18.2,
+     0.8,
+     0.3
+    ],
+    [
+     2.0,
+     5.0,
+     17.2,
+     1.0,
+     0
+    ]
+   ],
+   "marks": [
+    {
+     "t": 1.8,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 4.1,
+   "parts": [
+    [
+     "A VERY DEEP LOB",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 84
+  },
+  {
+   "t0": 0.2,
+   "t1": 4.1,
+   "parts": [
+    [
+     "WHAT NOW?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 775,
+   "size": 140
+  },
+  {
+   "t0": 5.5,
+   "t1": 6.2,
+   "parts": [
+    [
+     "3",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  },
+  {
+   "t0": 6.2,
+   "t1": 6.9,
+   "parts": [
+    [
+     "2",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  },
+  {
+   "t0": 6.9,
+   "t1": 7.8,
+   "parts": [
+    [
+     "1",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  }
+ ],
+ "end": {
+  "t0": 14.7,
+  "lines": [
+   {
+    "parts": [
+     [
+      "C. LET IT BOUNCE.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 840,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "VERY DEEP: LET IT BOUNCE",
+      "#d6f23a"
+     ]
+    ],
+    "y": 970,
+    "size": 48
+   },
+   {
+    "parts": [
+     [
+      "CENTRAL: BANDEJA. SHORT: ATTACK",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1050,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A, B OR C?",
+      "#fff"
+     ]
+    ],
+    "y": 1170,
+    "size": 56
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1270,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.6,
+   "thud"
+  ],
+  [
+   2.4,
+   "thud"
+  ],
+  [
+   4.4,
+   "tick"
+  ],
+  [
+   5.5,
+   "tick"
+  ],
+  [
+   6.2,
+   "tick"
+  ],
+  [
+   6.9,
+   "tick"
+  ],
+  [
+   8.7,
+   "chime"
+  ],
+  [
+   10.9,
+   "pop"
+  ],
+  [
+   12.7,
+   "pop"
+  ],
+  [
+   14.7,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "A very deep lob. Smash, bandeja, or let it bounce?"
+  ],
+  [
+   4.3,
+   "A smash, B bandeja, or C let it bounce?"
+  ],
+  [
+   8.0,
+   "It is C. Very deep, let it bounce. Central lob, bandeja. Short lob, attack."
+  ],
+  [
+   14.6,
+   "So, A, B or C? It is C."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.44,
+   "words": [
+    "A",
+    "VERY",
+    "DEEP",
+    "LOB."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.44,
+   "t1": 2.65,
+   "words": [
+    "SMASH,",
+    "BANDEJA,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.65,
+   "t1": 4.01,
+   "words": [
+    "OR",
+    "LET",
+    "IT",
+    "BOUNCE?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.3,
+   "t1": 4.91,
+   "words": [
+    "A",
+    "SMASH,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.91,
+   "t1": 5.66,
+   "words": [
+    "B",
+    "BANDEJA,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.66,
+   "t1": 6.27,
+   "words": [
+    "OR",
+    "C",
+    "LET"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.27,
+   "t1": 7.02,
+   "words": [
+    "IT",
+    "BOUNCE?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.0,
+   "t1": 8.6,
+   "words": [
+    "IT",
+    "IS",
+    "C."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.34,
+   "words": [
+    "VERY",
+    "DEEP,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.34,
+   "t1": 10.34,
+   "words": [
+    "LET",
+    "IT",
+    "BOUNCE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.34,
+   "t1": 12.21,
+   "words": [
+    "BANDEJA.",
+    "SHORT",
+    "LOB,",
+    "ATTACK."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.21,
+   "t1": 14.08,
+   "words": [
+    "BANDEJA.",
+    "SHORT",
+    "LOB,",
+    "ATTACK."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.6,
+   "t1": 15.52,
+   "words": [
+    "SO,",
+    "A,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.52,
+   "t1": 16.58,
+   "words": [
+    "B",
+    "OR",
+    "C?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 16.58,
+   "t1": 17.77,
+   "words": [
+    "IT",
+    "IS",
+    "C."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

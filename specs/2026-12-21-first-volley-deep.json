@@ -1,0 +1,625 @@
+{
+ "id": "first-volley-deep",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 16.6,
+ "fps": 30,
+ "music": "driven",
+ "seed": 211,
+ "source": "The Padel School, how to hit a great first volley (the first volley after the serve is a set up, do not try to finish the point with it, keep the racket up); LTA Padel, volley tips and techniques (push volleys deep to pressure the opponents and gain time, good depth is the key, racket ready above the net, short punch); padelbrowser.com, padel strategy for intermediate players (a softer, sliced setup volley that dies near the back glass, a flat hard volley comes back off the glass)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     4.7,
+     13.4
+    ],
+    [
+     16.6,
+     4.7,
+     13.4
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.6,
+     11.8
+    ],
+    [
+     16.6,
+     7.6,
+     11.8
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.4,
+     3.6
+    ],
+    [
+     8.4,
+     3.4,
+     3.6
+    ],
+    [
+     10.0,
+     3.2,
+     2.0
+    ],
+    [
+     16.6,
+     3.2,
+     2.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.6,
+     4.2
+    ],
+    [
+     8.4,
+     6.6,
+     4.2
+    ],
+    [
+     10.0,
+     6.8,
+     2.4
+    ],
+    [
+     16.6,
+     6.8,
+     2.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   6.6,
+   4.2,
+   0.9,
+   0
+  ],
+  [
+   1.9,
+   6.6,
+   4.2,
+   0.9,
+   0
+  ],
+  [
+   2.0,
+   6.6,
+   4.2,
+   0.9,
+   1.6
+  ],
+  [
+   3.2,
+   4.7,
+   13.4,
+   0.9,
+   0
+  ],
+  [
+   3.3,
+   4.7,
+   13.4,
+   0.9,
+   0.3
+  ],
+  [
+   3.9,
+   3.4,
+   4.0,
+   0.9,
+   0
+  ],
+  [
+   4.0,
+   3.4,
+   4.0,
+   0.9,
+   0.3
+  ],
+  [
+   4.9,
+   4.8,
+   13.8,
+   0.2,
+   0
+  ],
+  [
+   6.5,
+   4.8,
+   13.8,
+   0.2,
+   0
+  ],
+  [
+   6.7,
+   6.6,
+   4.2,
+   0.9,
+   0
+  ],
+  [
+   6.8,
+   6.6,
+   4.2,
+   0.9,
+   0
+  ],
+  [
+   6.9,
+   6.6,
+   4.2,
+   0.9,
+   1.6
+  ],
+  [
+   8.1,
+   4.7,
+   13.4,
+   0.9,
+   0
+  ],
+  [
+   8.3,
+   4.7,
+   13.4,
+   0.9,
+   0
+  ],
+  [
+   8.4,
+   4.7,
+   13.4,
+   0.9,
+   1.4
+  ],
+  [
+   9.9,
+   5.0,
+   1.8,
+   0.2,
+   0
+  ],
+  [
+   10.8,
+   5.0,
+   0.5,
+   0.4,
+   0.3
+  ],
+  [
+   11.6,
+   5.0,
+   0.5,
+   0.2,
+   0
+  ],
+  [
+   16.6,
+   5.0,
+   0.5,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 1.8,
+   "t1": 6.5,
+   "text": "FINISH IT?",
+   "color": "bad",
+   "w": 320
+  },
+  {
+   "t0": 6.9,
+   "t1": 11.9,
+   "text": "SET IT UP",
+   "color": "good",
+   "w": 320
+  }
+ ],
+ "paths": [
+  {
+   "t0": 2.0,
+   "t1": 3.2,
+   "t2": 6.5,
+   "pts": [
+    [
+     6.6,
+     4.2
+    ],
+    [
+     5.8,
+     9
+    ],
+    [
+     4.7,
+     13.4
+    ]
+   ],
+   "color": "sky"
+  },
+  {
+   "t0": 3.3,
+   "t1": 3.9,
+   "t2": 6.5,
+   "pts": [
+    [
+     4.7,
+     13.4
+    ],
+    [
+     4.1,
+     8.6
+    ],
+    [
+     3.4,
+     4.0
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 4.0,
+   "t1": 4.9,
+   "t2": 6.5,
+   "pts": [
+    [
+     3.4,
+     4.0
+    ],
+    [
+     4.2,
+     9.0
+    ],
+    [
+     4.8,
+     13.8
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 6.9,
+   "t1": 8.1,
+   "t2": 12.0,
+   "pts": [
+    [
+     6.6,
+     4.2
+    ],
+    [
+     5.8,
+     9
+    ],
+    [
+     4.7,
+     13.4
+    ]
+   ],
+   "color": "sky"
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.9,
+   "t2": 12.0,
+   "pts": [
+    [
+     4.7,
+     13.4
+    ],
+    [
+     4.9,
+     7.5
+    ],
+    [
+     5.0,
+     1.8
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 9.6,
+   "t1": 12.0,
+   "pts": [
+    [
+     1.0,
+     0.4
+    ],
+    [
+     9.0,
+     0.4
+    ],
+    [
+     9.0,
+     3.0
+    ],
+    [
+     1.0,
+     3.0
+    ]
+   ],
+   "color": "good",
+   "label": "DEEP"
+  }
+ ],
+ "cones": [
+  {
+   "t0": 8.4,
+   "t1": 12.0,
+   "from": [
+    4.7,
+    13.4
+   ],
+   "to": [
+    5.0,
+    2.0
+   ],
+   "spread": 24,
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 4.9,
+   "t1": 6.5,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 9.9,
+   "t1": 12.0,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 1.9,
+   "t1": 6.5,
+   "at": [
+    5,
+    6.3
+   ],
+   "text": "#1 TRYING TO FINISH",
+   "color": "bad"
+  },
+  {
+   "t0": 3.0,
+   "t1": 6.5,
+   "at": [
+    5,
+    7.8
+   ],
+   "text": "#2 FLAT AND FAST",
+   "color": "bad"
+  },
+  {
+   "t0": 4.3,
+   "t1": 6.5,
+   "at": [
+    5,
+    9.3
+   ],
+   "text": "#3 IT COMES BACK",
+   "color": "bad"
+  },
+  {
+   "t0": 7.0,
+   "t1": 12.0,
+   "at": [
+    5,
+    6.3
+   ],
+   "text": "#1 PUSH IT DEEP",
+   "color": "good"
+  },
+  {
+   "t0": 8.2,
+   "t1": 12.0,
+   "at": [
+    5,
+    7.8
+   ],
+   "text": "#2 A LITTLE SLOWER",
+   "color": "good"
+  },
+  {
+   "t0": 9.4,
+   "t1": 12.0,
+   "at": [
+    5,
+    9.3
+   ],
+   "text": "#3 RACKET UP",
+   "color": "good"
+  }
+ ],
+ "flashes": [
+  6.65
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.9,
+   "parts": [
+    [
+     "STOP FINISHING",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.2,
+   "t1": 1.9,
+   "parts": [
+    [
+     "THE FIRST ",
+     "#fff"
+    ],
+    [
+     "VOLLEY",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 130
+  }
+ ],
+ "end": {
+  "t0": 12.0,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SET IT UP.",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "DO NOT ",
+      "#fff"
+     ],
+     [
+      "FINISH IT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 960,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "DEEP, A LITTLE SLOWER, RACKET UP",
+      "#fff"
+     ]
+    ],
+    "y": 1090,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   2.0,
+   "whoosh"
+  ],
+  [
+   3.3,
+   "thud"
+  ],
+  [
+   3.9,
+   "thud"
+  ],
+  [
+   4.9,
+   "thud"
+  ],
+  [
+   6.65,
+   "whoosh"
+  ],
+  [
+   7.0,
+   "pop"
+  ],
+  [
+   8.2,
+   "pop"
+  ],
+  [
+   8.4,
+   "thud"
+  ],
+  [
+   9.4,
+   "chime"
+  ],
+  [
+   9.9,
+   "thud"
+  ],
+  [
+   12.0,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stop finishing the first volley."
+  ],
+  [
+   2.0,
+   "Flat and fast at them? It comes straight back."
+  ],
+  [
+   5.3,
+   "You rushed it."
+  ],
+  [
+   6.9,
+   "Push it deep, a little slower, and keep your racket up."
+  ],
+  [
+   9.8,
+   "Deep gives you time to move up."
+  ],
+  [
+   12.0,
+   "Set it up. Do not finish it. Send this to your partner."
+  ]
+ ]
+}
