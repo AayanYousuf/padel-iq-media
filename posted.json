@@ -782,6 +782,61 @@
    "hook": "Off your glass: how hard?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-21",
+   "id": "first-volley-deep",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "first volley after the serve: push it deep, a little slower, racket up, do not finish the point",
+   "slot": "08:00",
+   "source": "The Padel School, how to hit a great first volley; LTA Padel, volley tips and techniques; padelbrowser.com, padel strategy for intermediate players",
+   "hook": "Stop finishing the first volley",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-21",
+   "id": "racket-flies-out",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "rule: racket wrist strap is compulsory, non elastic cord, 35 cm at most",
+   "slot": "10:30",
+   "source": "LTA Padel, Rules of Padel; FIP Rules of Padel, racket section item 9; The Padel School, 4 padel rules you probably didn't know about",
+   "hook": "POV: your racket flies out of your hand",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-21",
+   "id": "wet-court-hit-harder",
+   "look": "3 myth versus fact (voiced, chill)",
+   "topic": "wet court: slower, lower ball and slippery glass, play safe and go to the net more (conditions family)",
+   "slot": "13:00",
+   "source": "PadelPoint, strategies for playing padel on wet courts; The Padel School, padel tactics for outside; LTA Padel, top five tips for playing padel in winter",
+   "hook": "The court is wet. Hit harder?",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-21",
+   "id": "very-deep-lob-abc",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "which overhead by lob depth: very deep let it bounce, central bandeja, short attack (three option quiz)",
+   "slot": "16:00",
+   "source": "The Padel School, how to deal with lobs; LTA ClubSpark Ely Padel Club, how to deal with lobs in padel; padel-rules.pages.dev, dealing with lobs in padel",
+   "hook": "A very deep lob. Smash, bandeja, or let it bounce?",
+   "format": "quiz",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-21",
+   "id": "tom-priya-both-swing",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: both partners hitting the ball loses the point; call it early",
+   "slot": "19:00",
+   "source": "FIP Rules of Padel rule 13 o; LTA Padel, Rules of Padel rule 13; padel-rules.pages.dev, net play strategy; padeladdict.com, when to invade your partner's side",
+   "hook": "A ball floats down the middle. Both swing. Whose point?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }

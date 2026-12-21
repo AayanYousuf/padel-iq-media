@@ -2,6 +2,9 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-21
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 7, 5, 3, 2 and 8, none repeating yesterday's look in the same slot). Topics: first volley (board), racket wrist strap rule (meme), wet court myth (conditions family, follows the 2026-12-17 cold, sun and wind videos), very deep lob three option quiz (A, B or C, answered by depth), Tom and Priya both swing (double hit rule plus calling the ball). First draft topics (lob over a net pair, split step, partner talk after a miss) were dropped after the repo showed they were already posted on 2026-12-19, and the local clone had been stale until a pull. No comic today. Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it. Last week's change (a board every day) is judged on 2026-12-27.
+
 ## 2026-12-20 (weekly review, 13 to 20 December)
 Totals (Buffer, 13 Dec 00:00 to 20 Dec 05:30): Instagram 35 posts, 9,731 views, reach 8,480, 22 shares, 5 saves, 0 follows, average watch 6.0 s. TikTok 31 posts, 2,979 views, reach 1,819, 0 shares, average watch 4.5 s. Facebook 35 posts, reach 12,524, 0 shares, 7 clicks (no watch time reported).
 Best: `serve-to-reach-net` (16 Dec 08:00 (3D explainer, "stop serving for aces"): Instagram 1,324 views, reach 1,054, 2 shares, 1 save, average watch 9.4 s. Most shares: `servers-partner-abc` (13 Dec 13:00, three option quiz) and `pick-one-player` (15 Dec 08:00, board) with 6 each; most saves: `servers-partner-abc` with 3. Longest watch: `cross-or-line` (13 Dec 08:00, board) 9.9 s.
