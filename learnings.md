@@ -2,6 +2,10 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-22
+EXPERIMENT: new topic family, return of serve in three angles (cross court default at 10:30, ROB REPORT #13 do not crush it at 13:00, lob or low quiz at 19:00), plus a partner targeting explainer at 08:00 and a pace story at 16:00. Compare watch time and sends with other tactics topics over 2 to 4 weeks.
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 6, 8 and 2, none repeating yesterday's look in the same slot). Instagram reads `#13` in `ROB REPORT #13` as a hashtag (a sixth), so the Instagram caption says `ROB REPORT 13`; the on-screen sticker still reads #13. Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it.
+
 ## 2026-12-21
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 7, 5, 3, 2 and 8, none repeating yesterday's look in the same slot). Topics: first volley (board), racket wrist strap rule (meme), wet court myth (conditions family, follows the 2026-12-17 cold, sun and wind videos), very deep lob three option quiz (A, B or C, answered by depth), Tom and Priya both swing (double hit rule plus calling the ball). First draft topics (lob over a net pair, split step, partner talk after a miss) were dropped after the repo showed they were already posted on 2026-12-19, and the local clone had been stale until a pull. No comic today. Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it. Last week's change (a board every day) is judged on 2026-12-27.
 

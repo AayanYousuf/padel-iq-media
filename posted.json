@@ -837,6 +837,61 @@
    "hook": "A ball floats down the middle. Both swing. Whose point?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-22",
+   "id": "mix-your-target",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "targeting: most balls at the weaker player, mix the rest so the pair cannot adjust",
+   "slot": "08:00",
+   "source": "PadelPoint, attacking the weaker player; padelbrowser.com, how to beat a stronger pair",
+   "hook": "Stop aiming every ball at the weaker player",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-22",
+   "id": "cross-court-return",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "return of serve: cross court, low, away from the server's net partner; down the line only if he leans middle",
+   "slot": "10:30",
+   "source": "padel-rules.pages.dev, return of serve tactics; padelbrowser.com, how to return serve in padel",
+   "hook": "Return down the line? The net player is waiting.",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-22",
+   "id": "rob-crush-return",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "return of serve: do not crush every return; block low, place, advance (ROB REPORT #13)",
+   "slot": "13:00",
+   "source": "padelbrowser.com, how to return serve in padel; The Padel School, how to return serve",
+   "hook": "Rob has a plan for every return. Crush it.",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-22",
+   "id": "tom-priya-slow-it-down",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "pace: do not answer a hard ball with more pace; slow it down with a high lob",
+   "slot": "16:00",
+   "source": "The Padel School, learn to play slow balls; LTA Ely Padel Club, change the speed; HEAD, padel tactics",
+   "hook": "They hit hard. Tom hits harder. Smart?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-22",
+   "id": "return-lob-or-low",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "return of serve: both opponents at the net, lob it deep; server slow to come in, go low",
+   "slot": "19:00",
+   "source": "padel-rules.pages.dev, return of serve tactics; padelbrowser.com, how to return serve in padel",
+   "hook": "Both opponents are at the net. Low drive, or lob?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }
