@@ -1,0 +1,583 @@
+{
+ "id": "cross-court-return",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 16.2,
+ "fps": 30,
+ "music": "driven",
+ "seed": 2202,
+ "source": "padel-rules.pages.dev, return of serve tactics (default cross court because the server's partner at the net covers the line; down the line low only occasionally, when the net player leans to the middle); padelbrowser.com, how to return serve in padel (opposite back corner, low over the net; avoid down the line, keep the ball away from the server's partner at the net)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     18.6
+    ],
+    [
+     16.2,
+     3.0,
+     18.6
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.4,
+     11.8
+    ],
+    [
+     16.2,
+     7.4,
+     11.8
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.2,
+     0.9
+    ],
+    [
+     16.2,
+     7.2,
+     0.9
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     2.8,
+     8.4
+    ],
+    [
+     2.9,
+     2.8,
+     8.4
+    ],
+    [
+     3.5,
+     1.7,
+     8.7
+    ],
+    [
+     16.2,
+     1.7,
+     8.7
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.0,
+   18.4,
+   0.9,
+   0
+  ],
+  [
+   1.9,
+   3.0,
+   18.4,
+   0.9,
+   0
+  ],
+  [
+   2.0,
+   3.0,
+   18.4,
+   0.9,
+   1.2
+  ],
+  [
+   3.5,
+   1.5,
+   8.8,
+   0.9,
+   0
+  ],
+  [
+   3.7,
+   1.5,
+   8.8,
+   0.9,
+   0.5
+  ],
+  [
+   4.7,
+   7.4,
+   18.5,
+   0.9,
+   0
+  ],
+  [
+   5.2,
+   7.4,
+   18.5,
+   0.9,
+   0
+  ],
+  [
+   5.3,
+   3.0,
+   18.4,
+   0.9,
+   0
+  ],
+  [
+   5.4,
+   3.0,
+   18.4,
+   0.9,
+   0
+  ],
+  [
+   5.5,
+   3.0,
+   18.4,
+   0.9,
+   0.8
+  ],
+  [
+   7.0,
+   7.6,
+   2.4,
+   0.3,
+   0
+  ],
+  [
+   16.2,
+   7.6,
+   2.4,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 1.8,
+   "t1": 5.2,
+   "text": "DOWN THE LINE",
+   "color": "bad",
+   "w": 420
+  },
+  {
+   "t0": 5.4,
+   "t1": 12.5,
+   "text": "CROSS COURT",
+   "color": "good",
+   "w": 380
+  }
+ ],
+ "paths": [
+  {
+   "t0": 2.0,
+   "t1": 3.5,
+   "t2": 5.2,
+   "pts": [
+    [
+     3.0,
+     18.4
+    ],
+    [
+     1.6,
+     13.0
+    ],
+    [
+     1.5,
+     8.8
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 3.7,
+   "t1": 4.7,
+   "t2": 5.2,
+   "pts": [
+    [
+     1.5,
+     8.8
+    ],
+    [
+     4.5,
+     13.5
+    ],
+    [
+     7.4,
+     18.4
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 5.5,
+   "t1": 7.0,
+   "t2": 12.5,
+   "pts": [
+    [
+     3.0,
+     18.4
+    ],
+    [
+     5.5,
+     10.2
+    ],
+    [
+     7.6,
+     2.4
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 10.1,
+   "t1": 11.2,
+   "t2": 12.5,
+   "pts": [
+    [
+     3.0,
+     18.4
+    ],
+    [
+     1.2,
+     10.0
+    ],
+    [
+     1.2,
+     2.0
+    ]
+   ],
+   "color": "warn"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1.9,
+   "t1": 5.2,
+   "pts": [
+    [
+     0.4,
+     5.4
+    ],
+    [
+     4.4,
+     5.4
+    ],
+    [
+     4.4,
+     7.6
+    ],
+    [
+     0.4,
+     7.6
+    ]
+   ],
+   "color": "bad",
+   "label": "NET PLAYER"
+  },
+  {
+   "t0": 6.6,
+   "t1": 12.5,
+   "pts": [
+    [
+     5.6,
+     1.9
+    ],
+    [
+     9.6,
+     1.9
+    ],
+    [
+     9.6,
+     5.0
+    ],
+    [
+     5.6,
+     5.0
+    ]
+   ],
+   "color": "good",
+   "label": "BACK CORNER"
+  }
+ ],
+ "cones": [
+  {
+   "t0": 2.0,
+   "t1": 5.2,
+   "to": [
+    1.5,
+    8.8
+   ],
+   "spread": 14,
+   "color": "bad",
+   "from": [
+    3.0,
+    18.4
+   ]
+  },
+  {
+   "t0": 5.5,
+   "t1": 12.5,
+   "to": [
+    7.6,
+    2.4
+   ],
+   "spread": 16,
+   "color": "good",
+   "from": [
+    3.0,
+    18.4
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "t": 4.0,
+   "t1": 5.2,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 7.2,
+   "t1": 12.5,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.0,
+   "t1": 5.2,
+   "at": [
+    5.0,
+    13.4
+   ],
+   "text": "#1 NET PLAYER COVERS IT",
+   "color": "bad",
+   "w": 620
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.2,
+   "at": [
+    5.0,
+    14.9
+   ],
+   "text": "#2 HE VOLLEYS IT",
+   "color": "bad",
+   "w": 520
+  },
+  {
+   "t0": 4.0,
+   "t1": 5.2,
+   "at": [
+    5.0,
+    16.4
+   ],
+   "text": "#3 HE ATTACKS",
+   "color": "bad",
+   "w": 460
+  },
+  {
+   "t0": 5.6,
+   "t1": 12.5,
+   "at": [
+    5.0,
+    13.4
+   ],
+   "text": "#1 CROSS COURT, LOW",
+   "color": "good",
+   "w": 600
+  },
+  {
+   "t0": 7.9,
+   "t1": 12.5,
+   "at": [
+    5.0,
+    14.9
+   ],
+   "text": "#2 AWAY FROM THE NET",
+   "color": "good",
+   "w": 600
+  },
+  {
+   "t0": 10.2,
+   "t1": 12.5,
+   "at": [
+    5.0,
+    16.4
+   ],
+   "text": "#3 LINE: IF HE LEANS",
+   "color": "warn",
+   "w": 600
+  }
+ ],
+ "flashes": [
+  5.25
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.8,
+   "parts": [
+    [
+     "RETURN DOWN",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.2,
+   "t1": 1.8,
+   "parts": [
+    [
+     "THE LINE?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 130
+  }
+ ],
+ "end": {
+  "t0": 12.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "CROSS COURT",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 116
+   },
+   {
+    "parts": [
+     [
+      "IS YOUR DEFAULT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 960,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "LINE ONLY IF THE NET PLAYER LEANS MIDDLE",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1090,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   2.0,
+   "whoosh"
+  ],
+  [
+   3.5,
+   "thud"
+  ],
+  [
+   4.0,
+   "whoosh"
+  ],
+  [
+   5.25,
+   "whoosh"
+  ],
+  [
+   5.5,
+   "pop"
+  ],
+  [
+   7.0,
+   "thud"
+  ],
+  [
+   7.9,
+   "chime"
+  ],
+  [
+   10.2,
+   "tick"
+  ],
+  [
+   12.6,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Return down the line? The net player is waiting."
+  ],
+  [
+   3.7,
+   "He volleys it away."
+  ],
+  [
+   5.4,
+   "Return cross court, low over the net."
+  ],
+  [
+   7.8,
+   "That keeps it away from the server's partner."
+  ],
+  [
+   10.1,
+   "Down the line, only if he leans to the middle."
+  ],
+  [
+   12.6,
+   "Cross court is your default."
+  ]
+ ]
+}

@@ -1,0 +1,992 @@
+{
+ "id": "return-lob-or-low",
+ "engine": "engine.html",
+ "format": "quiz",
+ "duration": 19.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 2205,
+ "source": "padel-rules.pages.dev, return of serve tactics (net player very close to the net: lob; land just beyond the service line but short of the back glass, too short and the net player smashes it; net player standing back and the server slow to come in: low at the feet); padelbrowser.com, how to return serve in padel (default to the lob when the serving team is already at the net, drive low when they are slow to advance)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      15.5
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      15.5
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.4,
+      8.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      8.6
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    4.0,
+    15.5,
+    0.9,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.0,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.5
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       1.5
+      ],
+      [
+       1.8,
+       6.4,
+       8.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       8.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     1.5,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.6,
+     1.5,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     1.5,
+     1.0,
+     2.6
+    ],
+    [
+     1.7,
+     4.0,
+     14.6,
+     0.4,
+     0
+    ],
+    [
+     2.4,
+     4.0,
+     15.5,
+     0.9,
+     0
+    ],
+    [
+     4.0,
+     4.0,
+     15.5,
+     0.9,
+     0
+    ]
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 8.0,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.5
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.4,
+       8.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       8.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     15.5,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.9,
+     "at": [
+      2.4,
+      11.8
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "A: LOW DRIVE",
+     "color": "#7fd4ff",
+     "w": 440,
+     "h": 100,
+     "size": 50
+    },
+    {
+     "t0": 1.0,
+     "t1": 3.9,
+     "at": [
+      7.8,
+      11.8
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "B: LOB",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 100,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 13.3,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "ANSWER: B",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.5
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.4,
+       8.6
+      ],
+      [
+       1.8,
+       6.4,
+       8.6
+      ],
+      [
+       3.4,
+       6.2,
+       3.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       8.6
+      ],
+      [
+       1.8,
+       3.6,
+       8.6
+      ],
+      [
+       3.4,
+       3.8,
+       3.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     15.5,
+     0.9,
+     0
+    ],
+    [
+     0.2,
+     4.0,
+     15.5,
+     0.9,
+     0
+    ],
+    [
+     0.3,
+     4.0,
+     15.5,
+     0.9,
+     5.2
+    ],
+    [
+     2.2,
+     5.0,
+     1.6,
+     0.3,
+     0
+    ],
+    [
+     5.3,
+     5.0,
+     1.6,
+     0.3,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 5.3,
+     "pts": [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       9.5,
+       0.5
+      ],
+      [
+       9.5,
+       2.9
+      ],
+      [
+       0.5,
+       2.9
+      ]
+     ],
+     "color": "#7dff9a"
+    },
+    {
+     "t0": 2.8,
+     "t1": 5.3,
+     "pts": [
+      [
+       0.5,
+       3.2
+      ],
+      [
+       9.5,
+       3.2
+      ],
+      [
+       9.5,
+       7.4
+      ],
+      [
+       0.5,
+       7.4
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.6,
+     "t1": 5.3,
+     "at": [
+      5.0,
+      1.7
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "DEEP: PAST THE SERVICE LINE",
+     "color": "#7dff9a",
+     "w": 720,
+     "h": 66,
+     "size": 36
+    },
+    {
+     "t0": 2.8,
+     "t1": 5.3,
+     "at": [
+      5.0,
+      5.3
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "TOO SHORT: SMASH",
+     "color": "#ff4d4d",
+     "w": 520,
+     "h": 66,
+     "size": 38
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.4,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ]
+  },
+  {
+   "t0": 13.3,
+   "t1": 16.2,
+   "accent": "#ffb347",
+   "tag": {
+    "text": "SLOW SERVER: GO LOW",
+    "color": "#ffb347",
+    "w": 560
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.5
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       3.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       3.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     15.5,
+     0.9,
+     0
+    ],
+    [
+     0.2,
+     4.0,
+     15.5,
+     0.9,
+     0
+    ],
+    [
+     0.3,
+     4.0,
+     15.5,
+     0.9,
+     0.7
+    ],
+    [
+     1.5,
+     6.4,
+     4.4,
+     0.3,
+     0
+    ],
+    [
+     2.9,
+     6.4,
+     4.4,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.4,
+     "t1": 2.9,
+     "at": [
+      6.4,
+      5.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "LOW AT THE FEET",
+     "color": "#ffb347",
+     "w": 520,
+     "h": 66,
+     "size": 38
+    }
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.9,
+   "parts": [
+    [
+     "BOTH OPPONENTS",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 84
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.9,
+   "parts": [
+    [
+     "AT THE NET.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 775,
+   "size": 140
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.3,
+   "parts": [
+    [
+     "3",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  },
+  {
+   "t0": 6.3,
+   "t1": 7.0,
+   "parts": [
+    [
+     "2",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.9,
+   "parts": [
+    [
+     "1",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  }
+ ],
+ "end": {
+  "t0": 16.3,
+  "lines": [
+   {
+    "parts": [
+     [
+      "B. LOB IT.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 820,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "BOTH AT THE NET: LOB",
+      "#d6f23a"
+     ]
+    ],
+    "y": 950,
+    "size": 48
+   },
+   {
+    "parts": [
+     [
+      "SERVER SLOW IN? LOW AT THE FEET",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1030,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A OR B?",
+      "#fff"
+     ]
+    ],
+    "y": 1150,
+    "size": 56
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.4,
+   "thud"
+  ],
+  [
+   1.7,
+   "thud"
+  ],
+  [
+   4.2,
+   "tick"
+  ],
+  [
+   5.6,
+   "tick"
+  ],
+  [
+   6.3,
+   "tick"
+  ],
+  [
+   7.0,
+   "tick"
+  ],
+  [
+   8.1,
+   "chime"
+  ],
+  [
+   8.3,
+   "whoosh"
+  ],
+  [
+   10.2,
+   "thud"
+  ],
+  [
+   10.5,
+   "pop"
+  ],
+  [
+   11.8,
+   "pop"
+  ],
+  [
+   13.6,
+   "whoosh"
+  ],
+  [
+   14.8,
+   "thud"
+  ],
+  [
+   16.3,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Both opponents are at the net. Low drive, or lob?"
+  ],
+  [
+   4.1,
+   "A, low drive. Or B, lob?"
+  ],
+  [
+   8.1,
+   "It is B. Both at the net, lob it."
+  ],
+  [
+   11.0,
+   "Past the service line, not too short."
+  ],
+  [
+   13.4,
+   "Server slow to come in? Then go low."
+  ],
+  [
+   16.2,
+   "So, A or B? It is B."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.46,
+   "words": [
+    "BOTH",
+    "OPPONENTS",
+    "ARE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.46,
+   "t1": 2.29,
+   "words": [
+    "AT",
+    "THE",
+    "NET."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.29,
+   "t1": 3.05,
+   "words": [
+    "LOW",
+    "DRIVE,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.05,
+   "t1": 3.61,
+   "words": [
+    "OR",
+    "LOB?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.1,
+   "t1": 5.77,
+   "words": [
+    "A,",
+    "LOW",
+    "DRIVE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.77,
+   "t1": 7.08,
+   "words": [
+    "OR",
+    "B,",
+    "LOB?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.1,
+   "t1": 8.79,
+   "words": [
+    "IT",
+    "IS",
+    "B."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.79,
+   "t1": 9.72,
+   "words": [
+    "BOTH",
+    "AT",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.72,
+   "t1": 10.72,
+   "words": [
+    "NET,",
+    "LOB",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.0,
+   "t1": 11.92,
+   "words": [
+    "PAST",
+    "THE",
+    "SERVICE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.92,
+   "t1": 12.47,
+   "words": [
+    "LINE,",
+    "NOT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.47,
+   "t1": 13.06,
+   "words": [
+    "TOO",
+    "SHORT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.4,
+   "t1": 14.43,
+   "words": [
+    "SERVER",
+    "SLOW",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.43,
+   "t1": 15.39,
+   "words": [
+    "COME",
+    "IN?",
+    "THEN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.39,
+   "t1": 15.94,
+   "words": [
+    "GO",
+    "LOW."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 16.2,
+   "t1": 17.28,
+   "words": [
+    "SO,",
+    "A",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 17.28,
+   "t1": 18.0,
+   "words": [
+    "B?",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 18.0,
+   "t1": 18.72,
+   "words": [
+    "IS",
+    "B."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "id": "rob-crush-return",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 16.6,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2203,
+ "source": "padelbrowser.com, how to return serve in padel (common mistake: trying to crush every return instead of blocking, placing and advancing; flat returns straight back at the server); The Padel School, how to return serve (the goal is to get the ball back in play, do not force winners, returning into the server's feet or with depth is doing well, avoid unnecessary risks on good serves)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.4,
+     18.2
+    ],
+    [
+     8.8,
+     3.4,
+     18.2
+    ],
+    [
+     10.4,
+     3.4,
+     13.4
+    ],
+    [
+     16.6,
+     3.4,
+     13.4
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     18.4
+    ],
+    [
+     8.8,
+     7.0,
+     18.4
+    ],
+    [
+     10.4,
+     7.0,
+     12.6
+    ],
+    [
+     16.6,
+     7.0,
+     12.6
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     0.9
+    ],
+    [
+     16.6,
+     6.8,
+     0.9
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.0,
+     8.4
+    ],
+    [
+     16.6,
+     3.0,
+     8.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   0.1,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   0.2,
+   6.8,
+   1.0,
+   1.0,
+   2.4
+  ],
+  [
+   1.6,
+   3.4,
+   16.6,
+   0.4,
+   0
+  ],
+  [
+   2.9,
+   3.4,
+   17.8,
+   0.9,
+   0
+  ],
+  [
+   3.0,
+   3.4,
+   17.8,
+   0.9,
+   0.2
+  ],
+  [
+   3.8,
+   3.8,
+   10.2,
+   0.7,
+   0
+  ],
+  [
+   6.1,
+   3.8,
+   10.2,
+   0.7,
+   0
+  ],
+  [
+   6.15,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   6.3,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   6.4,
+   6.8,
+   1.0,
+   1.0,
+   2.4
+  ],
+  [
+   7.7,
+   3.4,
+   16.6,
+   0.4,
+   0
+  ],
+  [
+   8.3,
+   3.4,
+   17.6,
+   0.8,
+   0
+  ],
+  [
+   8.4,
+   3.4,
+   17.6,
+   0.8,
+   0.6
+  ],
+  [
+   9.7,
+   6.6,
+   3.6,
+   0.4,
+   0
+  ],
+  [
+   16.6,
+   6.6,
+   3.6,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 14.8,
+   "text": "ROB REPORT #13",
+   "color": "lime",
+   "w": 400
+  }
+ ],
+ "paths": [
+  {
+   "t0": 3.0,
+   "t1": 3.8,
+   "t2": 6.0,
+   "pts": [
+    [
+     3.4,
+     18.0
+    ],
+    [
+     3.6,
+     14.0
+    ],
+    [
+     3.8,
+     10.2
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.7,
+   "t2": 14.6,
+   "pts": [
+    [
+     3.4,
+     17.6
+    ],
+    [
+     5.2,
+     10.0
+    ],
+    [
+     6.6,
+     3.6
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "marks": [
+  {
+   "t": 3.9,
+   "t1": 6.0,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 9.8,
+   "t1": 14.6,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.8,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #13\nTHE BIG RETURN",
+   "kind": "sticker",
+   "size": 72,
+   "w": 680,
+   "color": "lime"
+  },
+  {
+   "t0": 2.9,
+   "t1": 4.6,
+   "at": "n1",
+   "text": "Crush it!",
+   "kind": "say",
+   "w": 380,
+   "dy": 130
+  },
+  {
+   "t0": 4.6,
+   "t1": 6.0,
+   "at": "f1",
+   "text": "Easy point.",
+   "kind": "think",
+   "w": 380,
+   "dy": 130
+  },
+  {
+   "t0": 8.4,
+   "t1": 10.2,
+   "at": "n2",
+   "text": "Block it low.",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 10.9,
+   "t1": 14.6,
+   "at": "n1",
+   "text": "Block. Place. Advance.",
+   "kind": "say",
+   "w": 560,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.8,
+   "t1": 6.0,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "CRUSH EVERY RETURN: WRONG",
+   "color": "bad",
+   "w": 760
+  },
+  {
+   "t0": 8.4,
+   "t1": 14.6,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "BLOCK. PLACE. ADVANCE.",
+   "color": "good",
+   "w": 700
+  }
+ ],
+ "flashes": [
+  6.1
+ ],
+ "end": {
+  "t0": 14.8,
+  "lines": [
+   {
+    "parts": [
+     [
+      "BLOCK IT LOW.",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "PLACE IT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "THEN MOVE UP",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1110,
+    "size": 44
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   1.6,
+   "thud"
+  ],
+  [
+   3.0,
+   "whoosh"
+  ],
+  [
+   3.8,
+   "thud"
+  ],
+  [
+   3.9,
+   "whoosh"
+  ],
+  [
+   6.1,
+   "whoosh"
+  ],
+  [
+   7.7,
+   "thud"
+  ],
+  [
+   8.4,
+   "pop"
+  ],
+  [
+   9.7,
+   "thud"
+  ],
+  [
+   9.8,
+   "ding"
+  ],
+  [
+   14.8,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob has a plan for every return. Crush it."
+  ],
+  [
+   3.5,
+   "Into the net. Point to the server."
+  ],
+  [
+   6.2,
+   "The goal is to get it back in play."
+  ],
+  [
+   8.3,
+   "Block it low, place it, then move up."
+  ],
+  [
+   11.0,
+   "Rob. Block, place, advance."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.84,
+   "words": [
+    "ROB",
+    "HAS",
+    "A"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 0.84,
+   "t1": 1.87,
+   "words": [
+    "PLAN",
+    "FOR",
+    "EVERY"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.87,
+   "t1": 3.1,
+   "words": [
+    "RETURN.",
+    "CRUSH",
+    "IT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.5,
+   "t1": 4.44,
+   "words": [
+    "INTO",
+    "THE",
+    "NET."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.44,
+   "t1": 5.05,
+   "words": [
+    "POINT",
+    "TO"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.05,
+   "t1": 5.85,
+   "words": [
+    "THE",
+    "SERVER."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.2,
+   "t1": 6.74,
+   "words": [
+    "THE",
+    "GOAL",
+    "IS"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.74,
+   "t1": 7.18,
+   "words": [
+    "TO",
+    "GET",
+    "IT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 7.18,
+   "t1": 7.81,
+   "words": [
+    "BACK",
+    "IN",
+    "PLAY."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.3,
+   "t1": 9.05,
+   "words": [
+    "BLOCK",
+    "IT",
+    "LOW,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.05,
+   "t1": 9.86,
+   "words": [
+    "PLACE",
+    "IT,",
+    "THEN"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.86,
+   "t1": 10.34,
+   "words": [
+    "MOVE",
+    "UP."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.0,
+   "t1": 12.17,
+   "words": [
+    "ROB.",
+    "BLOCK,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.17,
+   "t1": 13.74,
+   "words": [
+    "PLACE,",
+    "ADVANCE."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}
