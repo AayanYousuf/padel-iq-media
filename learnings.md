@@ -2,6 +2,10 @@
 
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
+## 2026-12-23
+EXPERIMENT: new topic family, etiquette and the mental reset (line calls at 10:30, one breath one word at 16:00 as ROB REPORT #14), alongside the new 2026 star point scoring rule at 19:00 and the ceiling rule at 13:00. Compare watch time and sends with other rules and tactics posts over 2 to 4 weeks.
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 7, 5, 3, 6 and 8, none repeating yesterday's look in the same slot; the comic moved to 16:00 because it held 13:00 yesterday). Only one pure tactics mistake today (bandeja recovery) because most unposted tactics topics overlapped the last 60 days. Instagram caption for the comic reads `ROB REPORT 14` without a hash. The star point is optional in the FIP rulebook, so the video and captions say it applies only where the event or club uses it. Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it.
+
 ## 2026-12-22
 EXPERIMENT: new topic family, return of serve in three angles (cross court default at 10:30, ROB REPORT #13 do not crush it at 13:00, lob or low quiz at 19:00), plus a partner targeting explainer at 08:00 and a pace story at 16:00. Compare watch time and sends with other tactics topics over 2 to 4 weeks.
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 6, 8 and 2, none repeating yesterday's look in the same slot). Instagram reads `#13` in `ROB REPORT #13` as a hashtag (a sixth), so the Instagram caption says `ROB REPORT 13`; the on-screen sticker still reads #13. Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it.

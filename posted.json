@@ -892,6 +892,61 @@
    "hook": "Both opponents are at the net. Low drive, or lob?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-23",
+   "id": "recover-after-bandeja",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "bandeja: do not watch it, hit deep and recover to the net straight away",
+   "slot": "08:00",
+   "source": "LTA Ely Padel Club, intermediate match analysis; The Padel School, bandeja secrets; PadelPoint, mistakes holding the net after a deep bandeja",
+   "hook": "Stop admiring your bandeja",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-23",
+   "id": "if-in-doubt-its-in",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "etiquette: if unsure whether a ball was in, the ball is in, give the point",
+   "slot": "10:30",
+   "source": "padel-backup.pages.dev, padel etiquette; padelskillset.pages.dev, padel etiquette; padelbrowser.com, padel court etiquette",
+   "hook": "POV: it lands near the line",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-23",
+   "id": "ceiling-is-not-out",
+   "look": "3 3D myth versus fact (voiced, chill)",
+   "topic": "rule: ball that bounced in their court then hits the ceiling or lights still counts (FIP rule 14 d)",
+   "slot": "13:00",
+   "source": "FIP Rules of Padel rule 14 d; LTA Padel, Rules of Padel rule 14 d",
+   "hook": "Ball hits the ceiling. Out?",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-23",
+   "id": "rob-reset-breath",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "mindset: turn to the glass, one breath, one word between points (ROB REPORT #14)",
+   "slot": "16:00",
+   "source": "The Padel School, mental toughness in padel; padelbrowser.com, padel mental game guide",
+   "hook": "Rob misses. Then Rob stews.",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-23",
+   "id": "tom-priya-star-point",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: star point, advantage twice then one deciding point, receivers choose the side, only where the event uses it",
+   "slot": "19:00",
+   "source": "padel-rules.pages.dev, star point rule (FIP rule 1 option 2); padelmarket.com, padel scoring",
+   "hook": "Third deuce. Who wins the game?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }
