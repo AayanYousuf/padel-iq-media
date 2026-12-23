@@ -1,0 +1,808 @@
+{
+ "id": "ceiling-is-not-out",
+ "engine": "engine.html",
+ "format": "myth",
+ "duration": 15.2,
+ "fps": 30,
+ "music": "chill",
+ "seed": 2303,
+ "source": "FIP Rules of Padel (rule 14 d: a ball that bounces in the opponent's court and then hits the ceiling, the lights or any object not related to the court is a correct return); LTA Padel, Rules of Padel (rule 14 d, the same wording: the hit still counts after the bounce)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      17.2
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      16.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      6.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.6,
+      7.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.2,
+    17.2,
+    1.3,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.4,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.6,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     0.3,
+     3.2,
+     17.2,
+     1.3,
+     4.0
+    ],
+    [
+     1.7,
+     6.4,
+     4.5,
+     0.1,
+     3.0
+    ],
+    [
+     3.0,
+     6.8,
+     1.8,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.4,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 6.5,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.6,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     0.3,
+     3.2,
+     17.2,
+     1.3,
+     4.0
+    ],
+    [
+     1.7,
+     6.4,
+     4.5,
+     0.1,
+     3.0
+    ],
+    [
+     3.0,
+     6.8,
+     1.8,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.0,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 240
+   }
+  },
+  {
+   "t0": 6.5,
+   "t1": 11.4,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       17.2
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       6.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.6,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     17.2,
+     1.3,
+     0
+    ],
+    [
+     0.3,
+     3.2,
+     17.2,
+     1.3,
+     4.0
+    ],
+    [
+     1.7,
+     6.4,
+     4.5,
+     0.1,
+     3.0
+    ],
+    [
+     3.0,
+     6.8,
+     1.8,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 4.8,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.0,
+     "t1": 4.8,
+     "at": [
+      6.4,
+      4.5
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "BOUNCE FIRST",
+     "color": "#7dff9a",
+     "w": 440,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.4,
+     "t1": 4.8,
+     "at": [
+      5.0,
+      8.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "CEILING AFTER: GOOD",
+     "color": "#7dff9a",
+     "w": 600,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 240
+   },
+   "marks": [
+    {
+     "t": 3.2,
+     "at": [
+      6.4,
+      4.5
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.8,
+     "t1": 4.8,
+     "pts": [
+      [
+       0.3,
+       0.3
+      ],
+      [
+       9.7,
+       0.3
+      ],
+      [
+       9.7,
+       9.7
+      ],
+      [
+       0.3,
+       9.7
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "stamp": {
+    "t": 1.4,
+    "text": "SHOT IS GOOD",
+    "color": "#7dff9a",
+    "y": 1000,
+    "size": 100
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.2,
+   "parts": [
+    [
+     "BALL HITS",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 110
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.2,
+   "parts": [
+    [
+     "THE ",
+     "#fff"
+    ],
+    [
+     "CEILING.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 735,
+   "size": 120
+  },
+  {
+   "t0": 0.4,
+   "t1": 3.2,
+   "parts": [
+    [
+     "OUT?",
+     "#ffb347"
+    ]
+   ],
+   "y": 880,
+   "size": 150
+  },
+  {
+   "t0": 3.5,
+   "t1": 6.4,
+   "parts": [
+    [
+     "\"CEILING",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 100
+  },
+  {
+   "t0": 3.7,
+   "t1": 6.4,
+   "parts": [
+    [
+     "MEANS OUT\"",
+     "#ffb347"
+    ]
+   ],
+   "y": 765,
+   "size": 100
+  }
+ ],
+ "end": {
+  "t0": 11.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "BOUNCE FIRST,",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "THEN THE CEILING",
+      "#d6f23a"
+     ]
+    ],
+    "y": 950,
+    "size": 90
+   },
+   {
+    "parts": [
+     [
+      "IS FINE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1070,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   1.7,
+   "thud"
+  ],
+  [
+   2.5,
+   "pop"
+  ],
+  [
+   3.4,
+   "pop"
+  ],
+  [
+   5.0,
+   "thud"
+  ],
+  [
+   6.5,
+   "chime"
+  ],
+  [
+   8.0,
+   "thud"
+  ],
+  [
+   9.0,
+   "tick"
+  ],
+  [
+   11.6,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "The ball hits the ceiling. Is it out?"
+  ],
+  [
+   3.5,
+   "Myth. The ceiling does not make it out."
+  ],
+  [
+   6.6,
+   "Fact. If it bounced in their court first, the shot is good."
+  ],
+  [
+   11.0,
+   "After that it can hit the ceiling or the lights, and still count."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.09,
+   "words": [
+    "THE",
+    "BALL",
+    "HITS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.09,
+   "t1": 1.95,
+   "words": [
+    "THE",
+    "CEILING."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.95,
+   "t1": 2.67,
+   "words": [
+    "IS",
+    "IT",
+    "OUT?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.5,
+   "t1": 3.86,
+   "words": [
+    "MYTH."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.86,
+   "t1": 5.0,
+   "words": [
+    "THE",
+    "CEILING",
+    "DOES"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.0,
+   "t1": 5.78,
+   "words": [
+    "NOT",
+    "MAKE",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.78,
+   "t1": 6.07,
+   "words": [
+    "OUT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.6,
+   "t1": 6.95,
+   "words": [
+    "FACT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.95,
+   "t1": 7.87,
+   "words": [
+    "IF",
+    "IT",
+    "BOUNCED"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.87,
+   "t1": 8.86,
+   "words": [
+    "IN",
+    "THEIR",
+    "COURT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.86,
+   "t1": 9.29,
+   "words": [
+    "FIRST,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.29,
+   "t1": 10.06,
+   "words": [
+    "THE",
+    "SHOT",
+    "IS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.06,
+   "t1": 10.42,
+   "words": [
+    "GOOD."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.0,
+   "t1": 11.59,
+   "words": [
+    "AFTER",
+    "THAT",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.59,
+   "t1": 12.1,
+   "words": [
+    "CAN",
+    "HIT",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.1,
+   "t1": 12.73,
+   "words": [
+    "CEILING",
+    "OR",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.73,
+   "t1": 13.05,
+   "words": [
+    "LIGHTS,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.05,
+   "t1": 13.78,
+   "words": [
+    "AND",
+    "STILL",
+    "COUNT."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

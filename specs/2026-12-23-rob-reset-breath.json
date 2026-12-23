@@ -1,0 +1,650 @@
+{
+ "id": "rob-reset-breath",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 17.4,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2304,
+ "source": "The Padel School, mental toughness in padel (acknowledge the mistake, move on, take a breath and repeat a short cue word to reset, shift attention to positioning and tactics rather than frustration); padelbrowser.com, padel mental game guide (between points turn to the back glass, take one breath out, pick one word such as deep, middle or net, then meet your partner and go)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.4,
+     18.2
+    ],
+    [
+     17.4,
+     3.4,
+     18.2
+    ]
+   ],
+   "skin": 1,
+   "ring": true,
+   "turn": [
+    [
+     8.1,
+     11.0
+    ]
+   ]
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     18.4
+    ],
+    [
+     17.4,
+     7.0,
+     18.4
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     0.9
+    ],
+    [
+     17.4,
+     6.8,
+     0.9
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.0,
+     8.4
+    ],
+    [
+     17.4,
+     3.0,
+     8.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   3.2,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   3.3,
+   6.8,
+   1.0,
+   1.0,
+   2.4
+  ],
+  [
+   4.6,
+   3.4,
+   16.8,
+   0.4,
+   0
+  ],
+  [
+   5.4,
+   3.4,
+   17.8,
+   0.9,
+   0
+  ],
+  [
+   5.5,
+   3.4,
+   17.8,
+   0.9,
+   0.2
+  ],
+  [
+   6.2,
+   3.8,
+   10.2,
+   0.7,
+   0
+  ],
+  [
+   7.9,
+   3.8,
+   10.2,
+   0.7,
+   0
+  ],
+  [
+   7.95,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   11.0,
+   6.8,
+   1.0,
+   1.0,
+   0
+  ],
+  [
+   11.1,
+   6.8,
+   1.0,
+   1.0,
+   2.4
+  ],
+  [
+   12.3,
+   3.4,
+   16.6,
+   0.4,
+   0
+  ],
+  [
+   12.9,
+   3.4,
+   17.6,
+   0.8,
+   0
+  ],
+  [
+   13.0,
+   3.4,
+   17.6,
+   0.8,
+   0.6
+  ],
+  [
+   14.2,
+   6.6,
+   3.6,
+   0.4,
+   0
+  ],
+  [
+   17.4,
+   6.6,
+   3.6,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 15.0,
+   "text": "ROB REPORT #14",
+   "color": "lime",
+   "w": 400
+  }
+ ],
+ "paths": [
+  {
+   "t0": 5.5,
+   "t1": 6.2,
+   "t2": 7.9,
+   "pts": [
+    [
+     3.4,
+     17.8
+    ],
+    [
+     3.6,
+     14.0
+    ],
+    [
+     3.8,
+     10.2
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 13.0,
+   "t1": 14.2,
+   "t2": 15.2,
+   "pts": [
+    [
+     3.4,
+     17.6
+    ],
+    [
+     5.2,
+     10.0
+    ],
+    [
+     6.6,
+     3.6
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "marks": [
+  {
+   "t": 6.3,
+   "t1": 7.9,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 14.3,
+   "t1": 15.2,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.8,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #14\nTHE SULK",
+   "kind": "sticker",
+   "size": 72,
+   "w": 680,
+   "color": "lime"
+  },
+  {
+   "t0": 1.2,
+   "t1": 3.0,
+   "at": "n1",
+   "text": "Unbelievable.",
+   "kind": "think",
+   "w": 440,
+   "dy": 130
+  },
+  {
+   "t0": 4.6,
+   "t1": 6.0,
+   "at": "n1",
+   "text": "Quick, quick!",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 8.3,
+   "t1": 10.2,
+   "at": "n1",
+   "text": "Breathe out.",
+   "kind": "say",
+   "w": 440,
+   "dy": 130
+  },
+  {
+   "t0": 10.2,
+   "t1": 12.4,
+   "at": "n1",
+   "text": "Deep.",
+   "kind": "say",
+   "w": 300,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 6.2,
+   "t1": 7.9,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "STEWING: LOST AGAIN",
+   "color": "bad",
+   "w": 640
+  },
+  {
+   "t0": 8.2,
+   "t1": 14.9,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "ONE BREATH. ONE WORD.",
+   "color": "good",
+   "w": 680
+  }
+ ],
+ "flashes": [
+  7.95
+ ],
+ "end": {
+  "t0": 15.1,
+  "lines": [
+   {
+    "parts": [
+     [
+      "ONE BREATH.",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "ONE WORD.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "THEN PLAY THE NEXT POINT",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1110,
+    "size": 44
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   3.3,
+   "whoosh"
+  ],
+  [
+   4.6,
+   "thud"
+  ],
+  [
+   5.5,
+   "whoosh"
+  ],
+  [
+   6.2,
+   "thud"
+  ],
+  [
+   7.95,
+   "whoosh"
+  ],
+  [
+   8.5,
+   "tick"
+  ],
+  [
+   10.2,
+   "pop"
+  ],
+  [
+   11.1,
+   "whoosh"
+  ],
+  [
+   12.3,
+   "thud"
+  ],
+  [
+   13.0,
+   "whoosh"
+  ],
+  [
+   14.2,
+   "thud"
+  ],
+  [
+   14.3,
+   "ding"
+  ],
+  [
+   15.1,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob misses. Then Rob stews."
+  ],
+  [
+   3.2,
+   "He is still angry, so he rushes the next return and loses that point too."
+  ],
+  [
+   8.6,
+   "Fix it. Turn to the glass, take one breath, pick one word."
+  ],
+  [
+   13.2,
+   "Rob. One breath, one word, next point."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.19,
+   "words": [
+    "ROB",
+    "MISSES."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.19,
+   "t1": 2.6,
+   "words": [
+    "THEN",
+    "ROB",
+    "STEWS."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.2,
+   "t1": 3.77,
+   "words": [
+    "HE",
+    "IS",
+    "STILL"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.77,
+   "t1": 4.09,
+   "words": [
+    "ANGRY,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.09,
+   "t1": 4.71,
+   "words": [
+    "SO",
+    "HE",
+    "RUSHES"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.71,
+   "t1": 5.5,
+   "words": [
+    "THE",
+    "NEXT",
+    "RETURN"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.5,
+   "t1": 6.23,
+   "words": [
+    "AND",
+    "LOSES",
+    "THAT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.23,
+   "t1": 6.75,
+   "words": [
+    "POINT",
+    "TOO."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.13,
+   "words": [
+    "FIX",
+    "IT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.13,
+   "t1": 9.95,
+   "words": [
+    "TURN",
+    "TO",
+    "THE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.95,
+   "t1": 10.4,
+   "words": [
+    "GLASS,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.4,
+   "t1": 11.6,
+   "words": [
+    "TAKE",
+    "ONE",
+    "BREATH,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.6,
+   "t1": 12.66,
+   "words": [
+    "PICK",
+    "ONE",
+    "WORD."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 13.2,
+   "t1": 13.57,
+   "words": [
+    "ROB."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 13.57,
+   "t1": 14.58,
+   "words": [
+    "ONE",
+    "BREATH,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 14.58,
+   "t1": 15.41,
+   "words": [
+    "ONE",
+    "WORD,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 15.41,
+   "t1": 16.42,
+   "words": [
+    "NEXT",
+    "POINT."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}

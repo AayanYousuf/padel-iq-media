@@ -1,0 +1,609 @@
+{
+ "id": "if-in-doubt-its-in",
+ "engine": "engine.html",
+ "format": "meme",
+ "duration": 15.9,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2302,
+ "source": "padel-backup.pages.dev, padel etiquette (if you are unsure whether a ball is in, give the point to your opponent: if in doubt, the ball is in); padelskillset.pages.dev, padel etiquette (if in doubt, give the point, do not argue with the opponent); padelbrowser.com, padel court etiquette (there is no umpire or challenge system, players make every call, if unsure give the point to your opponent)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      15.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      15.0
+     ]
+    ],
+    "skin": 3
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      5.0
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      5.0
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.6,
+    5.0,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 560,
+   "size": 150,
+   "t0": 0,
+   "t1": 2.4
+  },
+  {
+   "parts": [
+    [
+     "IT LANDS NEAR",
+     "#fff"
+    ]
+   ],
+   "y": 740,
+   "size": 104,
+   "t0": 0.05,
+   "t1": 2.4
+  },
+  {
+   "parts": [
+    [
+     "THE ",
+     "#fff"
+    ],
+    [
+     "LINE",
+     "#d6f23a"
+    ]
+   ],
+   "y": 880,
+   "size": 130,
+   "t0": 0.1,
+   "t1": 2.4
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.5,
+   "t1": 7.4,
+   "tag": {
+    "text": "ARGUING",
+    "color": "#ff4d4d",
+    "w": 320
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       5.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     5.0,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     5.0,
+     1.0,
+     0.5
+    ],
+    [
+     1.5,
+     9.7,
+     14.0,
+     0.0,
+     0
+    ],
+    [
+     5.0,
+     9.7,
+     14.0,
+     0.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.4,
+     "t1": 2.4,
+     "at": [
+      8.4,
+      11.2
+     ],
+     "dz": 0.2,
+     "dy": 0,
+     "text": "TOO CLOSE",
+     "color": "#ffb347",
+     "w": 380,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 0.8,
+     "t1": 4.6,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "OUT!",
+     "color": "#ff4d4d",
+     "w": 260,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.2,
+     "t1": 4.6,
+     "at": "f2",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "IT WAS IN!",
+     "color": "#ffb347",
+     "w": 360,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.2,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "THE BALL IS ",
+       "#ff4d4d"
+      ],
+      [
+       "CLOSE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.6,
+     "parts": [
+      [
+       "YOU CALL IT ",
+       "#ff4d4d"
+      ],
+      [
+       "OUT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.0,
+     "parts": [
+      [
+       "NOW YOU ",
+       "#ff4d4d"
+      ],
+      [
+       "ARGUE",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.4,
+    "text": "ARGUMENT",
+    "color": "#ff4d4d",
+    "y": 1180,
+    "size": 130
+   }
+  },
+  {
+   "t0": 7.4,
+   "t1": 12.4,
+   "tag": {
+    "text": "IN DOUBT?",
+    "color": "#7dff9a",
+    "w": 380
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       5.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     5.0,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     5.0,
+     1.0,
+     0.5
+    ],
+    [
+     1.5,
+     9.7,
+     14.0,
+     0.0,
+     0
+    ],
+    [
+     5.0,
+     9.7,
+     14.0,
+     0.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.4,
+     "t1": 3.0,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "NOT SURE",
+     "color": "#ffb347",
+     "w": 320,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.2,
+     "t1": 4.8,
+     "at": [
+      8.2,
+      11.2
+     ],
+     "dz": 0.2,
+     "dy": 0,
+     "text": "ON THE LINE",
+     "color": "#7dff9a",
+     "w": 420,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.8,
+     "at": "f2",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "THEIR POINT",
+     "color": "#7dff9a",
+     "w": 400,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.6,
+     "at": [
+      9.7,
+      14.0
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "NOT SURE? ",
+       "#7dff9a"
+      ],
+      [
+       "PAUSE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.6,
+     "parts": [
+      [
+       "IF IN DOUBT, ",
+       "#7dff9a"
+      ],
+      [
+       "IT IS IN",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.0,
+     "parts": [
+      [
+       "GIVE THE ",
+       "#7dff9a"
+      ],
+      [
+       "POINT",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.4,
+    "text": "IT IS IN",
+    "color": "#7dff9a",
+    "y": 1180,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 12.4,
+  "lines": [
+   {
+    "parts": [
+     [
+      "NOT SURE?",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "THE BALL IS IN.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 960,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "NO UMPIRE, SO PLAYERS MAKE THE CALLS",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1090,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ONE WHO ARGUES",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   1.9,
+   "thud"
+  ],
+  [
+   2.6,
+   "pop"
+  ],
+  [
+   4.6,
+   "thud"
+  ],
+  [
+   5.6,
+   "whoosh"
+  ],
+  [
+   7.4,
+   "chime"
+  ],
+  [
+   8.9,
+   "pop"
+  ],
+  [
+   10.4,
+   "chime"
+  ],
+  [
+   12.4,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "POV: the ball lands near the line, and you are not sure."
+  ],
+  [
+   3.9,
+   "You call it out anyway, and now there is an argument."
+  ],
+  [
+   7.6,
+   "Not sure? Etiquette says the ball is in."
+  ],
+  [
+   10.8,
+   "There is no umpire, so doubt goes to your opponent."
+  ],
+  [
+   14.1,
+   "Tag the one who argues."
+  ]
+ ]
+}

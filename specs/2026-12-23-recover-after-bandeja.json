@@ -1,0 +1,579 @@
+{
+ "id": "recover-after-bandeja",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 17.0,
+ "fps": 30,
+ "music": "driven",
+ "seed": 2301,
+ "source": "LTA Ely Padel Club, intermediate match analysis (after a deep bandeja recover quickly to the net, do not watch your own shot, it can take three, four or five bandejas to finish the point); The Padel School, bandeja secrets (recover quickly so you retain the net position and are not attacked on the next ball); PadelPoint, common mistakes holding the net after a deep bandeja (do not relax after a good bandeja, stay close to the net, balanced and alert)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     14.0
+    ],
+    [
+     7.9,
+     3.0,
+     14.0
+    ],
+    [
+     9.0,
+     3.4,
+     11.4
+    ],
+    [
+     17,
+     3.4,
+     11.4
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.2,
+     12.4
+    ],
+    [
+     17,
+     7.2,
+     12.4
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     4.0
+    ],
+    [
+     17,
+     3.2,
+     4.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     3.4
+    ],
+    [
+     17,
+     7.0,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.0,
+   13.8,
+   1.2,
+   0
+  ],
+  [
+   2.4,
+   3.0,
+   13.8,
+   1.2,
+   0
+  ],
+  [
+   2.5,
+   3.0,
+   13.8,
+   1.2,
+   1.4
+  ],
+  [
+   3.9,
+   7.4,
+   2.4,
+   0.3,
+   0
+  ],
+  [
+   4.6,
+   7.2,
+   3.2,
+   0.9,
+   0
+  ],
+  [
+   4.7,
+   7.2,
+   3.2,
+   0.9,
+   5.2
+  ],
+  [
+   6.4,
+   3.2,
+   18.8,
+   0.2,
+   0
+  ],
+  [
+   7.1,
+   3.2,
+   18.8,
+   0.2,
+   0
+  ],
+  [
+   7.15,
+   3.0,
+   13.8,
+   1.2,
+   0
+  ],
+  [
+   7.6,
+   3.0,
+   13.8,
+   1.2,
+   0
+  ],
+  [
+   7.7,
+   3.0,
+   13.8,
+   1.2,
+   1.4
+  ],
+  [
+   9.0,
+   7.4,
+   2.4,
+   0.3,
+   0
+  ],
+  [
+   9.6,
+   7.2,
+   3.2,
+   0.9,
+   0
+  ],
+  [
+   9.7,
+   7.2,
+   3.2,
+   0.9,
+   0.6
+  ],
+  [
+   10.8,
+   3.8,
+   10.8,
+   0.9,
+   0
+  ],
+  [
+   17,
+   3.8,
+   10.8,
+   0.5,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 2.4,
+   "t1": 7.0,
+   "text": "WATCHING IT",
+   "color": "bad",
+   "w": 440
+  },
+  {
+   "t0": 7.5,
+   "t1": 14.0,
+   "text": "STEP IN",
+   "color": "good",
+   "w": 340
+  }
+ ],
+ "paths": [
+  {
+   "t0": 4.7,
+   "t1": 6.4,
+   "t2": 7.0,
+   "pts": [
+    [
+     7.2,
+     3.2
+    ],
+    [
+     5.0,
+     11.0
+    ],
+    [
+     3.2,
+     18.8
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 7.7,
+   "t1": 9.0,
+   "t2": 14.0,
+   "pts": [
+    [
+     3.0,
+     13.8
+    ],
+    [
+     5.4,
+     8.0
+    ],
+    [
+     7.4,
+     2.4
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 8.0,
+   "t1": 9.0,
+   "t2": 14.0,
+   "pts": [
+    [
+     3.0,
+     14.0
+    ],
+    [
+     3.2,
+     12.8
+    ],
+    [
+     3.4,
+     11.4
+    ]
+   ],
+   "color": "warn"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 5.6,
+   "t1": 7.0,
+   "pts": [
+    [
+     1.8,
+     17.0
+    ],
+    [
+     4.8,
+     17.0
+    ],
+    [
+     4.8,
+     19.6
+    ],
+    [
+     1.8,
+     19.6
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 9.0,
+   "t1": 14.0,
+   "pts": [
+    [
+     1.4,
+     10.3
+    ],
+    [
+     5.6,
+     10.3
+    ],
+    [
+     5.6,
+     12.4
+    ],
+    [
+     1.4,
+     12.4
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 6.2,
+   "t1": 7.0,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 10.9,
+   "t1": 14.0,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 2.7,
+   "t1": 4.6,
+   "at": "n1",
+   "text": "Lovely shot!",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 5.0,
+   "t1": 6.8,
+   "at": "f2",
+   "text": "Lob time.",
+   "kind": "think",
+   "w": 360,
+   "dy": -130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.8,
+   "t1": 7.0,
+   "at": [
+    5.0,
+    5.6
+   ],
+   "text": "#1 YOU WATCH IT LAND",
+   "color": "bad",
+   "w": 640
+  },
+  {
+   "t0": 4.7,
+   "t1": 7.0,
+   "at": [
+    5.0,
+    7.1
+   ],
+   "text": "#2 THEY LOB OVER YOU",
+   "color": "bad",
+   "w": 640
+  },
+  {
+   "t0": 6.0,
+   "t1": 7.0,
+   "at": [
+    5.0,
+    8.6
+   ],
+   "text": "#3 THE NET IS GONE",
+   "color": "bad",
+   "w": 560
+  },
+  {
+   "t0": 7.8,
+   "t1": 14.0,
+   "at": [
+    5.0,
+    5.6
+   ],
+   "text": "#1 HIT IT DEEP",
+   "color": "good",
+   "w": 520
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.0,
+   "at": [
+    5.0,
+    7.1
+   ],
+   "text": "#2 STEP IN AT ONCE",
+   "color": "good",
+   "w": 600
+  },
+  {
+   "t0": 10.8,
+   "t1": 14.0,
+   "at": [
+    5.0,
+    8.6
+   ],
+   "text": "#3 EXPECT MORE BANDEJAS",
+   "color": "warn",
+   "w": 700
+  }
+ ],
+ "flashes": [
+  7.15
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.3,
+   "parts": [
+    [
+     "STOP ADMIRING",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.3,
+   "parts": [
+    [
+     "YOUR BANDEJA",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 120
+  }
+ ],
+ "end": {
+  "t0": 14.2,
+  "lines": [
+   {
+    "parts": [
+     [
+      "BANDEJA, THEN",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "STEP IN.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 960,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "DO NOT WATCH IT. RECOVER TO THE NET.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1090,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   2.5,
+   "whoosh"
+  ],
+  [
+   3.9,
+   "thud"
+  ],
+  [
+   4.7,
+   "whoosh"
+  ],
+  [
+   6.3,
+   "thud"
+  ],
+  [
+   7.15,
+   "whoosh"
+  ],
+  [
+   7.7,
+   "pop"
+  ],
+  [
+   9.0,
+   "thud"
+  ],
+  [
+   9.7,
+   "whoosh"
+  ],
+  [
+   10.9,
+   "ding"
+  ],
+  [
+   14.2,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stop admiring your bandeja."
+  ],
+  [
+   2.6,
+   "You watch it land, they lob over you, and the net is gone."
+  ],
+  [
+   7.4,
+   "Hit it deep, then step straight back in."
+  ],
+  [
+   10.6,
+   "It may take three to five bandejas to finish the point."
+  ],
+  [
+   14.2,
+   "Do not watch it. Recover to the net."
+  ]
+ ]
+}
