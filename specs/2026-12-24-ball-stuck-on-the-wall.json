@@ -1,0 +1,883 @@
+{
+ "id": "ball-stuck-on-the-wall",
+ "engine": "engine.html",
+ "format": "quiz",
+ "duration": 18.9,
+ "fps": 30,
+ "music": "driven",
+ "seed": 2405,
+ "source": "FIP Rules of Padel, rule 15.1 (a) after bouncing in the opponents' court the ball goes out through a hole in the metallic fence or gets stuck in it, (b) after bouncing in the opponents' court the ball gets stuck on the flat horizontal top of the wall: the point goes to the player who hit it; padel-rules.pages.dev, faults and lets (ball stuck in the mesh or resting on top of a wall after bouncing on the opponents' side: point to the hitter, rule 15.1 a and b)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      15.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.8,
+      15.2
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      4.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.2,
+      4.6
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.0,
+    15.2,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.9,
+   "parts": [
+    [
+     "STUCK ON TOP",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 96
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.9,
+   "parts": [
+    [
+     "OF THE WALL.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 775,
+   "size": 130
+  },
+  {
+   "t0": 6.94,
+   "t1": 7.54,
+   "parts": [
+    [
+     "3",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  },
+  {
+   "t0": 7.54,
+   "t1": 8.14,
+   "parts": [
+    [
+     "2",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  },
+  {
+   "t0": 8.14,
+   "t1": 8.74,
+   "parts": [
+    [
+     "1",
+     "#d6f23a"
+    ]
+   ],
+   "y": 1230,
+   "size": 170
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.0,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.8,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       4.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.2,
+       4.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     15.2,
+     1.0,
+     0
+    ],
+    [
+     0.15,
+     7.0,
+     15.2,
+     1.0,
+     0.8
+    ],
+    [
+     1.2,
+     8.6,
+     3.4,
+     0.05,
+     0
+    ],
+    [
+     1.25,
+     8.6,
+     3.4,
+     0.05,
+     0.9
+    ],
+    [
+     2.1,
+     9.9,
+     2.4,
+     3.0,
+     0
+    ],
+    [
+     4.0,
+     9.9,
+     2.4,
+     3.0,
+     0
+    ]
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 8.84,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.8,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       4.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.2,
+       4.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     9.9,
+     2.4,
+     3.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 4.84,
+     "at": [
+      2.4,
+      11.8
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "A: THE HITTER",
+     "color": "#7fd4ff",
+     "w": 440,
+     "h": 100,
+     "size": 46
+    },
+    {
+     "t0": 1.0,
+     "t1": 4.84,
+     "at": [
+      7.8,
+      11.8
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "B: REPLAY",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 100,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "t0": 8.84,
+   "t1": 14.0,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "ANSWER: A",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.8,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       4.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.2,
+       4.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     9.9,
+     2.4,
+     3.0,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 5.16,
+     "pts": [
+      [
+       9.3,
+       0.5
+      ],
+      [
+       9.9,
+       0.5
+      ],
+      [
+       9.9,
+       5.5
+      ],
+      [
+       9.3,
+       5.5
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.4,
+     "t1": 5.16,
+     "at": "n1",
+     "dz": 2.8,
+     "dy": -10,
+     "text": "HITTER WINS",
+     "color": "#7dff9a",
+     "w": 420,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 2.58,
+     "t1": 5.16,
+     "at": [
+      4.6,
+      3.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "BOUNCED IN THEIR COURT",
+     "color": "#7dff9a",
+     "w": 720,
+     "h": 72,
+     "size": 38
+    }
+   ],
+   "marks": [
+    {
+     "t": 0.6,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.3
+    }
+   ],
+   "stamp": {
+    "t": 0.9,
+    "text": "POINT: HITTER",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 96
+   }
+  },
+  {
+   "t0": 14.0,
+   "t1": 15.76,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "MESH HOLE: SAME",
+    "color": "#7dff9a",
+    "w": 560
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.8,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       4.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.2,
+       4.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     9.9,
+     5.4,
+     2.2,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 1.7599999999999998,
+     "at": [
+      8.4,
+      5.4
+     ],
+     "dz": 2.8,
+     "dy": 0,
+     "text": "STUCK IN A HOLE",
+     "color": "#7dff9a",
+     "w": 520,
+     "h": 72,
+     "size": 38
+    }
+   ],
+   "marks": [
+    {
+     "t": 0.8,
+     "at": [
+      9.9,
+      5.4
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 2.2
+    }
+   ]
+  }
+ ],
+ "end": {
+  "t0": 15.76,
+  "lines": [
+   {
+    "parts": [
+     [
+      "A. THE HITTER.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 820,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "BOUNCED, THEN STUCK ON THE WALL",
+      "#d6f23a"
+     ]
+    ],
+    "y": 950,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "OR STUCK IN A HOLE IN THE MESH",
+      "#d6f23a"
+     ]
+    ],
+    "y": 1030,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "DID YOU SAY A OR B?",
+      "#fff"
+     ]
+    ],
+    "y": 1150,
+    "size": 56
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1250,
+    "size": 42
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.4,
+   "thud"
+  ],
+  [
+   1.4,
+   "thud"
+  ],
+  [
+   2.2,
+   "pop"
+  ],
+  [
+   6.94,
+   "tick"
+  ],
+  [
+   7.54,
+   "tick"
+  ],
+  [
+   8.14,
+   "tick"
+  ],
+  [
+   8.94,
+   "chime"
+  ],
+  [
+   9.54,
+   "ding"
+  ],
+  [
+   11.42,
+   "pop"
+  ],
+  [
+   14.0,
+   "whoosh"
+  ],
+  [
+   15.76,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "It bounces, then rests on top of the wall. Whose point?"
+  ],
+  [
+   4.1,
+   "A, the hitter. Or B, replay?"
+  ],
+  [
+   8.94,
+   "It is A. The hitter wins."
+  ],
+  [
+   11.42,
+   "It bounced in their court first, so it counts."
+  ],
+  [
+   14.1,
+   "A hole in the mesh counts too."
+  ],
+  [
+   15.86,
+   "So, A or B? It is A."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.28,
+   "words": [
+    "IT",
+    "BOUNCES,",
+    "THEN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.28,
+   "t1": 2.1,
+   "words": [
+    "RESTS",
+    "ON",
+    "TOP"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.1,
+   "t1": 2.93,
+   "words": [
+    "OF",
+    "THE",
+    "WALL."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.93,
+   "t1": 3.75,
+   "words": [
+    "WHOSE",
+    "POINT?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.1,
+   "t1": 5.52,
+   "words": [
+    "A,",
+    "THE",
+    "HITTER."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.52,
+   "t1": 6.84,
+   "words": [
+    "OR",
+    "B,",
+    "REPLAY?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.94,
+   "t1": 9.69,
+   "words": [
+    "IT",
+    "IS",
+    "A."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.69,
+   "t1": 11.12,
+   "words": [
+    "THE",
+    "HITTER",
+    "WINS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.42,
+   "t1": 12.13,
+   "words": [
+    "IT",
+    "BOUNCED",
+    "IN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.13,
+   "t1": 13.09,
+   "words": [
+    "THEIR",
+    "COURT",
+    "FIRST,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.09,
+   "t1": 13.8,
+   "words": [
+    "SO",
+    "IT",
+    "COUNTS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.1,
+   "t1": 14.57,
+   "words": [
+    "A",
+    "HOLE",
+    "IN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.57,
+   "t1": 14.99,
+   "words": [
+    "THE",
+    "MESH"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.99,
+   "t1": 15.56,
+   "words": [
+    "COUNTS",
+    "TOO."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.86,
+   "t1": 16.93,
+   "words": [
+    "SO,",
+    "A",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 16.93,
+   "t1": 17.65,
+   "words": [
+    "B?",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 17.65,
+   "t1": 18.36,
+   "words": [
+    "IS",
+    "A."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

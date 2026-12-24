@@ -1,0 +1,625 @@
+{
+ "id": "ball-splits-call-let",
+ "engine": "engine.html",
+ "format": "meme",
+ "duration": 15.4,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2403,
+ "source": "FIP Rules of Padel, rule 10.1 (a) the ball splits during the game is a let, (e) the player must ask for the let immediately and if play continues the right to the let is lost; padel-rules.pages.dev, faults and lets (a broken ball during the point is a let, a let must be claimed immediately, if you keep playing you lose the right to it)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      15.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      15.0
+     ]
+    ],
+    "skin": 3
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      5.0
+     ]
+    ],
+    "skin": 1
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      5.0
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.6,
+    5.0,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 560,
+   "size": 150,
+   "t0": 0,
+   "t1": 2.6
+  },
+  {
+   "parts": [
+    [
+     "THE BALL",
+     "#fff"
+    ]
+   ],
+   "y": 740,
+   "size": 104,
+   "t0": 0.05,
+   "t1": 2.6
+  },
+  {
+   "parts": [
+    [
+     "SPLITS",
+     "#d6f23a"
+    ]
+   ],
+   "y": 880,
+   "size": 130,
+   "t0": 0.1,
+   "t1": 2.6
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.7,
+   "t1": 6.76,
+   "tag": {
+    "text": "KEEP PLAYING",
+    "color": "#ff4d4d",
+    "w": 520
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       5.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     5.0,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.6,
+     5.0,
+     1.0,
+     0.5
+    ],
+    [
+     1.2,
+     4.0,
+     14.6,
+     0.9,
+     0
+    ],
+    [
+     1.3,
+     4.0,
+     14.6,
+     0.9,
+     0.5
+    ],
+    [
+     2.2,
+     3.4,
+     5.0,
+     0.9,
+     0
+    ],
+    [
+     2.3,
+     3.4,
+     5.0,
+     0.9,
+     0.5
+    ],
+    [
+     3.2,
+     7.0,
+     14.8,
+     0.9,
+     0
+    ],
+    [
+     3.3,
+     7.0,
+     14.8,
+     0.9,
+     0.5
+    ],
+    [
+     4.2,
+     6.6,
+     5.0,
+     0.9,
+     0
+    ],
+    [
+     4.06,
+     6.6,
+     5.0,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.9,
+     "t1": 2.3,
+     "at": [
+      5.0,
+      9.6
+     ],
+     "dz": 1.2,
+     "dy": 0,
+     "text": "SPLIT!",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 3.6,
+     "t1": 4.06,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "LET!",
+     "color": "#ff4d4d",
+     "w": 260,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.7,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "THE BALL ",
+       "#ff4d4d"
+      ],
+      [
+       "SPLITS",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "YOU KEEP ",
+       "#ff4d4d"
+      ],
+      [
+       "PLAYING",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.2,
+     "parts": [
+      [
+       "THEN YOU ",
+       "#ff4d4d"
+      ],
+      [
+       "SHOUT LET",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.6,
+    "text": "TOO LATE",
+    "color": "#ff4d4d",
+    "y": 1180,
+    "size": 130
+   }
+  },
+  {
+   "t0": 6.76,
+   "t1": 12.91,
+   "tag": {
+    "text": "LET AT ONCE",
+    "color": "#7dff9a",
+    "w": 520
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.0
+      ]
+     ],
+     "skin": 3
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       5.0
+      ]
+     ],
+     "skin": 1
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       5.0
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     5.0,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.6,
+     5.0,
+     1.0,
+     0.5
+    ],
+    [
+     1.2,
+     4.0,
+     14.6,
+     0.9,
+     0
+    ],
+    [
+     6.15,
+     4.0,
+     14.6,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.9,
+     "t1": 6.15,
+     "at": [
+      5.0,
+      9.6
+     ],
+     "dz": 1.2,
+     "dy": 0,
+     "text": "SPLIT!",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.3,
+     "t1": 6.15,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "LET!",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.6,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": 80
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.3,
+     "parts": [
+      [
+       "STOP ",
+       "#7dff9a"
+      ],
+      [
+       "THE POINT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.3,
+     "parts": [
+      [
+       "CALL LET ",
+       "#7dff9a"
+      ],
+      [
+       "AT ONCE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.0,
+     "parts": [
+      [
+       "REPLAY ",
+       "#7dff9a"
+      ],
+      [
+       "THE POINT",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 2.2,
+    "text": "REPLAY",
+    "color": "#7dff9a",
+    "y": 1180,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 12.91,
+  "lines": [
+   {
+    "parts": [
+     [
+      "A LET?",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "CALL IT AT ONCE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 960,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "KEEP PLAYING AND YOU LOSE IT",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1090,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ONE WHO CALLS IT LATE",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   1.3,
+   "pop"
+  ],
+  [
+   3.6,
+   "pop"
+  ],
+  [
+   3.9,
+   "thud"
+  ],
+  [
+   6.3,
+   "thud"
+  ],
+  [
+   6.4,
+   "whoosh"
+  ],
+  [
+   7.66,
+   "pop"
+  ],
+  [
+   8.06,
+   "chime"
+  ],
+  [
+   8.96,
+   "ding"
+  ],
+  [
+   12.91,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "POV: the ball splits in the middle of the point."
+  ],
+  [
+   3.48,
+   "You keep playing, then shout let after you lose."
+  ],
+  [
+   6.86,
+   "A split ball is a let, but only if you call it at once."
+  ],
+  [
+   10.45,
+   "Keep playing, and the let is gone."
+  ],
+  [
+   13.01,
+   "Tag the one who calls it late."
+  ]
+ ]
+}

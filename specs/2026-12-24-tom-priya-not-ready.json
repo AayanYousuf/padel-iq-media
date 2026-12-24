@@ -1,0 +1,974 @@
+{
+ "id": "tom-priya-not-ready",
+ "engine": "engine.html",
+ "format": "story-narrated",
+ "duration": 16.7,
+ "fps": 30,
+ "music": "chill",
+ "seed": 2404,
+ "source": "FIP Rules of Padel, rules 6.10 and 6.11 (the server does not serve until the receiver is ready; a not ready call cannot be made if an attempt has been made to return the serve); padel-rules.pages.dev, faults and lets (receiver not ready and did not try to play it is a let; the receiver cannot claim not ready after trying to return the ball, rule 6.11)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      15.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      15.2
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      1.8
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      8.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.6,
+    1.8,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 4.11,
+   "title": "NOT READY?",
+   "sub": "TOM SWINGS FIRST",
+   "color": "#ff4d4d"
+  },
+  {
+   "t0": 4.16,
+   "t1": 6.9,
+   "title": "THE SERVE",
+   "sub": "TOM TRIES TO RETURN",
+   "color": "#ffb347"
+  },
+  {
+   "t0": 6.95,
+   "t1": 10.67,
+   "title": "THE RULE",
+   "sub": "NO CALL AFTER A SWING",
+   "color": "#ff4d4d"
+  },
+  {
+   "t0": 10.72,
+   "t1": 14.13,
+   "title": "BEFORE THE SERVE",
+   "sub": "SAY IT THEN",
+   "color": "#7dff9a"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "parts": [
+    [
+     "TOM SWINGS.",
+     "#fff"
+    ]
+   ],
+   "y": 660,
+   "size": 112
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.6,
+   "parts": [
+    [
+     "FAIR?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 800,
+   "size": 150
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.16,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.2
+      ],
+      [
+       1.5,
+       4.0,
+       15.2
+      ],
+      [
+       1.8,
+       4.5,
+       15.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       1.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       8.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     1.8,
+     1.0,
+     2.2
+    ],
+    [
+     1.5,
+     4.0,
+     13.5,
+     0.05,
+     0
+    ],
+    [
+     1.55,
+     4.0,
+     13.5,
+     0.05,
+     0.5
+    ],
+    [
+     2.3,
+     3.9,
+     19.8,
+     0.7,
+     0
+    ],
+    [
+     4.16,
+     3.9,
+     19.8,
+     0.7,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 4.16,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 4.16,
+     "at": "f1",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.6,
+     "t1": 4.16,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "NOT READY!",
+     "color": "#ff4d4d",
+     "w": 420,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.1,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4
+    }
+   ]
+  },
+  {
+   "t0": 4.16,
+   "t1": 6.95,
+   "accent": "#ffb347",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.2
+      ],
+      [
+       1.4,
+       4.0,
+       15.2
+      ],
+      [
+       1.7,
+       4.5,
+       15.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       1.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       8.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ],
+    [
+     0.4,
+     6.6,
+     1.8,
+     1.0,
+     2.2
+    ],
+    [
+     1.5,
+     4.0,
+     13.5,
+     0.05,
+     0
+    ],
+    [
+     1.55,
+     4.0,
+     13.5,
+     0.05,
+     0.5
+    ],
+    [
+     2.3,
+     3.9,
+     19.8,
+     0.7,
+     0
+    ],
+    [
+     2.79,
+     3.9,
+     19.8,
+     0.7,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.79,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 2.79,
+     "at": "f1",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.3,
+     "t1": 2.79,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "TRIED TO RETURN",
+     "color": "#ffb347",
+     "w": 560,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "stamp": {
+    "t": 1.9,
+    "text": "NO CALL NOW",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 100
+   }
+  },
+  {
+   "t0": 6.95,
+   "t1": 10.72,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       1.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       8.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ],
+    [
+     3.7700000000000005,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.7700000000000005,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 3.7700000000000005,
+     "at": "f1",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.4,
+     "t1": 3.7700000000000005,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "SWUNG = PLAYED",
+     "color": "#ff4d4d",
+     "w": 560,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.4,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 0.8,
+    "text": "TOO LATE",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 120
+   }
+  },
+  {
+   "t0": 10.72,
+   "t1": 14.18,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       1.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       8.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ],
+    [
+     3.459999999999999,
+     6.6,
+     1.8,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.459999999999999,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 3.459999999999999,
+     "at": "f1",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.3,
+     "t1": 3.459999999999999,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "NOT READY",
+     "color": "#7dff9a",
+     "w": 380,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 1.0,
+     "t1": 3.459999999999999,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "PRIYA WAITS",
+     "color": "#7dff9a",
+     "w": 440,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.5,
+     "at": "f1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 0.9,
+    "text": "SAY IT FIRST",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 104
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.18,
+  "lines": [
+   {
+    "parts": [
+     [
+      "NOT READY?",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "BEFORE THE SERVE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 950,
+    "size": 90
+   },
+   {
+    "parts": [
+     [
+      "NO CALL AFTER YOU SWING",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1075,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 50
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   1.5,
+   "thud"
+  ],
+  [
+   2.3,
+   "thud"
+  ],
+  [
+   2.7,
+   "pop"
+  ],
+  [
+   4.56,
+   "whoosh"
+  ],
+  [
+   5.66,
+   "thud"
+  ],
+  [
+   6.06,
+   "tick"
+  ],
+  [
+   7.75,
+   "thud"
+  ],
+  [
+   11.02,
+   "chime"
+  ],
+  [
+   12.22,
+   "ding"
+  ],
+  [
+   14.18,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Tom swings and misses, then says not ready. Fair?"
+  ],
+  [
+   4.21,
+   "Priya served, and Tom tried to return it."
+  ],
+  [
+   7.05,
+   "So no. Once you swing, you cannot call it."
+  ],
+  [
+   10.82,
+   "Not ready? Say so before she serves."
+  ],
+  [
+   14.28,
+   "Fair? No."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 1.22,
+   "words": [
+    "TOM",
+    "SWINGS",
+    "AND"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.22,
+   "t1": 2.45,
+   "words": [
+    "MISSES,",
+    "THEN",
+    "SAYS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.45,
+   "t1": 3.61,
+   "words": [
+    "NOT",
+    "READY.",
+    "FAIR?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.21,
+   "t1": 5.13,
+   "words": [
+    "PRIYA",
+    "SERVED,",
+    "AND"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.13,
+   "t1": 5.79,
+   "words": [
+    "TOM",
+    "TRIED",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.79,
+   "t1": 6.35,
+   "words": [
+    "RETURN",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.05,
+   "t1": 7.91,
+   "words": [
+    "SO",
+    "NO.",
+    "ONCE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.91,
+   "t1": 8.98,
+   "words": [
+    "YOU",
+    "SWING,",
+    "YOU"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.98,
+   "t1": 10.12,
+   "words": [
+    "CANNOT",
+    "CALL",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.82,
+   "t1": 11.98,
+   "words": [
+    "NOT",
+    "READY?",
+    "SAY"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.98,
+   "t1": 12.75,
+   "words": [
+    "SO",
+    "BEFORE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.75,
+   "t1": 13.68,
+   "words": [
+    "SHE",
+    "SERVES."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.28,
+   "t1": 15.67,
+   "words": [
+    "FAIR?",
+    "NO."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

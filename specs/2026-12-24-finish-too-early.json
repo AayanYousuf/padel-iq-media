@@ -1,0 +1,868 @@
+{
+ "id": "finish-too-early",
+ "engine": "engine.html",
+ "format": "explainer",
+ "duration": 15.8,
+ "fps": 30,
+ "music": "chill",
+ "seed": 2401,
+ "source": "LTA Padel, why placement beats power in padel (padel is a game of precision and patience; most points are won through opponent errors, especially at beginner level); PadelPoint, guide to building the point (start, development, definition; listed mistakes: forcing the smash without preparation, losing patience and rushing the definition); padel-rules.pages.dev, doubles tactics (do not try to win the point from the back, wait for the right ball)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      13.0
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      13.2
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.4,
+      8.6
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.6,
+      8.6
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    4.0,
+    13.0,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.93,
+   "parts": [
+    [
+     "STOP RUSHING",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.2,
+   "t1": 1.93,
+   "parts": [
+    [
+     "THE FINISH.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 130
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.7,
+   "tag": {
+    "text": "RUSHING",
+    "color": "#ff4d4d",
+    "w": 360
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       13.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       13.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       8.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       8.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     13.0,
+     1.0,
+     0
+    ],
+    [
+     1.0,
+     4.0,
+     13.0,
+     1.0,
+     0.4
+    ],
+    [
+     1.6,
+     3.4,
+     8.8,
+     1.0,
+     0
+    ],
+    [
+     1.7,
+     3.4,
+     8.8,
+     1.0,
+     0.2
+    ],
+    [
+     2.3,
+     4.2,
+     14.8,
+     0.05,
+     0
+    ],
+    [
+     2.4,
+     4.2,
+     14.8,
+     0.05,
+     0.5
+    ],
+    [
+     3.0,
+     4.6,
+     18.4,
+     0.3,
+     0
+    ],
+    [
+     4.7,
+     4.6,
+     18.4,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.0,
+     "t1": 4.7,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "ALL POWER",
+     "color": "#ff4d4d",
+     "w": 340,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.7,
+     "t1": 4.7,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "BACK AT YOU",
+     "color": "#ff4d4d",
+     "w": 380,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.4,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 2.0,
+    "text": "RUSHED",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 130
+   }
+  },
+  {
+   "t0": 4.7,
+   "t1": 13.65,
+   "tag": {
+    "text": "PATIENCE",
+    "color": "#7dff9a",
+    "w": 400
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       12.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.4,
+       8.8
+      ],
+      [
+       1.3,
+       3.2,
+       2.6
+      ],
+      [
+       3.2,
+       3.2,
+       2.6
+      ],
+      [
+       4.2,
+       3.6,
+       4.6
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.6,
+       8.8
+      ],
+      [
+       3.0,
+       6.6,
+       8.8
+      ],
+      [
+       3.9,
+       7.2,
+       3.4
+      ],
+      [
+       5.4,
+       7.2,
+       3.4
+      ],
+      [
+       6.0,
+       6.0,
+       5.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     12.4,
+     1.0,
+     0
+    ],
+    [
+     0.15,
+     4.0,
+     12.4,
+     1.0,
+     2.8
+    ],
+    [
+     1.4,
+     3.2,
+     2.4,
+     0.3,
+     0
+    ],
+    [
+     1.9,
+     3.2,
+     2.6,
+     0.9,
+     0
+    ],
+    [
+     2.0,
+     3.2,
+     2.6,
+     0.9,
+     1.6
+    ],
+    [
+     3.0,
+     6.8,
+     12.4,
+     0.9,
+     0
+    ],
+    [
+     3.15,
+     6.8,
+     12.4,
+     0.9,
+     0
+    ],
+    [
+     3.2,
+     6.8,
+     12.4,
+     0.9,
+     0.5
+    ],
+    [
+     4.1,
+     7.2,
+     3.6,
+     0.8,
+     0
+    ],
+    [
+     4.4,
+     7.2,
+     3.6,
+     0.8,
+     0
+    ],
+    [
+     4.5,
+     7.2,
+     3.6,
+     0.8,
+     1.6
+    ],
+    [
+     5.5,
+     4.2,
+     12.0,
+     0.9,
+     0
+    ],
+    [
+     5.65,
+     4.2,
+     12.0,
+     0.9,
+     0
+    ],
+    [
+     5.7,
+     4.2,
+     12.0,
+     0.9,
+     0.4
+    ],
+    [
+     6.5,
+     5.0,
+     3.4,
+     0.3,
+     0
+    ],
+    [
+     9.5,
+     5.0,
+     3.4,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.3,
+     "t1": 3.0,
+     "at": [
+      3.2,
+      5.2
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "MOVE THEM",
+     "color": "#ffb347",
+     "w": 360,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.8,
+     "t1": 4.0,
+     "at": "n2",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "WEAK BALL",
+     "color": "#7dff9a",
+     "w": 340,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 5.5,
+     "t1": 7.4,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "FINISH",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "marks": [
+    {
+     "t": 6.5,
+     "at": [
+      5.0,
+      3.4
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.5,
+     "parts": [
+      [
+       "MOVE ",
+       "#7dff9a"
+      ],
+      [
+       "THEM",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2.9,
+     "parts": [
+      [
+       "WAIT FOR ",
+       "#7dff9a"
+      ],
+      [
+       "THE WEAK BALL",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 5.3,
+     "parts": [
+      [
+       "THEN ",
+       "#7dff9a"
+      ],
+      [
+       "FINISH",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 6.3,
+    "text": "PATIENCE WINS",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 96
+   }
+  }
+ ],
+ "end": {
+  "t0": 13.65,
+  "lines": [
+   {
+    "parts": [
+     [
+      "STOP RUSHING",
+      "#fff"
+     ]
+    ],
+    "y": 820,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "THE FINISH.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 950,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "MOVE THEM FIRST. THEN FINISH.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1075,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "whoosh"
+  ],
+  [
+   1.0,
+   "pop"
+  ],
+  [
+   1.6,
+   "thud"
+  ],
+  [
+   2.4,
+   "thud"
+  ],
+  [
+   4.85,
+   "whoosh"
+  ],
+  [
+   6.1,
+   "thud"
+  ],
+  [
+   7.9,
+   "thud"
+  ],
+  [
+   10.4,
+   "pop"
+  ],
+  [
+   11.2,
+   "ding"
+  ],
+  [
+   13.65,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Stop rushing the finish."
+  ],
+  [
+   2.03,
+   "Rush the winner, and the ball comes back."
+  ],
+  [
+   4.85,
+   "At beginner level, most points end in an error, not a winner."
+  ],
+  [
+   8.68,
+   "So move them first, and wait for the weak ball."
+  ],
+  [
+   11.94,
+   "Then pick your moment."
+  ],
+  [
+   13.75,
+   "Stop rushing the finish."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.2,
+   "t1": 0.79,
+   "words": [
+    "STOP",
+    "RUSHING"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 0.79,
+   "t1": 1.33,
+   "words": [
+    "THE",
+    "FINISH."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 2.03,
+   "t1": 2.77,
+   "words": [
+    "RUSH",
+    "THE",
+    "WINNER,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 2.77,
+   "t1": 3.33,
+   "words": [
+    "AND",
+    "THE",
+    "BALL"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 3.33,
+   "t1": 3.85,
+   "words": [
+    "COMES",
+    "BACK."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 4.85,
+   "t1": 5.72,
+   "words": [
+    "AT",
+    "BEGINNER",
+    "LEVEL,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 5.72,
+   "t1": 6.45,
+   "words": [
+    "MOST",
+    "POINTS",
+    "END"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 6.45,
+   "t1": 7.04,
+   "words": [
+    "IN",
+    "AN",
+    "ERROR,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 7.04,
+   "t1": 7.68,
+   "words": [
+    "NOT",
+    "A",
+    "WINNER."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 8.68,
+   "t1": 9.29,
+   "words": [
+    "SO",
+    "MOVE",
+    "THEM"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 9.29,
+   "t1": 10.05,
+   "words": [
+    "FIRST,",
+    "AND",
+    "WAIT"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.05,
+   "t1": 10.42,
+   "words": [
+    "FOR",
+    "THE"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.42,
+   "t1": 10.94,
+   "words": [
+    "WEAK",
+    "BALL."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 11.94,
+   "t1": 12.38,
+   "words": [
+    "THEN",
+    "PICK"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 12.38,
+   "t1": 12.95,
+   "words": [
+    "YOUR",
+    "MOMENT."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 13.75,
+   "t1": 14.34,
+   "words": [
+    "STOP",
+    "RUSHING"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 14.34,
+   "t1": 14.88,
+   "words": [
+    "THE",
+    "FINISH."
+   ],
+   "size": 64,
+   "y": 1290
+  }
+ ]
+}
