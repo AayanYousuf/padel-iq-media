@@ -947,6 +947,61 @@
    "hook": "Third deuce. Who wins the game?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-24",
+   "id": "finish-too-early",
+   "look": "4 3D explainer with subtitles (voiced, chill)",
+   "topic": "patience: do not rush the finish, move them first, finish on the weak ball",
+   "slot": "08:00",
+   "source": "LTA Padel, why placement beats power; PadelPoint, guide to building the point; padel-rules.pages.dev, doubles tactics",
+   "hook": "Stop rushing the finish",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-24",
+   "id": "net-cord-play-on",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "rule: net cord in a rally that drops in your court is a good ball, only a serve is replayed",
+   "slot": "10:30",
+   "source": "FIP Rules of Padel rules 14 e and 9.1 a; LTA Padel, official rules explained",
+   "hook": "It clips the net. Keep playing",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-24",
+   "id": "ball-splits-call-let",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "rule: a split ball is a let, call it at once or lose the right to it (FIP 10.1 a, e)",
+   "slot": "13:00",
+   "source": "FIP Rules of Padel rule 10.1; padel-rules.pages.dev, faults and lets",
+   "hook": "POV: the ball splits",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-24",
+   "id": "tom-priya-not-ready",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: no not ready call after an attempt to return the serve; say it before the serve (FIP 6.10, 6.11)",
+   "slot": "16:00",
+   "source": "FIP Rules of Padel rules 6.10 and 6.11; padel-rules.pages.dev, faults and lets",
+   "hook": "Tom swings. Then not ready. Fair?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-24",
+   "id": "ball-stuck-on-the-wall",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "rule: ball bounces in their court then rests on top of the wall or sticks in a mesh hole, point to the hitter (FIP 15.1)",
+   "slot": "19:00",
+   "source": "FIP Rules of Padel rule 15.1; padel-rules.pages.dev, faults and lets",
+   "hook": "It rests on top of the wall. Whose point?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }
