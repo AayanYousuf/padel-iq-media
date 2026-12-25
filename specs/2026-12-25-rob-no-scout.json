@@ -1,0 +1,672 @@
+{
+ "id": "rob-no-scout",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 16.3,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2502,
+ "source": "HEAD, padel tactics to improve your game (early in the match test shots to find weaknesses, backhands are usually weaker than forehands); PadelAddict, how to defend a left-handed player (use the warm-up to observe your opponents' strengths)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.4,
+     18.2
+    ],
+    [
+     16.3,
+     3.4,
+     18.2
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     18.4
+    ],
+    [
+     16.3,
+     7.0,
+     18.4
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     2.4
+    ],
+    [
+     16.3,
+     6.8,
+     2.4
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.0,
+     2.8
+    ],
+    [
+     16.3,
+     3.0,
+     2.8
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.4,
+   18.0,
+   1.0,
+   0
+  ],
+  [
+   3.01,
+   3.4,
+   18.0,
+   1.0,
+   2.4
+  ],
+  [
+   4.21,
+   6.8,
+   3.4,
+   0.8,
+   0
+  ],
+  [
+   4.26,
+   6.8,
+   3.4,
+   0.8,
+   0.2
+  ],
+  [
+   5.11,
+   3.4,
+   16.8,
+   0.5,
+   0
+  ],
+  [
+   5.69,
+   3.4,
+   16.8,
+   0.5,
+   0
+  ],
+  [
+   5.74,
+   3.4,
+   18.0,
+   1.0,
+   0
+  ],
+  [
+   10.37,
+   3.4,
+   18.0,
+   1.0,
+   2.4
+  ],
+  [
+   11.57,
+   3.0,
+   3.4,
+   0.6,
+   0
+  ],
+  [
+   11.62,
+   3.0,
+   3.4,
+   0.6,
+   1.0
+  ],
+  [
+   12.37,
+   3.2,
+   9.6,
+   0.3,
+   0
+  ],
+  [
+   16.3,
+   3.2,
+   9.7,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 13.44,
+   "text": "ROB REPORT #15",
+   "color": "lime",
+   "w": 400
+  }
+ ],
+ "paths": [
+  {
+   "t0": 3.01,
+   "t1": 4.21,
+   "t2": 5.64,
+   "pts": [
+    [
+     3.4,
+     18.0
+    ],
+    [
+     5.2,
+     10.0
+    ],
+    [
+     6.8,
+     3.4
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 4.26,
+   "t1": 5.11,
+   "t2": 5.64,
+   "pts": [
+    [
+     6.8,
+     3.4
+    ],
+    [
+     5.0,
+     10.0
+    ],
+    [
+     3.4,
+     16.8
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 10.37,
+   "t1": 11.57,
+   "t2": 13.54,
+   "pts": [
+    [
+     3.4,
+     18.0
+    ],
+    [
+     3.2,
+     10.0
+    ],
+    [
+     3.0,
+     3.4
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 5.99,
+   "t1": 10.07,
+   "pts": [
+    [
+     5.6,
+     0.6
+    ],
+    [
+     8.2,
+     0.6
+    ],
+    [
+     8.2,
+     4.2
+    ],
+    [
+     5.6,
+     4.2
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 7.99,
+   "t1": 10.07,
+   "pts": [
+    [
+     1.8,
+     0.6
+    ],
+    [
+     4.4,
+     0.6
+    ],
+    [
+     4.4,
+     4.2
+    ],
+    [
+     1.8,
+     4.2
+    ]
+   ],
+   "color": "warn"
+  },
+  {
+   "t0": 10.27,
+   "t1": 13.54,
+   "pts": [
+    [
+     1.8,
+     0.6
+    ],
+    [
+     4.4,
+     0.6
+    ],
+    [
+     4.4,
+     4.2
+    ],
+    [
+     1.8,
+     4.2
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 5.21,
+   "t1": 5.64,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 12.47,
+   "t1": 13.54,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.31,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #15\nTHE NO SCOUT",
+   "kind": "sticker",
+   "size": 72,
+   "w": 680,
+   "color": "lime"
+  },
+  {
+   "t0": 3.11,
+   "t1": 4.21,
+   "at": "n1",
+   "text": "Just hit it!",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 4.31,
+   "t1": 5.11,
+   "at": "f1",
+   "text": "Thanks, Rob.",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 7.79,
+   "t1": 10.37,
+   "at": "n1",
+   "text": "Her backhand wobbles.",
+   "kind": "think",
+   "w": 560,
+   "dy": 130
+  },
+  {
+   "t0": 11.67,
+   "t1": 13.54,
+   "at": "f2",
+   "text": "Not my backhand!",
+   "kind": "say",
+   "w": 520,
+   "dy": -130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 4.41,
+   "t1": 5.64,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "NO SCOUTING: SAME BALL",
+   "color": "bad",
+   "w": 780
+  },
+  {
+   "t0": 5.99,
+   "t1": 10.07,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "WATCH THE WARM-UP",
+   "color": "good",
+   "w": 720
+  },
+  {
+   "t0": 10.47,
+   "t1": 13.54,
+   "at": [
+    5,
+    10.8
+   ],
+   "text": "FIND THE WEAKER BACKHAND",
+   "color": "good",
+   "w": 800
+  }
+ ],
+ "flashes": [
+  5.74
+ ],
+ "end": {
+  "t0": 13.54,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SCOUT FIRST.",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "TEST BOTH SIDES.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "WATCH THE WARM-UP",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1110,
+    "size": 44
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   3.01,
+   "whoosh"
+  ],
+  [
+   4.21,
+   "thud"
+  ],
+  [
+   5.11,
+   "thud"
+  ],
+  [
+   5.74,
+   "whoosh"
+  ],
+  [
+   7.79,
+   "tick"
+  ],
+  [
+   10.37,
+   "whoosh"
+  ],
+  [
+   11.57,
+   "thud"
+  ],
+  [
+   12.37,
+   "ding"
+  ],
+  [
+   13.54,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob skips the warm-up, so he scouts nothing."
+  ],
+  [
+   2.71,
+   "Every ball goes to the same player, and it comes straight back."
+  ],
+  [
+   5.79,
+   "Fix it. Watch the warm-up. Test both sides early."
+  ],
+  [
+   10.17,
+   "Backhands are usually weaker. Find out whose."
+  ],
+  [
+   13.64,
+   "Rob. Scout first."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.85,
+   "words": [
+    "ROB",
+    "SKIPS",
+    "THE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 0.85,
+   "t1": 1.61,
+   "words": [
+    "WARM-UP,",
+    "SO",
+    "HE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.61,
+   "t1": 2.41,
+   "words": [
+    "SCOUTS",
+    "NOTHING."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.71,
+   "t1": 3.4,
+   "words": [
+    "EVERY",
+    "BALL",
+    "GOES"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.4,
+   "t1": 3.93,
+   "words": [
+    "TO",
+    "THE",
+    "SAME"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.93,
+   "t1": 4.58,
+   "words": [
+    "PLAYER,",
+    "AND",
+    "IT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.58,
+   "t1": 5.49,
+   "words": [
+    "COMES",
+    "STRAIGHT",
+    "BACK."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.79,
+   "t1": 6.93,
+   "words": [
+    "FIX",
+    "IT.",
+    "WATCH"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.93,
+   "t1": 8.4,
+   "words": [
+    "THE",
+    "WARM-UP.",
+    "TEST"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.87,
+   "words": [
+    "BOTH",
+    "SIDES",
+    "EARLY."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.17,
+   "t1": 11.69,
+   "words": [
+    "BACKHANDS",
+    "ARE",
+    "USUALLY"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.69,
+   "t1": 12.86,
+   "words": [
+    "WEAKER.",
+    "FIND",
+    "OUT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.86,
+   "t1": 13.34,
+   "words": [
+    "WHOSE."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}

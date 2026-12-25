@@ -1,0 +1,859 @@
+{
+ "id": "lefty-middle",
+ "engine": "engine.html",
+ "format": "myth",
+ "duration": 17.1,
+ "fps": 30,
+ "music": "chill",
+ "seed": 2503,
+ "source": "Padel USA, how to play against a lefty (avoid giving a lefty too many balls in the centre, aim deep at the backhand); PadelAddict, how to defend a left-handed player (right and left hander both use the forehand in the middle, the lefty's backhand is against the glass so play to the sides); Padel Magazine, tips from Jon Sanz (do not overload the centre, target the backhand side); LTA Padel, padel match tactics (the middle is the safe default against most pairs)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      16.5
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      15.3
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      6.6
+     ]
+    ],
+    "skin": 0,
+    "lefty": true
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      6.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.0,
+    16.5,
+    1.2,
+    0
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.57,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.3
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       6.6
+      ]
+     ],
+     "skin": 0,
+     "lefty": true
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     16.5,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     7.0,
+     16.5,
+     1.2,
+     2.2
+    ],
+    [
+     1.5,
+     5.0,
+     4.0,
+     0.3,
+     0
+    ],
+    [
+     2.3,
+     5.0,
+     1.8,
+     0.8,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.57,
+     "at": "f1",
+     "dz": 0,
+     "dy": 55,
+     "text": "LEFTY",
+     "color": "#d6f23a",
+     "w": 200,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 3.57,
+   "t1": 7.73,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.3
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       6.6
+      ]
+     ],
+     "skin": 0,
+     "lefty": true
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     16.5,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     7.0,
+     16.5,
+     1.2,
+     2.2
+    ],
+    [
+     1.5,
+     5.0,
+     4.0,
+     0.3,
+     0
+    ],
+    [
+     2.3,
+     5.0,
+     1.8,
+     0.8,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 240
+   },
+   "labels": [
+    {
+     "t0": 2.1,
+     "t1": 4.16,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "FOREHAND",
+     "color": "#ff4d4d",
+     "w": 320,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.3,
+     "t1": 4.16,
+     "at": "f2",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "FOREHAND",
+     "color": "#ff4d4d",
+     "w": 320,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 4.16,
+     "pts": [
+      [
+       4.0,
+       0.3
+      ],
+      [
+       6.0,
+       0.3
+      ],
+      [
+       6.0,
+       9.7
+      ],
+      [
+       4.0,
+       9.7
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.1,
+     "at": [
+      5.0,
+      4.0
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0
+    }
+   ]
+  },
+  {
+   "t0": 7.73,
+   "t1": 15.31,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       16.5
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.3
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       6.6
+      ]
+     ],
+     "skin": 0,
+     "lefty": true
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     16.5,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     7.0,
+     16.5,
+     1.2,
+     2.6
+    ],
+    [
+     1.7,
+     1.2,
+     2.8,
+     0.3,
+     0
+    ],
+    [
+     2.6,
+     0.6,
+     1.2,
+     0.9,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 240
+   },
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 7.58,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "BACKHAND",
+     "color": "#7dff9a",
+     "w": 340,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.6,
+     "t1": 7.58,
+     "at": [
+      4.6,
+      9.2
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "DEEP, NEAR THE GLASS",
+     "color": "#7dff9a",
+     "w": 640,
+     "h": 72,
+     "size": 38
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 7.58,
+     "pts": [
+      [
+       0.3,
+       0.3
+      ],
+      [
+       3.0,
+       0.3
+      ],
+      [
+       3.0,
+       5.0
+      ],
+      [
+       0.3,
+       5.0
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.8,
+     "at": [
+      0.8,
+      1.6
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0
+    }
+   ],
+   "stamp": {
+    "t": 1.9,
+    "text": "DEEP BACKHAND",
+    "color": "#7dff9a",
+    "y": 1000,
+    "size": 90
+   }
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.22,
+   "parts": [
+    [
+     "ALWAYS AIM",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 110
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.22,
+   "parts": [
+    [
+     "DOWN THE ",
+     "#fff"
+    ],
+    [
+     "MIDDLE?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 735,
+   "size": 120
+  },
+  {
+   "t0": 0.4,
+   "t1": 3.22,
+   "parts": [
+    [
+     "VS A LEFTY",
+     "#ffb347"
+    ]
+   ],
+   "y": 880,
+   "size": 110
+  },
+  {
+   "t0": 3.77,
+   "t1": 5.57,
+   "parts": [
+    [
+     "\"THE MIDDLE",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 100
+  },
+  {
+   "t0": 3.97,
+   "t1": 5.57,
+   "parts": [
+    [
+     "IS ALWAYS SAFE\"",
+     "#ffb347"
+    ]
+   ],
+   "y": 765,
+   "size": 100
+  }
+ ],
+ "end": {
+  "t0": 15.31,
+  "lines": [
+   {
+    "parts": [
+     [
+      "DON'T OVERLOAD",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "THE MIDDLE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "GO DEEP TO THE LEFTY'S BACKHAND",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1060,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   1.7,
+   "thud"
+  ],
+  [
+   3.57,
+   "pop"
+  ],
+  [
+   5.07,
+   "thud"
+  ],
+  [
+   7.73,
+   "chime"
+  ],
+  [
+   9.43,
+   "thud"
+  ],
+  [
+   9.63,
+   "ding"
+  ],
+  [
+   15.31,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Always aim down the middle? Not against a lefty."
+  ],
+  [
+   3.62,
+   "Myth. A right hander and a left hander both have a forehand in the middle."
+  ],
+  [
+   7.78,
+   "Fact. Go deep to the lefty's backhand, near the side glass."
+  ],
+  [
+   11.99,
+   "The middle is a default. This pair is the exception."
+  ],
+  [
+   15.41,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.19,
+   "words": [
+    "ALWAYS",
+    "AIM",
+    "DOWN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.19,
+   "t1": 2.22,
+   "words": [
+    "THE",
+    "MIDDLE?",
+    "NOT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.22,
+   "t1": 3.32,
+   "words": [
+    "AGAINST",
+    "A",
+    "LEFTY."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.62,
+   "t1": 4.34,
+   "words": [
+    "MYTH.",
+    "A",
+    "RIGHT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.34,
+   "t1": 5.01,
+   "words": [
+    "HANDER",
+    "AND",
+    "A"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.01,
+   "t1": 5.88,
+   "words": [
+    "LEFT",
+    "HANDER",
+    "BOTH"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.88,
+   "t1": 6.71,
+   "words": [
+    "HAVE",
+    "A",
+    "FOREHAND"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.71,
+   "t1": 7.48,
+   "words": [
+    "IN",
+    "THE",
+    "MIDDLE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.78,
+   "t1": 8.69,
+   "words": [
+    "FACT.",
+    "GO",
+    "DEEP"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.69,
+   "t1": 9.67,
+   "words": [
+    "TO",
+    "THE",
+    "LEFTY'S"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.67,
+   "t1": 10.91,
+   "words": [
+    "BACKHAND,",
+    "NEAR",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.91,
+   "t1": 11.69,
+   "words": [
+    "SIDE",
+    "GLASS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.99,
+   "t1": 12.81,
+   "words": [
+    "THE",
+    "MIDDLE",
+    "IS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.81,
+   "t1": 13.76,
+   "words": [
+    "A",
+    "DEFAULT.",
+    "THIS"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.76,
+   "t1": 14.46,
+   "words": [
+    "PAIR",
+    "IS",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.46,
+   "t1": 15.11,
+   "words": [
+    "EXCEPTION."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.41,
+   "t1": 15.93,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.93,
+   "t1": 16.49,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

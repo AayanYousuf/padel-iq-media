@@ -1,0 +1,661 @@
+{
+ "id": "drive-or-lob",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 16.3,
+ "fps": 30,
+ "music": "driven",
+ "seed": 2501,
+ "source": "Padel Browser, padel strategy for intermediate players (from the back a hard drive only works if it lands at a net player's feet, anything higher is a free volley; lob when opponents are at the net); Red Bull, how to master the padel lob (lob when opponents are at the net to push them back and move forward); LTA Padel, tips to play and improve padel lobs (use the lob to counter opponents at the net, it pushes them back and gives you time to move forward)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.2,
+     16.8
+    ],
+    [
+     8.75,
+     3.2,
+     16.8
+    ],
+    [
+     10.05,
+     3.2,
+     12.2
+    ],
+    [
+     16.3,
+     3.2,
+     12.2
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     6.8,
+     17.0
+    ],
+    [
+     8.75,
+     6.8,
+     17.0
+    ],
+    [
+     10.05,
+     6.8,
+     12.2
+    ],
+    [
+     16.3,
+     6.8,
+     12.2
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     7.8
+    ],
+    [
+     8.45,
+     3.2,
+     7.8
+    ],
+    [
+     9.65,
+     3.0,
+     3.4
+    ],
+    [
+     16.3,
+     3.0,
+     3.4
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     7.6
+    ],
+    [
+     8.45,
+     6.8,
+     7.6
+    ],
+    [
+     9.65,
+     6.8,
+     3.6
+    ],
+    [
+     16.3,
+     6.8,
+     3.6
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.2,
+   16.8,
+   1.0,
+   0
+  ],
+  [
+   1.2,
+   3.2,
+   16.8,
+   1.0,
+   0.15
+  ],
+  [
+   2.0,
+   3.2,
+   8.4,
+   1.3,
+   0
+  ],
+  [
+   2.05,
+   3.2,
+   8.4,
+   1.3,
+   0.3
+  ],
+  [
+   2.9,
+   5.0,
+   16.8,
+   0.3,
+   0
+  ],
+  [
+   3.02,
+   5.0,
+   16.8,
+   0.3,
+   0
+  ],
+  [
+   3.07,
+   3.2,
+   16.8,
+   1.0,
+   0
+  ],
+  [
+   3.52,
+   3.2,
+   16.8,
+   1.0,
+   0.1
+  ],
+  [
+   4.32,
+   3.2,
+   8.4,
+   0.1,
+   0
+  ],
+  [
+   4.42,
+   3.3,
+   8.4,
+   0.1,
+   0.5
+  ],
+  [
+   5.32,
+   3.6,
+   11.0,
+   0.2,
+   0
+  ],
+  [
+   7.35,
+   3.6,
+   11.0,
+   0.2,
+   0
+  ],
+  [
+   7.4,
+   3.2,
+   16.8,
+   1.0,
+   0
+  ],
+  [
+   7.95,
+   3.2,
+   16.8,
+   1.0,
+   5.5
+  ],
+  [
+   9.45,
+   4.6,
+   1.8,
+   0.2,
+   0
+  ],
+  [
+   9.55,
+   4.6,
+   1.8,
+   0.2,
+   0.6
+  ],
+  [
+   16.3,
+   4.2,
+   1.6,
+   0.1,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 1.1,
+   "t1": 2.97,
+   "text": "FREE VOLLEY",
+   "color": "bad",
+   "w": 400
+  },
+  {
+   "t0": 3.07,
+   "t1": 7.3,
+   "text": "AT THEIR FEET",
+   "color": "good",
+   "w": 460
+  },
+  {
+   "t0": 7.4,
+   "t1": 14.54,
+   "text": "OR LOB",
+   "color": "good",
+   "w": 340
+  }
+ ],
+ "paths": [
+  {
+   "t0": 1.2,
+   "t1": 2.0,
+   "t2": 2.97,
+   "pts": [
+    [
+     3.2,
+     16.8
+    ],
+    [
+     3.2,
+     12.6
+    ],
+    [
+     3.2,
+     8.4
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 2.05,
+   "t1": 2.9,
+   "t2": 2.97,
+   "pts": [
+    [
+     3.2,
+     8.4
+    ],
+    [
+     4.0,
+     12.6
+    ],
+    [
+     5.0,
+     16.8
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 3.52,
+   "t1": 4.32,
+   "t2": 7.3,
+   "pts": [
+    [
+     3.2,
+     16.8
+    ],
+    [
+     3.2,
+     12.6
+    ],
+    [
+     3.2,
+     8.4
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 7.95,
+   "t1": 9.45,
+   "t2": 14.64,
+   "pts": [
+    [
+     3.2,
+     16.8
+    ],
+    [
+     3.6,
+     9.0
+    ],
+    [
+     4.6,
+     1.8
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 1.0,
+   "t1": 2.97,
+   "pts": [
+    [
+     2.0,
+     7.0
+    ],
+    [
+     4.4,
+     7.0
+    ],
+    [
+     4.4,
+     9.2
+    ],
+    [
+     2.0,
+     9.2
+    ]
+   ],
+   "color": "bad"
+  },
+  {
+   "t0": 3.52,
+   "t1": 7.3,
+   "pts": [
+    [
+     2.0,
+     7.0
+    ],
+    [
+     4.4,
+     7.0
+    ],
+    [
+     4.4,
+     9.2
+    ],
+    [
+     2.0,
+     9.2
+    ]
+   ],
+   "color": "good"
+  },
+  {
+   "t0": 8.55,
+   "t1": 14.64,
+   "pts": [
+    [
+     3.0,
+     0.6
+    ],
+    [
+     6.4,
+     0.6
+    ],
+    [
+     6.4,
+     3.6
+    ],
+    [
+     3.0,
+     3.6
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 3.0,
+   "t1": 2.97,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 4.62,
+   "t1": 7.3,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  },
+  {
+   "t": 9.65,
+   "t1": 14.64,
+   "at": "n2",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 2.0,
+   "t1": 2.9,
+   "at": "f1",
+   "text": "Free volley!",
+   "kind": "say",
+   "w": 420,
+   "dy": -130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.42,
+   "t1": 7.3,
+   "at": [
+    7.2,
+    4.4
+   ],
+   "text": "#1 DRIVE AT THEIR FEET",
+   "color": "good",
+   "w": 760
+  },
+  {
+   "t0": 5.52,
+   "t1": 7.3,
+   "at": [
+    7.6,
+    5.9
+   ],
+   "text": "#2 HIGHER: FREE VOLLEY",
+   "color": "bad",
+   "w": 720
+  },
+  {
+   "t0": 7.65,
+   "t1": 14.64,
+   "at": [
+    8.0,
+    5.2
+   ],
+   "text": "#1 NO FEET? LOB",
+   "color": "good",
+   "w": 620
+  },
+  {
+   "t0": 8.85,
+   "t1": 14.64,
+   "at": [
+    8.0,
+    6.7
+   ],
+   "text": "#2 PUSH THEM BACK",
+   "color": "good",
+   "w": 620
+  },
+  {
+   "t0": 9.85,
+   "t1": 14.64,
+   "at": [
+    8.0,
+    8.2
+   ],
+   "text": "#3 MOVE UP TOGETHER",
+   "color": "good",
+   "w": 700
+  }
+ ],
+ "flashes": [
+  3.07,
+  7.4
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.72,
+   "parts": [
+    [
+     "DRIVE AT THEM?",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.15,
+   "t1": 2.72,
+   "parts": [
+    [
+     "THINK AGAIN.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 130
+  }
+ ],
+ "end": {
+  "t0": 14.64,
+  "lines": [
+   {
+    "parts": [
+     [
+      "FEET",
+      "#fff"
+     ]
+    ],
+    "y": 760,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "OR LOB.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 900,
+    "size": 130
+   },
+   {
+    "parts": [
+     [
+      "NOTHING IN BETWEEN",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1030,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.2,
+   "pop"
+  ],
+  [
+   1.2,
+   "whoosh"
+  ],
+  [
+   2.0,
+   "thud"
+  ],
+  [
+   2.9,
+   "thud"
+  ],
+  [
+   3.07,
+   "whoosh"
+  ],
+  [
+   3.52,
+   "whoosh"
+  ],
+  [
+   4.32,
+   "thud"
+  ],
+  [
+   7.4,
+   "whoosh"
+  ],
+  [
+   7.95,
+   "pop"
+  ],
+  [
+   9.45,
+   "thud"
+  ],
+  [
+   9.65,
+   "ding"
+  ],
+  [
+   14.64,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.2,
+   "Drive it at the net pair? Think again."
+  ],
+  [
+   3.12,
+   "A drive only works at their feet. Higher, and it is a free volley."
+  ],
+  [
+   7.45,
+   "No feet? Lob. It pushes them back, and you move up."
+  ],
+  [
+   12.0,
+   "Feet or lob. Nothing in between."
+  ],
+  [
+   14.74,
+   "Send this to your partner."
+  ]
+ ]
+}

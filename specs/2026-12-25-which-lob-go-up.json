@@ -1,0 +1,895 @@
+{
+ "id": "which-lob-go-up",
+ "engine": "engine.html",
+ "format": "explainer",
+ "duration": 16.8,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2504,
+ "source": "Padel Browser, how to take the net in padel, the subida (follow a deep cross court lob forward, do not go after a short or flat lob, decide together, either both go up or neither); Red Bull, how to master the padel lob (after your lob, if the opponent turns and runs to the glass move up to the net, if they stay facing you ready to smash hold your position); HEAD, padel tactics (do not rush to the net on every half chance, stay back until the moment is right)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      15.5
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      15.5
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      7.2
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      7.8
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    4.0,
+    15.5,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.9,
+   "parts": [
+    [
+     "STOP CHARGING",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.2,
+   "t1": 1.9,
+   "parts": [
+    [
+     "THE NET.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 130
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6.56,
+   "accent": "#ff4d4d",
+   "tag": {
+    "text": "RUSHING",
+    "color": "#ff4d4d",
+    "w": 360
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.5
+      ],
+      [
+       0.6,
+       4.0,
+       15.5
+      ],
+      [
+       1.8,
+       4.0,
+       11.6
+      ],
+      [
+       6.56,
+       4.0,
+       11.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.5
+      ],
+      [
+       0.6,
+       7.0,
+       15.5
+      ],
+      [
+       1.8,
+       7.0,
+       11.6
+      ],
+      [
+       6.56,
+       7.0,
+       11.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       7.2
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       7.8
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     15.5,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     4.0,
+     15.5,
+     1.0,
+     3.0
+    ],
+    [
+     1.7,
+     4.0,
+     6.4,
+     0.4,
+     0
+    ],
+    [
+     1.9,
+     4.0,
+     6.4,
+     1.8,
+     0
+    ],
+    [
+     2.0,
+     4.0,
+     6.4,
+     1.8,
+     0.2
+    ],
+    [
+     2.6,
+     4.4,
+     12.4,
+     0.1,
+     0
+    ],
+    [
+     3.0,
+     4.8,
+     18.6,
+     0.8,
+     0
+    ],
+    [
+     6.56,
+     4.8,
+     18.6,
+     0.6,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 6.56,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.9,
+     "t1": 6.56,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "CHARGING",
+     "color": "#ff4d4d",
+     "w": 340,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.9,
+     "t1": 6.56,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "SMASH",
+     "color": "#ffb347",
+     "w": 260,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.25,
+     "t1": 6.56,
+     "at": [
+      5.0,
+      13.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "SHORT LOB: STAY BACK",
+     "color": "#ffb347",
+     "w": 700,
+     "h": 72,
+     "size": 38
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.7,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 2.2,
+    "text": "SMASHED",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 120
+   }
+  },
+  {
+   "t0": 6.56,
+   "t1": 14.99,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "DEEP LOB",
+    "color": "#7dff9a",
+    "w": 400
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       4.0,
+       15.5
+      ],
+      [
+       1.5,
+       4.0,
+       15.5
+      ],
+      [
+       2.8,
+       4.0,
+       11.8
+      ],
+      [
+       8.43,
+       4.0,
+       11.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       15.5
+      ],
+      [
+       1.5,
+       7.0,
+       15.5
+      ],
+      [
+       2.8,
+       7.0,
+       11.8
+      ],
+      [
+       8.43,
+       7.0,
+       11.8
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       7.2
+      ],
+      [
+       0.9,
+       3.6,
+       7.2
+      ],
+      [
+       2.0,
+       3.8,
+       2.4
+      ],
+      [
+       8.43,
+       3.8,
+       2.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       7.8
+      ],
+      [
+       0.9,
+       6.8,
+       7.8
+      ],
+      [
+       2.0,
+       6.8,
+       2.6
+      ],
+      [
+       8.43,
+       6.8,
+       2.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     4.0,
+     15.5,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     4.0,
+     15.5,
+     1.0,
+     5.8
+    ],
+    [
+     1.9,
+     4.4,
+     1.5,
+     0.2,
+     0
+    ],
+    [
+     8.43,
+     4.4,
+     1.5,
+     0.2,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 3.35,
+     "t1": 6.63,
+     "at": [
+      5.0,
+      7.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "FACING YOU? HOLD",
+     "color": "#ffb347",
+     "w": 640,
+     "h": 72,
+     "size": 38
+    },
+    {
+     "t0": 1.0,
+     "t1": 8.43,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "TURN AND RUN",
+     "color": "#7dff9a",
+     "w": 460,
+     "h": 72,
+     "size": 38
+    },
+    {
+     "t0": 6.83,
+     "t1": 8.43,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "BOTH UP",
+     "color": "#7dff9a",
+     "w": 300,
+     "h": 72,
+     "size": 44
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.5,
+     "parts": [
+      [
+       "DEEP ",
+       "#7dff9a"
+      ],
+      [
+       "LOB",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.5,
+     "parts": [
+      [
+       "THEY ",
+       "#7dff9a"
+      ],
+      [
+       "TURN AND RUN",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 7.03,
+     "parts": [
+      [
+       "BOTH ",
+       "#7dff9a"
+      ],
+      [
+       "GO UP",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.0,
+     "at": "n2",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 2.3,
+    "text": "NET WON",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 110
+   }
+  }
+ ],
+ "end": {
+  "t0": 14.99,
+  "lines": [
+   {
+    "parts": [
+     [
+      "GO UP BEHIND",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "THE DEEP LOB.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "SHORT LOB? STAY BACK. BOTH OR NEITHER.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1060,
+    "size": 30
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   1.7,
+   "thud"
+  ],
+  [
+   2.0,
+   "pop"
+  ],
+  [
+   2.7,
+   "thud"
+  ],
+  [
+   6.56,
+   "whoosh"
+  ],
+  [
+   6.86,
+   "pop"
+  ],
+  [
+   8.46,
+   "thud"
+  ],
+  [
+   9.56,
+   "ding"
+  ],
+  [
+   14.99,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Stop charging the net after every lob."
+  ],
+  [
+   2.4,
+   "A short or flat lob? Stay back, because they can smash it."
+  ],
+  [
+   6.61,
+   "Go up behind a deep lob, once they turn and run to the glass."
+  ],
+  [
+   10.01,
+   "If they stay facing you, ready to smash, hold your position."
+  ],
+  [
+   13.39,
+   "Both go up, or neither."
+  ],
+  [
+   15.09,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.0,
+   "words": [
+    "STOP",
+    "CHARGING",
+    "THE"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 1.0,
+   "t1": 1.76,
+   "words": [
+    "NET",
+    "AFTER",
+    "EVERY"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 1.76,
+   "t1": 2.0,
+   "words": [
+    "LOB."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.11,
+   "words": [
+    "A",
+    "SHORT",
+    "OR"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 3.11,
+   "t1": 4.08,
+   "words": [
+    "FLAT",
+    "LOB?",
+    "STAY"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 4.08,
+   "t1": 5.31,
+   "words": [
+    "BACK,",
+    "BECAUSE",
+    "THEY"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 5.31,
+   "t1": 6.22,
+   "words": [
+    "CAN",
+    "SMASH",
+    "IT."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 6.61,
+   "t1": 7.24,
+   "words": [
+    "GO",
+    "UP",
+    "BEHIND"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 7.24,
+   "t1": 7.82,
+   "words": [
+    "A",
+    "DEEP",
+    "LOB,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 7.82,
+   "t1": 8.55,
+   "words": [
+    "ONCE",
+    "THEY",
+    "TURN"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 8.55,
+   "t1": 9.08,
+   "words": [
+    "AND",
+    "RUN",
+    "TO"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 9.08,
+   "t1": 9.61,
+   "words": [
+    "THE",
+    "GLASS."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.01,
+   "t1": 10.65,
+   "words": [
+    "IF",
+    "THEY",
+    "STAY"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.65,
+   "t1": 11.52,
+   "words": [
+    "FACING",
+    "YOU,",
+    "READY"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 11.52,
+   "t1": 12.26,
+   "words": [
+    "TO",
+    "SMASH,",
+    "HOLD"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 12.26,
+   "t1": 12.99,
+   "words": [
+    "YOUR",
+    "POSITION."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 13.39,
+   "t1": 14.04,
+   "words": [
+    "BOTH",
+    "GO",
+    "UP,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 14.04,
+   "t1": 14.69,
+   "words": [
+    "OR",
+    "NEITHER."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 15.09,
+   "t1": 15.61,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 15.61,
+   "t1": 16.17,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 64,
+   "y": 1290
+  }
+ ]
+}
