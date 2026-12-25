@@ -3,6 +3,9 @@
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
 
+## 2026-12-25
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 7, 6, 3, 4 and 8, none repeating yesterday's look in the same slot). Five tactics topics today (drive or lob, scouting, lefty middle, which lob to follow forward, easy serve), back to the 60 percent tactics target. Story at 19:00 with a question hook answered by the middle. Not a Sunday, so no weekly review (due 2026-12-27). No new experiment today. Instagram caption for the comic reads `ROB REPORT 15` without a hash. Buffer still shows a limit of 10 scheduled posts but has not enforced it.
+
 ## 2026-12-24
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 5, 8 and 2, none repeating yesterday's look in the same slot). Story (Tom and Priya, receiver not ready) at 16:00 with a question hook answered last; A or B quiz at 19:00 (ball stuck on top of the wall). Four of five topics were rules (FIP 6.10 and 6.11, 10.1, 14 e, 15.1) because the 60 day window had used up most sourced tactics topics; aim for more tactics topics tomorrow (60 percent target) and find fresh two source tactics. No new experiment today (rules heavy mix to compare with tactics). Not a Sunday, so no weekly review (due 2026-12-27). Buffer still shows a limit of 10 scheduled posts but has not enforced it.
 ## 2026-12-23

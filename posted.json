@@ -1002,6 +1002,61 @@
    "hook": "It rests on top of the wall. Whose point?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-25",
+   "id": "drive-or-lob",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "drive or lob from the back against a net pair: drive only at their feet, otherwise lob and move up",
+   "slot": "08:00",
+   "source": "Padel Browser, padel strategy for intermediate players (from the back a hard drive only works if it lands at a net player's feet, anything higher is a free volley; lob when opponents are at the net); Red Bull, how to master the padel lob (lob when opponents are at the net to push them back and move forward); LTA Padel, tips to play and improve padel lobs (use the lob to counter opponents at the net, it pushes them back and gives you time to move forward)",
+   "hook": "Drive at them? Think again",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-25",
+   "id": "rob-no-scout",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "scouting: watch the warm up, test both sides early, backhands are usually weaker (ROB REPORT #15)",
+   "slot": "10:30",
+   "source": "HEAD, padel tactics to improve your game (early in the match test shots to find weaknesses, backhands are usually weaker than forehands); PadelAddict, how to defend a left-handed player (use the warm-up to observe your opponents' strengths)",
+   "hook": "Rob skips the warm up",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-25",
+   "id": "lefty-middle",
+   "look": "3 3D myth versus fact (voiced, chill)",
+   "topic": "vs a right and left hand pair the middle is their strength: do not overload it, go deep to the lefty's backhand",
+   "slot": "13:00",
+   "source": "Padel USA, how to play against a lefty (avoid giving a lefty too many balls in the centre, aim deep at the backhand); PadelAddict, how to defend a left-handed player (right and left hander both use the forehand in the middle, the lefty's backhand is against the glass so play to the sides); Padel Magazine, tips from Jon Sanz (do not overload the centre, target the backhand side); LTA Padel, padel match tactics (the middle is the safe default against most pairs)",
+   "hook": "Always aim down the middle? Not against a lefty",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-25",
+   "id": "which-lob-go-up",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "going up after a lob: only behind a deep lob once they turn and run; short or flat lob stay back; both or neither",
+   "slot": "16:00",
+   "source": "Padel Browser, how to take the net in padel, the subida (follow a deep cross court lob forward, do not go after a short or flat lob, decide together, either both go up or neither); Red Bull, how to master the padel lob (after your lob, if the opponent turns and runs to the glass move up to the net, if they stay facing you ready to smash hold your position); HEAD, padel tactics (do not rush to the net on every half chance, stay back until the moment is right)",
+   "hook": "Stop charging the net",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-25",
+   "id": "tom-priya-easy-serve",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "serve: an easy serve gives an easy lob; aim it, then move up together",
+   "slot": "19:00",
+   "source": "The Padel School, padel tactics against lobbers (take more time over your serve and hit it accurately, easy serves give opponents easy lobs); Padel Magazine, the serve prepares the third shot (the serve starts building the point, the server must get back into position, a simple controlled serve helps the pair set up for the first shot together)",
+   "hook": "Tom serves. Why the lob?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }
