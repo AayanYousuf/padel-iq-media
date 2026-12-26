@@ -1,0 +1,538 @@
+{
+ "id": "read-the-racket",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 18.23,
+ "fps": 30,
+ "music": "driven",
+ "seed": 2602,
+ "source": "The Padel School, anticipate every shot from your opponent (an open racket face under the ball suggests a defensive shot or lob, a racket drawn fully back above the ball suggests an attacking shot); PadelPoint guide, body gestures to anticipate padel shots (watch the backswing to guess a smash, bandeja or drop shot)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.2,
+     12.2
+    ],
+    [
+     8.07,
+     3.2,
+     12.2
+    ],
+    [
+     8.97,
+     3.2,
+     15.8
+    ],
+    [
+     18.23,
+     3.2,
+     15.8
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     6.8,
+     12.2
+    ],
+    [
+     8.07,
+     6.8,
+     12.2
+    ],
+    [
+     8.97,
+     6.8,
+     16.0
+    ],
+    [
+     18.23,
+     6.8,
+     16.0
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     4.2,
+     3.6
+    ],
+    [
+     18.23,
+     4.2,
+     3.6
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     3.8
+    ],
+    [
+     18.23,
+     7.0,
+     3.8
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   4.2,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   3.55,
+   4.2,
+   3.6,
+   1.0,
+   0.1
+  ],
+  [
+   4.25,
+   3.2,
+   12.2,
+   0.3,
+   0
+  ],
+  [
+   4.35,
+   3.2,
+   12.2,
+   0.3,
+   0.3
+  ],
+  [
+   5.25,
+   4.0,
+   3.6,
+   0.5,
+   0
+  ],
+  [
+   7.97,
+   4.0,
+   3.6,
+   0.5,
+   0
+  ],
+  [
+   8.37,
+   4.2,
+   3.6,
+   1.0,
+   0
+  ],
+  [
+   8.97,
+   4.2,
+   3.6,
+   1.0,
+   5.6
+  ],
+  [
+   10.47,
+   4.6,
+   17.8,
+   0.2,
+   0
+  ],
+  [
+   18.23,
+   4.6,
+   17.8,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 2.95,
+   "t1": 7.97,
+   "text": "ATTACK COMING",
+   "color": "warn",
+   "w": 480
+  },
+  {
+   "t0": 8.07,
+   "t1": 12.97,
+   "text": "LOB COMING",
+   "color": "warn",
+   "w": 420
+  }
+ ],
+ "paths": [
+  {
+   "t0": 3.55,
+   "t1": 4.25,
+   "t2": 7.97,
+   "pts": [
+    [
+     4.2,
+     3.6
+    ],
+    [
+     3.7,
+     7.9
+    ],
+    [
+     3.2,
+     12.2
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 4.35,
+   "t1": 5.25,
+   "t2": 7.97,
+   "pts": [
+    [
+     3.2,
+     12.2
+    ],
+    [
+     3.6,
+     7.9
+    ],
+    [
+     4.0,
+     3.6
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 8.97,
+   "t1": 10.47,
+   "t2": 12.97,
+   "pts": [
+    [
+     4.2,
+     3.6
+    ],
+    [
+     4.4,
+     10.0
+    ],
+    [
+     4.6,
+     17.8
+    ]
+   ],
+   "color": "warn",
+   "solid": true
+  }
+ ],
+ "cones": [
+  {
+   "t0": 2.95,
+   "t1": 7.97,
+   "from": [
+    4.2,
+    3.6
+   ],
+   "to": [
+    3.2,
+    12.2
+   ],
+   "spread": 18,
+   "color": "bad"
+  },
+  {
+   "t0": 8.07,
+   "t1": 12.97,
+   "from": [
+    4.2,
+    3.6
+   ],
+   "to": [
+    4.6,
+    17.0
+   ],
+   "spread": 22,
+   "color": "warn"
+  }
+ ],
+ "zones": [
+  {
+   "t0": 4.35,
+   "t1": 7.97,
+   "pts": [
+    [
+     2.2,
+     1.8
+    ],
+    [
+     5.8,
+     1.8
+    ],
+    [
+     5.8,
+     4.6
+    ],
+    [
+     2.2,
+     4.6
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 4.55,
+   "t1": 7.97,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  },
+  {
+   "t": 10.47,
+   "t1": 12.97,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 3.05,
+   "t1": 7.97,
+   "at": "f1",
+   "text": "Racket back, high.",
+   "kind": "think",
+   "w": 560,
+   "dy": -130
+  },
+  {
+   "t0": 8.17,
+   "t1": 12.97,
+   "at": "f1",
+   "text": "Open face, under.",
+   "kind": "think",
+   "w": 560,
+   "dy": -130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.15,
+   "t1": 7.97,
+   "at": [
+    5,
+    7.2
+   ],
+   "text": "RACKET BACK AND HIGH",
+   "color": "warn",
+   "w": 720
+  },
+  {
+   "t0": 3.85,
+   "t1": 7.97,
+   "at": [
+    5,
+    8.6
+   ],
+   "text": "ATTACK: BE READY",
+   "color": "good",
+   "w": 640
+  },
+  {
+   "t0": 8.27,
+   "t1": 12.97,
+   "at": [
+    5,
+    7.2
+   ],
+   "text": "OPEN FACE, UNDER BALL",
+   "color": "warn",
+   "w": 720
+  },
+  {
+   "t0": 8.97,
+   "t1": 12.97,
+   "at": [
+    5,
+    8.6
+   ],
+   "text": "LOB: STEP BACK",
+   "color": "good",
+   "w": 560
+  },
+  {
+   "t0": 13.07,
+   "t1": 16.45,
+   "at": [
+    5,
+    7.6
+   ],
+   "text": "A CLUE, NOT A PROMISE",
+   "color": "warn",
+   "w": 760
+  }
+ ],
+ "flashes": [
+  7.97,
+  12.97
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.85,
+   "parts": [
+    [
+     "WATCH THE",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.15,
+   "t1": 2.85,
+   "parts": [
+    [
+     "RACKET.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 130
+  }
+ ],
+ "end": {
+  "t0": 16.45,
+  "lines": [
+   {
+    "parts": [
+     [
+      "READ THE RACKET",
+      "#fff"
+     ]
+    ],
+    "y": 760,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "BEFORE THE BALL.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 900,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "BACK AND HIGH: ATTACK. OPEN: LOB",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1030,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.2,
+   "pop"
+  ],
+  [
+   3.55,
+   "whoosh"
+  ],
+  [
+   4.25,
+   "thud"
+  ],
+  [
+   4.35,
+   "pop"
+  ],
+  [
+   7.97,
+   "whoosh"
+  ],
+  [
+   8.97,
+   "pop"
+  ],
+  [
+   10.47,
+   "thud"
+  ],
+  [
+   10.57,
+   "ding"
+  ],
+  [
+   16.45,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Which shot is coming? Watch the racket."
+  ],
+  [
+   2.95,
+   "Racket drawn back, above the ball? Expect an attack. Be ready."
+  ],
+  [
+   8.07,
+   "Open face under the ball? Expect a lob. Turn and step back."
+  ],
+  [
+   13.07,
+   "A clue, not a promise. Check it every time."
+  ],
+  [
+   16.45,
+   "Send this to your partner."
+  ]
+ ]
+}

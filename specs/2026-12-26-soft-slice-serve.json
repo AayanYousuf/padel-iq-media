@@ -1,0 +1,901 @@
+{
+ "id": "soft-slice-serve",
+ "format": "explainer",
+ "duration": 16.92,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2601,
+ "source": "HEAD, how to serve in padel (slice the serve so the ball stays low after bouncing, topspin bounces up and gives the receiver chances to attack, use it only occasionally as a surprise); The Padel School, how to improve your padel serve (add only a little spin with a soft slice, heavy spin is a common cause of errors, consistent beats powerful)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      19.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.0,
+      12.4
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      2.8
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      8.4
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.0,
+    19.2,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "parts": [
+    [
+     "HEAVY SPIN",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 112
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.4,
+   "parts": [
+    [
+     "SITS UP.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 130
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 5.71,
+   "accent": "#ff4d4d",
+   "tag": {
+    "text": "HEAVY SPIN",
+    "color": "#ff4d4d",
+    "w": 400
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       19.2
+      ],
+      [
+       1.6,
+       7.0,
+       19.2
+      ],
+      [
+       5.71,
+       7.0,
+       19.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       12.4
+      ],
+      [
+       5.71,
+       3.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       2.8
+      ],
+      [
+       5.71,
+       3.2,
+       2.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       8.4
+      ],
+      [
+       5.71,
+       7.0,
+       8.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     19.2,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     7.0,
+     19.2,
+     1.0,
+     1.8
+    ],
+    [
+     1.4,
+     3.4,
+     5.8,
+     0.2,
+     0
+    ],
+    [
+     1.45,
+     3.4,
+     5.8,
+     0.2,
+     2.0
+    ],
+    [
+     2.1,
+     3.2,
+     3.2,
+     1.8,
+     0
+    ],
+    [
+     2.2,
+     3.2,
+     3.2,
+     1.8,
+     0.3
+    ],
+    [
+     3.0,
+     5.0,
+     17.4,
+     0.5,
+     0
+    ],
+    [
+     5.71,
+     5.0,
+     17.4,
+     0.5,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 5.71,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.5,
+     "t1": 5.71,
+     "at": [
+      3.4,
+      5.8
+     ],
+     "dz": 2.2,
+     "dy": 0,
+     "text": "SITS UP",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.1,
+     "t1": 5.71,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "ATTACK",
+     "color": "#ff4d4d",
+     "w": 280,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.0,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 2.2,
+    "text": "ATTACKED",
+    "color": "#ff4d4d",
+    "y": 1000,
+    "size": 120
+   }
+  },
+  {
+   "t0": 5.71,
+   "t1": 15.14,
+   "accent": "#7dff9a",
+   "tag": {
+    "text": "SOFT SLICE",
+    "color": "#7dff9a",
+    "w": 400
+   },
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       19.2
+      ],
+      [
+       1.6,
+       7.0,
+       19.2
+      ],
+      [
+       2.8,
+       6.8,
+       13.2
+      ],
+      [
+       9.43,
+       6.8,
+       13.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       12.4
+      ],
+      [
+       9.43,
+       3.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       2.8
+      ],
+      [
+       1.9,
+       3.4,
+       3.3
+      ],
+      [
+       9.43,
+       3.4,
+       3.3
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       8.4
+      ],
+      [
+       9.43,
+       7.0,
+       8.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     19.2,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     7.0,
+     19.2,
+     1.0,
+     1.8
+    ],
+    [
+     1.4,
+     3.4,
+     5.8,
+     0.1,
+     0
+    ],
+    [
+     1.45,
+     3.4,
+     5.8,
+     0.1,
+     0.35
+    ],
+    [
+     2.1,
+     3.2,
+     3.4,
+     0.3,
+     0
+    ],
+    [
+     2.2,
+     3.2,
+     3.4,
+     0.3,
+     2.2
+    ],
+    [
+     3.5,
+     4.8,
+     9.0,
+     0.3,
+     0
+    ],
+    [
+     9.43,
+     4.8,
+     9.0,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 9.43,
+     "at": "n1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "SOFT SLICE",
+     "color": "#7dff9a",
+     "w": 400,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.5,
+     "t1": 9.43,
+     "at": [
+      3.4,
+      5.8
+     ],
+     "dz": 1.6,
+     "dy": 0,
+     "text": "STAYS LOW",
+     "color": "#7dff9a",
+     "w": 340,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.3,
+     "t1": 9.43,
+     "at": "f1",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "SCOOP",
+     "color": "#ffb347",
+     "w": 240,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 3.4,
+     "t1": 9.43,
+     "at": "n2",
+     "dz": 2.7,
+     "dy": -10,
+     "text": "MOVE UP",
+     "color": "#7dff9a",
+     "w": 300,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.4,
+     "parts": [
+      [
+       "SOFT ",
+       "#7dff9a"
+      ],
+      [
+       "SLICE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 1.6,
+     "parts": [
+      [
+       "BALL ",
+       "#7dff9a"
+      ],
+      [
+       "STAYS LOW",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.2,
+     "parts": [
+      [
+       "MOVE ",
+       "#7dff9a"
+      ],
+      [
+       "UP",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.6,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.4
+    }
+   ],
+   "stamp": {
+    "t": 2.4,
+    "text": "NO ATTACK",
+    "color": "#7dff9a",
+    "y": 1000,
+    "size": 110
+   }
+  }
+ ],
+ "end": {
+  "t0": 15.14,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SOFT SLICE.",
+      "#fff"
+     ]
+    ],
+    "y": 780,
+    "size": 120
+   },
+   {
+    "parts": [
+     [
+      "KEEPS IT LOW.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 920,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "TOO MUCH SPIN CAUSES ERRORS",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1050,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1220,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   1.4,
+   "thud"
+  ],
+  [
+   2.2,
+   "pop"
+  ],
+  [
+   3.0,
+   "thud"
+  ],
+  [
+   5.71,
+   "whoosh"
+  ],
+  [
+   7.11,
+   "thud"
+  ],
+  [
+   7.91,
+   "pop"
+  ],
+  [
+   9.31,
+   "ding"
+  ],
+  [
+   15.14,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Heavy spin on your serve? It sits up for them."
+  ],
+  [
+   3.33,
+   "Topspin bounces high, so they can attack it."
+  ],
+  [
+   5.81,
+   "Use a soft slice. A little spin keeps the ball low."
+  ],
+  [
+   9.59,
+   "A low ball is hard to attack, and you reach the net."
+  ],
+  [
+   12.29,
+   "Too much spin causes errors, so keep it small."
+  ],
+  [
+   15.14,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.02,
+   "words": [
+    "HEAVY",
+    "SPIN",
+    "ON"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 1.02,
+   "t1": 1.76,
+   "words": [
+    "YOUR",
+    "SERVE?"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 1.76,
+   "t1": 2.43,
+   "words": [
+    "IT",
+    "SITS",
+    "UP"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 2.43,
+   "t1": 3.03,
+   "words": [
+    "FOR",
+    "THEM."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 3.33,
+   "t1": 4.42,
+   "words": [
+    "TOPSPIN",
+    "BOUNCES",
+    "HIGH,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 4.42,
+   "t1": 4.99,
+   "words": [
+    "SO",
+    "THEY",
+    "CAN"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 4.99,
+   "t1": 5.51,
+   "words": [
+    "ATTACK",
+    "IT."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 5.81,
+   "t1": 6.55,
+   "words": [
+    "USE",
+    "A",
+    "SOFT"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 6.55,
+   "t1": 6.99,
+   "words": [
+    "SLICE."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 6.99,
+   "t1": 7.96,
+   "words": [
+    "A",
+    "LITTLE",
+    "SPIN"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 7.96,
+   "t1": 8.99,
+   "words": [
+    "KEEPS",
+    "THE",
+    "BALL"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 8.99,
+   "t1": 9.29,
+   "words": [
+    "LOW."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 9.59,
+   "t1": 10.08,
+   "words": [
+    "A",
+    "LOW",
+    "BALL"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.08,
+   "t1": 10.57,
+   "words": [
+    "IS",
+    "HARD",
+    "TO"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.57,
+   "t1": 11.3,
+   "words": [
+    "ATTACK,",
+    "AND",
+    "YOU"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 11.3,
+   "t1": 11.99,
+   "words": [
+    "REACH",
+    "THE",
+    "NET."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 12.29,
+   "t1": 13.04,
+   "words": [
+    "TOO",
+    "MUCH",
+    "SPIN"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 13.04,
+   "t1": 14.02,
+   "words": [
+    "CAUSES",
+    "ERRORS,",
+    "SO"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 14.02,
+   "t1": 14.83,
+   "words": [
+    "KEEP",
+    "IT",
+    "SMALL."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 15.14,
+   "t1": 15.66,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 15.66,
+   "t1": 16.22,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 64,
+   "y": 1290
+  }
+ ]
+}
