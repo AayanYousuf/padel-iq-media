@@ -1057,6 +1057,61 @@
    "hook": "Tom serves. Why the lob?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-26",
+   "id": "soft-slice-serve",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "serve spin: a soft slice keeps the ball low, heavy topspin sits up and is attacked",
+   "slot": "08:00",
+   "source": "HEAD, how to serve in padel (slice the serve so the ball stays low after bouncing, topspin bounces up and gives the receiver chances to attack, use it only occasionally as a surprise); The Padel School, how to improve your padel serve (add only a little spin with a soft slice, heavy spin is a common cause of errors, consistent beats powerful)",
+   "hook": "Heavy spin on your serve? It sits up",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-26",
+   "id": "read-the-racket",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "reading the opponent: racket back above the ball means attack, open face under it means lob; a clue, not a promise",
+   "slot": "10:30",
+   "source": "The Padel School, anticipate every shot from your opponent (an open racket face under the ball suggests a defensive shot or lob, a racket drawn fully back above the ball suggests an attacking shot); PadelPoint guide, body gestures to anticipate padel shots (watch the backswing to guess a smash, bandeja or drop shot)",
+   "hook": "Which shot is coming? Watch the racket",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-26",
+   "id": "tom-priya-block-or-punch",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "volley: block a fast ball, be bolder and push deep on a slower one",
+   "slot": "13:00",
+   "source": "LTA Padel, volley tips and techniques (a block is for returning a fast shot, a slower shot allows a more active volley, push the ball back deep to put opponents under pressure); HEAD, beginners guide to padel shots (if the opponent's shot was good play a block or neutral volley, if you get an easier volley you can be more aggressive)",
+   "hook": "Tom volleys. Why does it fly out?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-26",
+   "id": "rob-change-one-thing",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "mindset: after a bad patch change one thing, say it in five words (ROB REPORT #16)",
+   "slot": "16:00",
+   "source": "The Padel School, how to get out of a padel losing streak (reset tactically not emotionally, change one tactical element at a time such as serve placement, net positioning, lob frequency or return depth, use the lob more to reset points); Padel Browser, padel mental game guide (pattern errors need a change, said out loud in five words or fewer)",
+   "hook": "Rob loses three points, so he changes everything",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-26",
+   "id": "side-glass-serve-quiz",
+   "look": "2 3D quiz (voiced, driven)",
+   "topic": "return of serve: serve hits the side glass before the service line, let it come off, step back, hit the rebound (A or B)",
+   "slot": "19:00",
+   "source": "The Padel School, how to return serve in padel (if the ball lands closer to the front part of the side glass let it come off the glass, taking it early often leads to weak or mistimed returns); Tennis Warehouse Learning Center, using the walls in padel (if the serve bounces on the side glass before crossing the service line, let it bounce, step back if needed and hit it as it rebounds)",
+   "hook": "It hits the side glass early. What now?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }

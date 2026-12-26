@@ -3,6 +3,10 @@
 Weekly review entries go here, newest first. Format: date, best video, worst video, format, slot, hook, reach, shares or sends, saves, change made.
 
 
+## 2026-12-26
+EXPERIMENT: new topic family, reading the opponent (racket cues at 10:30) alongside serve spin, volley pace, bad patch mindset (change one thing, ROB REPORT #16) and a side glass serve return quiz (A or B, 19:00). Compare watch time and sends with other tactics posts over 2 to 4 weeks.
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 8, 6 and 2, none repeating yesterday's look in the same slot). Almost every topic in topics.json fell inside the 60 day window, so all five topics were new, found by searching coaching sources. Not a Sunday, so no weekly review (due 2026-12-27, which also judges the daily board change). Buffer still shows a limit of 10 scheduled posts but has not enforced it. Instagram caption for the comic reads `ROB REPORT 16` without a hash.
+
 ## 2026-12-25
 Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 7, 6, 3, 4 and 8, none repeating yesterday's look in the same slot). Five tactics topics today (drive or lob, scouting, lefty middle, which lob to follow forward, easy serve), back to the 60 percent tactics target. Story at 19:00 with a question hook answered by the middle. Not a Sunday, so no weekly review (due 2026-12-27). No new experiment today. Instagram caption for the comic reads `ROB REPORT 15` without a hash. Buffer still shows a limit of 10 scheduled posts but has not enforced it.
 
