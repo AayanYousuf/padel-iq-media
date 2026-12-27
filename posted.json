@@ -1112,6 +1112,61 @@
    "hook": "It hits the side glass early. What now?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-27",
+   "id": "por-tres-three-checks",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "smash por tres: only on a short lob above the shoulder, balanced, opponents at the net, not a low or fast ball; otherwise bandeja or vibora",
+   "slot": "08:00",
+   "source": "Guia de Padel PadelPoint, tactical errors on the smash por tres (it works best when the opponents are close to the net, low or fast balls usually end in errors, do not force it if the ball is not clear); Padel Browser, how to hit a smash in padel (smash for a winner only when the lob is short enough to hit above your shoulder without backing past the service line, you are balanced, and you can see a target; otherwise take pace off and play a bandeja or vibora)",
+   "hook": "Smash por tres? Check three things first",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-27",
+   "id": "slice-keeps-it-low",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "slice a chest high ball with backspin to keep it low: limits their options, harder wall returns",
+   "slot": "10:30",
+   "source": "HEAD, beginners guide to padel shots (a slice forehand suits a ball at chest height when you want to keep it low); LTA Padel, volley tips and techniques (slice adds backspin to lower the bounce, which limits the opponents' options and makes wall returns harder)",
+   "hook": "POV: a chest high ball, and you hit it flat and hard",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-27",
+   "id": "diamond-racket-myth",
+   "look": "3 3D myth versus fact (voiced, chill)",
+   "topic": "racket shape: diamond adds power but less control, round or teardrop give beginners more control (EXPERIMENT: equipment myths in a tactical frame)",
+   "slot": "13:00",
+   "source": "HEAD, how to choose a padel racquet (a diamond shape adds power for attacking players but gives less control, a round shape gives control and is recommended for beginners); LTA Padel, padel rackets guide (diamond increases speed and power, round increases control and consistency, teardrop blends both, beginners are advised to choose round or teardrop for control and accuracy)",
+   "hook": "Diamond racket, more winners? Think again",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-27",
+   "id": "chiquita-not-from-glass",
+   "look": "4 3D explainer with subtitles (voiced, driven)",
+   "topic": "chiquita: not with your back against the back glass, play it on an easy ball once they come forward, otherwise lob (a when-not-to angle on the 2026-12-07 chiquita topic)",
+   "slot": "16:00",
+   "source": "HEAD, beginners guide to padel shots (the chiquita is a soft, slow shot played low to the opponent's feet, avoid it when you have been pushed to the back court because you likely lack the control it needs; use the lob when opponents dominate the net, to push them back); The Padel School, use the chiquita (play it on a relatively easy ball, not with your back against the back glass, wait for them to play the ball up and come forward)",
+   "hook": "Chiquita from the back glass? Don't",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-27",
+   "id": "tom-priya-warm-up-smash",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "warm up etiquette: comfortable pace, half speed bandejas first, no full power smash before the match",
+   "slot": "19:00",
+   "source": "Padel Browser, padel warmup routine (never start a match with a full power smash as your first overhead, half speed bandejas first then a few flat smashes); padel-backup.pages.dev, padel etiquette (rally at a comfortable pace, do not hit smashes or try to kill the ball in the warm up, the aim is for all four players to warm up); Padel Browser, padel court etiquette (save the overhead winners for the match)",
+   "hook": "Tom smashes in the warm up. Why do they glare?",
+   "format": "story-narrated",
+   "scheduled": true
   }
  ]
 }
