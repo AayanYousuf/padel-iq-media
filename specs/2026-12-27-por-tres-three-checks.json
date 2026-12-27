@@ -1,0 +1,485 @@
+{
+ "id": "por-tres-three-checks",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 19.75,
+ "fps": 30,
+ "music": "driven",
+ "seed": 2705,
+ "source": "Guia de Padel PadelPoint, tactical errors on the smash por tres (it works best when the opponents are close to the net, low or fast balls usually end in errors, do not force it if the ball is not clear); Padel Browser, how to hit a smash in padel (smash for a winner only when the lob is short enough to hit above your shoulder without backing past the service line, you are balanced, and you can see a target; otherwise take pace off and play a bandeja or vibora)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     5.2,
+     13.4
+    ],
+    [
+     13.010000000000002,
+     5.2,
+     13.4
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.8,
+     13.8
+    ],
+    [
+     19.75,
+     7.8,
+     13.8
+    ]
+   ],
+   "skin": 2,
+   "ring": true
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.2,
+     8.0
+    ],
+    [
+     19.75,
+     3.2,
+     8.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     8.2
+    ],
+    [
+     19.75,
+     6.8,
+     8.2
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.2,
+   8.0,
+   1.0,
+   0
+  ],
+  [
+   0.3,
+   3.2,
+   8.0,
+   1.0,
+   5.0
+  ],
+  [
+   1.6,
+   5.2,
+   13.4,
+   2.2,
+   0
+  ],
+  [
+   1.7,
+   5.2,
+   13.4,
+   2.2,
+   0.2
+  ],
+  [
+   2.4,
+   6.4,
+   4.2,
+   0.0,
+   0
+  ],
+  [
+   2.5,
+   6.4,
+   4.2,
+   0.0,
+   2.4
+  ],
+  [
+   3.0,
+   9.6,
+   1.4,
+   1.4,
+   0
+  ],
+  [
+   12.66,
+   9.6,
+   1.4,
+   1.4,
+   0
+  ],
+  [
+   12.91,
+   3.2,
+   8.0,
+   1.0,
+   0
+  ],
+  [
+   13.21,
+   3.2,
+   8.0,
+   1.0,
+   5.0
+  ],
+  [
+   14.41,
+   5.2,
+   13.4,
+   2.2,
+   0
+  ],
+  [
+   14.51,
+   5.2,
+   13.4,
+   2.2,
+   0.2
+  ],
+  [
+   15.21,
+   6.4,
+   4.2,
+   0.0,
+   0
+  ],
+  [
+   15.31,
+   6.4,
+   4.2,
+   0.0,
+   2.4
+  ],
+  [
+   15.81,
+   9.6,
+   1.4,
+   1.4,
+   0
+  ],
+  [
+   19.75,
+   9.6,
+   1.4,
+   1.4,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0.1,
+   "t1": 3.01,
+   "text": "SMASH POR TRES?",
+   "color": "warn",
+   "w": 560
+  },
+  {
+   "t0": 3.11,
+   "t1": 12.610000000000001,
+   "text": "THREE CHECKS",
+   "color": "warn",
+   "w": 460
+  },
+  {
+   "t0": 12.71,
+   "t1": 18.75,
+   "text": "ALL THREE: GO",
+   "color": "good",
+   "w": 480
+  }
+ ],
+ "paths": [
+  {
+   "t0": 1.7,
+   "t1": 2.4,
+   "t2": 12.610000000000001,
+   "pts": [
+    [
+     5.2,
+     13.4
+    ],
+    [
+     5.8,
+     8.8
+    ],
+    [
+     6.4,
+     4.2
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 2.5,
+   "t1": 3.0,
+   "t2": 12.610000000000001,
+   "pts": [
+    [
+     6.4,
+     4.2
+    ],
+    [
+     8.4,
+     2.6
+    ],
+    [
+     9.6,
+     1.4
+    ]
+   ],
+   "color": "warn",
+   "solid": false
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.21,
+   "t1": 15.71,
+   "at": [
+    5,
+    2.4
+   ],
+   "text": "#1 SHORT LOB, ABOVE SHOULDER",
+   "color": "warn",
+   "w": 760
+  },
+  {
+   "t0": 6.1899999999999995,
+   "t1": 15.71,
+   "at": [
+    5,
+    4.0
+   ],
+   "text": "#2 BALANCED",
+   "color": "good",
+   "w": 420
+  },
+  {
+   "t0": 9.299999999999999,
+   "t1": 15.71,
+   "at": [
+    5,
+    5.6
+   ],
+   "text": "#3 THEY ARE AT THE NET",
+   "color": "good",
+   "w": 640
+  },
+  {
+   "t0": 10.6,
+   "t1": 12.71,
+   "at": [
+    5,
+    0.9
+   ],
+   "text": "LOW BALL: NO",
+   "color": "bad",
+   "w": 620
+  }
+ ],
+ "marks": [
+  {
+   "t": 3.71,
+   "t1": 5.99,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  },
+  {
+   "t": 11.0,
+   "t1": 12.610000000000001,
+   "at": [
+    6.4,
+    4.2
+   ],
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 14.51,
+   "t1": 18.95,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "flashes": [
+  12.71
+ ],
+ "texts": [
+  {
+   "t0": 0.05,
+   "t1": 2.9099999999999997,
+   "parts": [
+    [
+     "POR TRES?",
+     "#fff"
+    ]
+   ],
+   "y": 690,
+   "size": 126
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.9099999999999997,
+   "parts": [
+    [
+     "CHECK THREE",
+     "#d6f23a"
+    ]
+   ],
+   "y": 840,
+   "size": 110
+  },
+  {
+   "t0": 0.3,
+   "t1": 2.9099999999999997,
+   "parts": [
+    [
+     "THINGS FIRST.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 960,
+   "size": 110
+  }
+ ],
+ "end": {
+  "t0": 18.85,
+  "lines": [
+   {
+    "parts": [
+     [
+      "TAKE PACE OFF",
+      "#fff"
+     ]
+    ],
+    "y": 780,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "IF ANY IS MISSING.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 920,
+    "size": 90
+   },
+   {
+    "parts": [
+     [
+      "BANDEJA OR VIBORA",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1050,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   1.7,
+   "thud"
+  ],
+  [
+   2.5,
+   "pop"
+  ],
+  [
+   3.11,
+   "pop"
+  ],
+  [
+   6.09,
+   "pop"
+  ],
+  [
+   9.2,
+   "pop"
+  ],
+  [
+   12.71,
+   "chime"
+  ],
+  [
+   14.61,
+   "thud"
+  ],
+  [
+   18.85,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Por tres? Check three things first."
+  ],
+  [
+   3.11,
+   "One. A short lob, above your shoulder."
+  ],
+  [
+   6.09,
+   "Two. You are balanced, not backing away."
+  ],
+  [
+   9.2,
+   "Three. They are at the net, and the ball is not low."
+  ],
+  [
+   12.71,
+   "All three? Go. One missing? Bandeja or vibora."
+  ],
+  [
+   18.17,
+   "Send this to your partner."
+  ]
+ ]
+}

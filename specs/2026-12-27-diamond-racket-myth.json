@@ -1,0 +1,1001 @@
+{
+ "id": "diamond-racket-myth",
+ "engine": "engine.html",
+ "format": "myth",
+ "duration": 16.15,
+ "fps": 30,
+ "music": "chill",
+ "seed": 2702,
+ "source": "HEAD, how to choose a padel racquet (a diamond shape adds power for attacking players but gives less control, a round shape gives control and is recommended for beginners); LTA Padel, padel rackets guide (diamond increases speed and power, round increases control and consistency, teardrop blends both, beginners are advised to choose round or teardrop for control and accuracy)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      16.0
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.2,
+      15.4
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      6.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.0,
+      6.6
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    6.8,
+    16.0,
+    1.2,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.9,
+   "parts": [
+    [
+     "DIAMOND RACKET,",
+     "#fff"
+    ]
+   ],
+   "y": 600,
+   "size": 100
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.9,
+   "parts": [
+    [
+     "MORE ",
+     "#fff"
+    ],
+    [
+     "WINNERS?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 735,
+   "size": 125
+  },
+  {
+   "t0": 3.2600000000000002,
+   "t1": 5.26,
+   "parts": [
+    [
+     "\"MORE POWER",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 100
+  },
+  {
+   "t0": 3.46,
+   "t1": 5.26,
+   "parts": [
+    [
+     "MORE WINNERS\"",
+     "#ffb347"
+    ]
+   ],
+   "y": 765,
+   "size": 100
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.16,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       16.0
+      ],
+      [
+       3.16,
+       6.8,
+       16.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.4
+      ],
+      [
+       3.16,
+       3.2,
+       15.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       6.4
+      ],
+      [
+       3.16,
+       3.2,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.6
+      ],
+      [
+       3.16,
+       7.0,
+       6.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     16.0,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     16.0,
+     1.2,
+     2.4
+    ],
+    [
+     1.5,
+     4.2,
+     4.0,
+     0.4,
+     0
+    ],
+    [
+     2.2,
+     4.2,
+     1.8,
+     0.9,
+     0
+    ],
+    [
+     3.16,
+     4.2,
+     1.8,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.16,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 3.16,
+   "t1": 7.11,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       16.0
+      ],
+      [
+       3.95,
+       6.8,
+       16.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.4
+      ],
+      [
+       3.95,
+       3.2,
+       15.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       6.4
+      ],
+      [
+       3.95,
+       3.2,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.6
+      ],
+      [
+       3.95,
+       7.0,
+       6.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     16.0,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     16.0,
+     1.2,
+     2.4
+    ],
+    [
+     1.4,
+     5.5,
+     0.1,
+     2.2,
+     0
+    ],
+    [
+     2.6,
+     5.5,
+     0.1,
+     2.2,
+     0
+    ],
+    [
+     3.95,
+     5.5,
+     0.1,
+     2.2,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 240
+   },
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 3.95,
+     "at": "n1",
+     "dz": 2.9,
+     "dy": -10,
+     "text": "DIAMOND",
+     "color": "#ffb347",
+     "w": 300,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.8,
+     "at": [
+      5.5,
+      2.0
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0,
+     "dy": 0
+    }
+   ],
+   "stamp": {
+    "t": 2.0,
+    "text": "LESS CONTROL",
+    "color": "#ff4d4d",
+    "y": 1230,
+    "size": 90
+   }
+  },
+  {
+   "t0": 7.11,
+   "t1": 11.73,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       16.0
+      ],
+      [
+       4.62,
+       6.8,
+       16.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.4
+      ],
+      [
+       4.62,
+       3.2,
+       15.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       6.4
+      ],
+      [
+       4.62,
+       3.2,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.6
+      ],
+      [
+       4.62,
+       7.0,
+       6.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     6.8,
+     16.0,
+     1.2,
+     0
+    ],
+    [
+     0.3,
+     6.8,
+     16.0,
+     1.2,
+     2.0
+    ],
+    [
+     1.6,
+     4.6,
+     2.6,
+     0.3,
+     0
+    ],
+    [
+     2.5,
+     4.6,
+     1.2,
+     0.8,
+     0
+    ],
+    [
+     4.62,
+     4.6,
+     1.2,
+     0.8,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 240
+   },
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 4.62,
+     "at": "n1",
+     "dz": 2.9,
+     "dy": -10,
+     "text": "ROUND",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.9,
+     "t1": 4.62,
+     "at": [
+      2.4,
+      15.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "OR TEARDROP",
+     "color": "#7dff9a",
+     "w": 420,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.7,
+     "at": [
+      4.6,
+      2.6
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": 0
+    }
+   ],
+   "zones": [
+    {
+     "t0": 0.6,
+     "t1": 4.62,
+     "pts": [
+      [
+       3.0,
+       0.3
+      ],
+      [
+       7.0,
+       0.3
+      ],
+      [
+       7.0,
+       5.0
+      ],
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "stamp": {
+    "t": 2.2,
+    "text": "CONTROL",
+    "color": "#7dff9a",
+    "y": 1230,
+    "size": 110
+   }
+  },
+  {
+   "t0": 11.73,
+   "t1": 14.47,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       16.0
+      ],
+      [
+       2.74,
+       6.8,
+       16.0
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.2,
+       15.4
+      ],
+      [
+       2.74,
+       3.2,
+       15.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       6.4
+      ],
+      [
+       2.74,
+       3.2,
+       6.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.0,
+       6.6
+      ],
+      [
+       2.74,
+       7.0,
+       6.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     5.0,
+     4.0,
+     0.5,
+     0
+    ],
+    [
+     2.74,
+     5.0,
+     4.0,
+     0.5,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 2.74,
+     "at": [
+      2.6,
+      12.5
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "ROUND: LONG RALLIES",
+     "color": "#7dff9a",
+     "w": 620,
+     "h": 72,
+     "size": 36
+    },
+    {
+     "t0": 0.9,
+     "t1": 2.74,
+     "at": [
+      7.4,
+      12.5
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "DIAMOND: ATTACK",
+     "color": "#ffb347",
+     "w": 560,
+     "h": 72,
+     "size": 36
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   0.3,
+   "thud"
+  ],
+  [
+   1.5,
+   "thud"
+  ],
+  [
+   3.16,
+   "pop"
+  ],
+  [
+   4.5600000000000005,
+   "thud"
+  ],
+  [
+   7.11,
+   "chime"
+  ],
+  [
+   8.71,
+   "thud"
+  ],
+  [
+   8.91,
+   "ding"
+  ],
+  [
+   11.73,
+   "pop"
+  ],
+  [
+   15.249999999999998,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Diamond racket, more winners? Think again."
+  ],
+  [
+   3.26,
+   "Myth. A diamond shape adds power, but gives you less control."
+  ],
+  [
+   7.21,
+   "Fact. Round or teardrop shapes give more control, which suits beginners."
+  ],
+  [
+   11.83,
+   "Pick the shape for your game: long rallies or attack."
+  ],
+  [
+   14.57,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.52,
+   "words": [
+    "DIAMOND",
+    "RACKET,",
+    "MORE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.52,
+   "t1": 2.96,
+   "words": [
+    "WINNERS?",
+    "THINK",
+    "AGAIN."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.26,
+   "t1": 4.2,
+   "words": [
+    "MYTH.",
+    "A",
+    "DIAMOND"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.2,
+   "t1": 5.27,
+   "words": [
+    "SHAPE",
+    "ADDS",
+    "POWER,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.27,
+   "t1": 6.09,
+   "words": [
+    "BUT",
+    "GIVES",
+    "YOU"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.09,
+   "t1": 6.91,
+   "words": [
+    "LESS",
+    "CONTROL."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.21,
+   "t1": 8.09,
+   "words": [
+    "FACT.",
+    "ROUND",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.09,
+   "t1": 9.34,
+   "words": [
+    "TEARDROP",
+    "SHAPES",
+    "GIVE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.34,
+   "t1": 10.53,
+   "words": [
+    "MORE",
+    "CONTROL,",
+    "WHICH"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.53,
+   "t1": 11.53,
+   "words": [
+    "SUITS",
+    "BEGINNERS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.83,
+   "t1": 12.52,
+   "words": [
+    "PICK",
+    "THE",
+    "SHAPE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.52,
+   "t1": 13.2,
+   "words": [
+    "FOR",
+    "YOUR",
+    "GAME:"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.2,
+   "t1": 13.94,
+   "words": [
+    "LONG",
+    "RALLIES",
+    "OR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.94,
+   "t1": 14.28,
+   "words": [
+    "ATTACK."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.57,
+   "t1": 15.09,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.09,
+   "t1": 15.65,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ],
+ "end": {
+  "t0": 14.47,
+  "lines": [
+   {
+    "parts": [
+     [
+      "PICK THE SHAPE",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "FOR YOUR GAME.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "ROUND OR TEARDROP GIVE CONTROL",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1060,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ }
+}
