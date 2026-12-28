@@ -1167,6 +1167,61 @@
    "hook": "Tom smashes in the warm up. Why do they glare?",
    "format": "story-narrated",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-28",
+   "id": "service-line-glass-or-volley",
+   "look": "4 3D explainer with subtitles (voiced, bright)",
+   "topic": "back wall or volley by the service line: bounces before the line hit it, past the line let the glass bring it back, a default (dying at the wall: take it early)",
+   "slot": "08:00",
+   "source": "LTA Padel, common beginner padel mistakes (use the service line as a guide: past it play off the glass, before it hit it); Tennis Warehouse Learning Center, using the walls in padel (balls at or past the service line bounce off the back wall, a half volley from deep is extremely tough, except when the ball will die at the wall)",
+   "hook": "Volley or glass? Use the service line",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-28",
+   "id": "stronger-pair-lob-them-back",
+   "look": "7 top-down tactics board (voiced, driven)",
+   "topic": "stronger pair who own the net: lob deep past their service line, high enough to clear, keep lobbing, then move up together",
+   "slot": "10:30",
+   "source": "Padel Browser, how to beat a stronger pair (deny the net with lobs, depth over height, keep lobbing); LTA Padel, lobs (bounce just beyond the service line before the back glass, height over their heads, tires opponents); HEAD, padel tactics (a good lob gives time to move up)",
+   "hook": "Stronger pair at the net? Lob them back",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-28",
+   "id": "tom-priya-tell-the-plan",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "partner communication: say a simple plan before the point",
+   "slot": "13:00",
+   "source": "HEAD, padel tactics to improve your game (tell your partner about a tactic before you use it, keep the plan simple); LTA Padel, padel match tactics (share where you plan to hit); HEAD, how to communicate in padel",
+   "hook": "Tom has a plan. Does Priya know it?",
+   "format": "story-narrated",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-28",
+   "id": "serve-hits-your-foot",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "rule: serve that hits the receiver, partner or racket before bouncing is the server's point",
+   "slot": "16:00",
+   "source": "FIP Rules of Padel, rule 8.5; padel1969.com, padel return of serve rules",
+   "hook": "POV: the serve hits your foot",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-28",
+   "id": "which-lob-high-or-fast",
+   "look": "2 3D quiz A or B (voiced, driven)",
+   "topic": "which lob: high and deep when pushed back, low and fast only when they are tight to the net with space behind",
+   "slot": "19:00",
+   "source": "The Padel School, two types of padel lobs; PadelPoint, differences between the offensive and defensive lob; LTA Padel, lobs (deep lob makes the overhead harder, more time)",
+   "hook": "Pushed back, they own the net. Which lob?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }
