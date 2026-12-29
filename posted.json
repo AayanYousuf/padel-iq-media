@@ -1222,6 +1222,56 @@
    "hook": "Pushed back, they own the net. Which lob?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-29",
+   "id": "corner-ball-is-in",
+   "look": "3 3D myth versus fact (voiced, chill)",
+   "topic": "rule: a ball that lands in the corner is a good return, not out (FIP and LTA rule 14)",
+   "slot": "08:00",
+   "source": "FIP Rules of Padel, rule 14 (a return is correct if the ball bounces into the opponent's court, including a corner); LTA Padel, Rules of Padel, rule 14 (a correct return includes a ball that bounces in the corner of the opponent's court)",
+   "hook": "Padel corner ball rule: is it out?",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-29",
+   "id": "rob-racket-first",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "preparation: racket up before you move to the ball (ROB REPORT #17)",
+   "slot": "10:30",
+   "source": "Padel Point, common padel mistakes coaches see (late racket preparation loses time and accuracy, early shot preparation is essential); LTA Padel, how to play off the back glass in padel (have your racket prepared early, before moving to the ball); LTA Padel, volley tips (have the racket ready at the height of contact)",
+   "hook": "Rob arrives at the ball. His racket does not.",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-29",
+   "id": "blocked-by-opponent",
+   "look": "4 3D explainer with subtitles (voiced, driven)",
+   "topic": "rule: deliberate interference is your point, accidental interference is a replay (FIP and LTA rule 11)",
+   "slot": "13:00",
+   "source": "FIP Rules of Padel, rule 11 (deliberate interference gives the point to the opponent, involuntary interference is a let and the point is replayed); LTA Padel, Rules of Padel, rule 11 (deliberate interference awards the point to the opponent, involuntary interference causes a replay)",
+   "hook": "Your opponent blocks your swing. Whose point?",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-29",
+   "id": "bajada-behind-the-ball",
+   "look": "7 top-down tactics board (voiced, bright)",
+   "topic": "bajada: do not wait for the ball, get your body behind it, hit in front, or take pace off and play safe",
+   "slot": "16:00",
+   "source": "The Padel School, where to hit the bajada (the majority of players wait for the ball to come off the glass and end up contacting behind them, it is extremely difficult to be aggressive if the ball is behind you, get your body behind it); The Padel School, padel match analysis (bajada: get behind the ball and make contact in front of your body); LTA Padel, how to play off the back glass (use the glass to attack, for example a bajada, have the racket ready early, control over power: take some pace off)",
+   "hook": "Bajada? Do not wait for the ball.",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-29",
+   "id": "tom-priya-cant-swap",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: receiving order is fixed for the set, swap at the next set (FIP and LTA rule 8)",
+   "slot": "19:00",
+   "source": "FIP Rules of Padel, rule 8 (the receiving order is fixed for each set); LTA Padel, Rules of Padel, rule 8 (receiving order is set for each set); The Padel School, essential padel return rules (you stay on your chosen return side for the whole set and can switch sides with your partner when the next set starts)",
+   "hook": "Tom keeps missing returns. Can they swap sides?",
+   "scheduled": true
   }
  ]
 }
