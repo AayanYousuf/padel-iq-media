@@ -1,0 +1,707 @@
+{
+ "id": "rob-racket-first",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 15.04,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2902,
+ "source": "Padel Point, common padel mistakes coaches see (late racket preparation loses time and accuracy, early shot preparation is essential); LTA Padel, how to play off the back glass in padel (have your racket prepared early, before moving to the ball); LTA Padel, volley tips (have the racket ready at the height of contact)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.4,
+     17.6
+    ],
+    [
+     4.03,
+     3.4,
+     17.6
+    ],
+    [
+     4.63,
+     4.7,
+     15.2
+    ],
+    [
+     5.43,
+     4.7,
+     15.2
+    ],
+    [
+     6.9,
+     4.7,
+     15.2
+    ],
+    [
+     6.95,
+     3.4,
+     17.6
+    ],
+    [
+     8.3,
+     3.4,
+     17.6
+    ],
+    [
+     9.0,
+     4.7,
+     15.4
+    ],
+    [
+     15.04,
+     4.7,
+     15.4
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     17.8
+    ],
+    [
+     15.04,
+     7.0,
+     17.8
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.0,
+     3.2
+    ],
+    [
+     15.04,
+     3.0,
+     3.2
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     2.6
+    ],
+    [
+     15.04,
+     6.8,
+     2.6
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.0,
+   3.2,
+   1.0,
+   0
+  ],
+  [
+   3.23,
+   3.0,
+   3.2,
+   1.0,
+   0.5
+  ],
+  [
+   3.93,
+   4.7,
+   14.2,
+   0.0,
+   0
+  ],
+  [
+   4.03,
+   4.7,
+   14.2,
+   0.0,
+   0.4
+  ],
+  [
+   4.73,
+   5.4,
+   19.6,
+   0.3,
+   0
+  ],
+  [
+   4.83,
+   5.4,
+   19.6,
+   0.3,
+   0
+  ],
+  [
+   6.9,
+   5.4,
+   19.6,
+   0.3,
+   0
+  ],
+  [
+   6.94,
+   3.0,
+   3.2,
+   1.0,
+   0
+  ],
+  [
+   7.4,
+   3.0,
+   3.2,
+   1.0,
+   0.5
+  ],
+  [
+   8.2,
+   4.7,
+   14.6,
+   0.0,
+   0
+  ],
+  [
+   8.3,
+   4.7,
+   14.6,
+   0.0,
+   0.4
+  ],
+  [
+   9.0,
+   4.7,
+   15.2,
+   0.9,
+   0
+  ],
+  [
+   9.1,
+   4.7,
+   15.2,
+   0.9,
+   0.4
+  ],
+  [
+   10.0,
+   8.4,
+   2.6,
+   0.0,
+   0
+  ],
+  [
+   15.04,
+   8.4,
+   2.6,
+   0.0,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 12.5,
+   "text": "ROB REPORT #17",
+   "color": "lime",
+   "w": 400
+  }
+ ],
+ "paths": [
+  {
+   "t0": 3.23,
+   "t1": 3.93,
+   "t2": 6.9,
+   "pts": [
+    [
+     3.0,
+     3.2
+    ],
+    [
+     3.9,
+     9.0
+    ],
+    [
+     4.7,
+     14.2
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 4.03,
+   "t1": 4.73,
+   "t2": 6.9,
+   "pts": [
+    [
+     4.7,
+     14.2
+    ],
+    [
+     5.1,
+     17.0
+    ],
+    [
+     5.4,
+     19.6
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 9.1,
+   "t1": 10.0,
+   "t2": 12.5,
+   "pts": [
+    [
+     4.7,
+     15.2
+    ],
+    [
+     6.6,
+     9.0
+    ],
+    [
+     8.4,
+     2.6
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 8.9,
+   "t1": 12.5,
+   "pts": [
+    [
+     6.6,
+     0.6
+    ],
+    [
+     9.4,
+     0.6
+    ],
+    [
+     9.4,
+     4.4
+    ],
+    [
+     6.6,
+     4.4
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "marks": [
+  {
+   "t": 4.63,
+   "t1": 6.9,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 9.4,
+   "t1": 12.5,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 3.15,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #17\nTHE LATE RACKET",
+   "kind": "sticker",
+   "size": 72,
+   "w": 700,
+   "color": "lime"
+  },
+  {
+   "t0": 3.53,
+   "t1": 4.28,
+   "at": "n1",
+   "text": "Racket? Soon.",
+   "kind": "think",
+   "w": 460,
+   "dy": 130
+  },
+  {
+   "t0": 4.43,
+   "t1": 6.9,
+   "at": "n1",
+   "text": "Too late!",
+   "kind": "say",
+   "w": 380,
+   "dy": 130
+  },
+  {
+   "t0": 7.1,
+   "t1": 8.4,
+   "at": "n1",
+   "text": "Racket up first.",
+   "kind": "think",
+   "w": 520,
+   "dy": 130
+  },
+  {
+   "t0": 9.4,
+   "t1": 12.5,
+   "at": "n2",
+   "text": "Nice, Rob.",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  }
+ ],
+ "pills": [
+  {
+   "t0": 0.55,
+   "t1": 6.9,
+   "at": [
+    5,
+    7.4
+   ],
+   "text": "RACKET ARRIVES LATE",
+   "color": "bad",
+   "w": 760
+  },
+  {
+   "t0": 7.0,
+   "t1": 10.11,
+   "at": [
+    5,
+    7.4
+   ],
+   "text": "RACKET UP FIRST",
+   "color": "good",
+   "w": 700
+  },
+  {
+   "t0": 10.21,
+   "t1": 12.5,
+   "at": [
+    5,
+    7.4
+   ],
+   "text": "TIME + ACCURACY",
+   "color": "good",
+   "w": 700
+  }
+ ],
+ "flashes": [
+  6.94
+ ],
+ "end": {
+  "t0": 12.5,
+  "lines": [
+   {
+    "parts": [
+     [
+      "RACKET FIRST.",
+      "#fff"
+     ]
+    ],
+    "y": 860,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "THEN MOVE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 990,
+    "size": 104
+   },
+   {
+    "parts": [
+     [
+      "PREPARE BEFORE THE BALL ARRIVES",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1110,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   3.23,
+   "whoosh"
+  ],
+  [
+   3.93,
+   "thud"
+  ],
+  [
+   4.73,
+   "thud"
+  ],
+  [
+   6.94,
+   "whoosh"
+  ],
+  [
+   7.4,
+   "pop"
+  ],
+  [
+   8.2,
+   "thud"
+  ],
+  [
+   9.1,
+   "pop"
+  ],
+  [
+   10.0,
+   "ding"
+  ],
+  [
+   12.5,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Rob arrives at the ball. His racket does not."
+  ],
+  [
+   3.43,
+   "Racket down, feet running. The ball is past him."
+  ],
+  [
+   7.0,
+   "Fix it. Racket up before you move to the ball."
+  ],
+  [
+   10.21,
+   "Early preparation saves time and accuracy."
+  ],
+  [
+   12.6,
+   "Rob. Racket first."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.1,
+   "words": [
+    "ROB",
+    "ARRIVES",
+    "AT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.1,
+   "t1": 1.73,
+   "words": [
+    "THE",
+    "BALL."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.73,
+   "t1": 2.74,
+   "words": [
+    "HIS",
+    "RACKET",
+    "DOES"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.74,
+   "t1": 3.06,
+   "words": [
+    "NOT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.43,
+   "t1": 4.28,
+   "words": [
+    "RACKET",
+    "DOWN,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 4.28,
+   "t1": 5.19,
+   "words": [
+    "FEET",
+    "RUNNING."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.19,
+   "t1": 5.97,
+   "words": [
+    "THE",
+    "BALL",
+    "IS"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.97,
+   "t1": 6.62,
+   "words": [
+    "PAST",
+    "HIM."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.48,
+   "words": [
+    "FIX",
+    "IT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 7.48,
+   "t1": 8.51,
+   "words": [
+    "RACKET",
+    "UP",
+    "BEFORE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.51,
+   "t1": 9.24,
+   "words": [
+    "YOU",
+    "MOVE",
+    "TO"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.24,
+   "t1": 9.84,
+   "words": [
+    "THE",
+    "BALL."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.21,
+   "t1": 11.35,
+   "words": [
+    "EARLY",
+    "PREPARATION",
+    "SAVES"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.35,
+   "t1": 12.26,
+   "words": [
+    "TIME",
+    "AND",
+    "ACCURACY."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.6,
+   "t1": 13.11,
+   "words": [
+    "ROB."
+   ],
+   "size": 56,
+   "y": 1340
+  },
+  {
+   "t0": 13.11,
+   "t1": 14.53,
+   "words": [
+    "RACKET",
+    "FIRST."
+   ],
+   "size": 56,
+   "y": 1340
+  }
+ ]
+}

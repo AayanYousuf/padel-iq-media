@@ -1,0 +1,1103 @@
+{
+ "id": "tom-priya-cant-swap",
+ "engine": "engine.html",
+ "format": "story-narrated",
+ "duration": 15.85,
+ "fps": 30,
+ "music": "chill",
+ "seed": 2905,
+ "source": "FIP Rules of Padel, rule 8 (the receiving order is fixed for each set); LTA Padel, Rules of Padel, rule 8 (receiving order is set for each set); The Padel School, essential padel return rules (you stay on your chosen return side for the whole set and can switch sides with your partner when the next set starts)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      2.8,
+      17.8
+     ],
+     [
+      1,
+      2.8,
+      17.8
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.2,
+      14.0
+     ],
+     [
+      1,
+      7.2,
+      14.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.2,
+      2.8
+     ],
+     [
+      1,
+      7.2,
+      2.8
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.0,
+      7.0
+     ],
+     [
+      1,
+      3.0,
+      7.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.2,
+    2.8,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 3.69,
+   "title": "SET ONE: 3-3",
+   "sub": "CAN THEY SWAP?",
+   "color": "#ffb347"
+  },
+  {
+   "t0": 3.69,
+   "t1": 6.03,
+   "title": "PRIYA ASKS",
+   "sub": "SWAP FOR THIS GAME?",
+   "color": "#ffb347"
+  },
+  {
+   "t0": 6.03,
+   "t1": 9.82,
+   "title": "RECEIVING ORDER",
+   "sub": "FIXED FOR THE SET",
+   "color": "#ff4d4d"
+  },
+  {
+   "t0": 9.82,
+   "t1": 12.04,
+   "title": "NEXT SET",
+   "sub": "NOW THEY CAN SWAP",
+   "color": "#7dff9a"
+  },
+  {
+   "t0": 12.04,
+   "t1": 15.85,
+   "title": "CHOOSE WITH CARE",
+   "sub": "IT LASTS THE SET",
+   "color": "#7dff9a"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 3.59,
+   "parts": [
+    [
+     "TOM KEEPS MISSING.",
+     "#fff"
+    ]
+   ],
+   "y": 660,
+   "size": 96
+  },
+  {
+   "t0": 0.2,
+   "t1": 3.59,
+   "parts": [
+    [
+     "CAN THEY",
+     "#d6f23a"
+    ]
+   ],
+   "y": 800,
+   "size": 110
+  },
+  {
+   "t0": 0.3,
+   "t1": 3.59,
+   "parts": [
+    [
+     "SWAP SIDES?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 930,
+   "size": 110
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.69,
+   "accent": "#ffb347",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       17.8
+      ],
+      [
+       3.69,
+       2.8,
+       17.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       14.0
+      ],
+      [
+       3.69,
+       7.2,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       2.8
+      ],
+      [
+       3.69,
+       7.2,
+       2.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       7.0
+      ],
+      [
+       3.69,
+       3.0,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.2,
+     2.8,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     7.2,
+     2.8,
+     1.0,
+     2.4
+    ],
+    [
+     1.3,
+     2.9,
+     15.2,
+     0,
+     0
+    ],
+    [
+     1.4,
+     2.9,
+     15.2,
+     0,
+     0.5
+    ],
+    [
+     2.0,
+     2.8,
+     17.4,
+     0.9,
+     0
+    ],
+    [
+     2.0,
+     2.8,
+     17.4,
+     0.9,
+     1.0
+    ],
+    [
+     2.7,
+     3.6,
+     10.0,
+     0.4,
+     0
+    ],
+    [
+     3.1,
+     3.5,
+     10.2,
+     0,
+     0
+    ],
+    [
+     3.69,
+     3.5,
+     10.2,
+     0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.69,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 3.69,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.7,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4,
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "t0": 3.69,
+   "t1": 6.03,
+   "accent": "#ffb347",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       17.8
+      ],
+      [
+       2.34,
+       2.8,
+       17.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       14.0
+      ],
+      [
+       1.2,
+       5.2,
+       15.8
+      ],
+      [
+       2.34,
+       5.2,
+       15.8
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       2.8
+      ],
+      [
+       2.34,
+       7.2,
+       2.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       7.0
+      ],
+      [
+       2.34,
+       3.0,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.2,
+     2.8,
+     1.0,
+     0
+    ],
+    [
+     2.34,
+     7.2,
+     2.8,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.34,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 2.34,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 1.0,
+     "t1": 2.34,
+     "at": "n2",
+     "dz": 3.0,
+     "dy": -10,
+     "text": "SWAP?",
+     "color": "#ffb347",
+     "w": 240,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 6.03,
+   "t1": 9.82,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       17.8
+      ],
+      [
+       3.79,
+       2.8,
+       17.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       5.2,
+       15.8
+      ],
+      [
+       1.0,
+       5.2,
+       15.8
+      ],
+      [
+       2.2,
+       7.2,
+       14.0
+      ],
+      [
+       3.79,
+       7.2,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       2.8
+      ],
+      [
+       3.79,
+       7.2,
+       2.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       7.0
+      ],
+      [
+       3.79,
+       3.0,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.2,
+     2.8,
+     1.0,
+     0
+    ],
+    [
+     3.79,
+     7.2,
+     2.8,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 3.79,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 3.79,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.3,
+     "t1": 3.79,
+     "at": [
+      5.0,
+      11.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "FIXED FOR THE SET",
+     "color": "#ff4d4d",
+     "w": 600,
+     "h": 72,
+     "size": 38
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.2,
+     "at": "n2",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.4,
+     "dy": 0
+    }
+   ],
+   "stamp": {
+    "t": 0.6,
+    "text": "NO SWAP",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 120
+   }
+  },
+  {
+   "t0": 9.82,
+   "t1": 12.04,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       2.8,
+       17.8
+      ],
+      [
+       0.6,
+       2.8,
+       17.8
+      ],
+      [
+       1.7,
+       7.2,
+       17.8
+      ],
+      [
+       2.22,
+       7.2,
+       17.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.2,
+       14.0
+      ],
+      [
+       0.6,
+       7.2,
+       14.0
+      ],
+      [
+       1.7,
+       2.8,
+       14.0
+      ],
+      [
+       2.22,
+       2.8,
+       14.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.2,
+       2.8
+      ],
+      [
+       2.22,
+       7.2,
+       2.8
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.0,
+       7.0
+      ],
+      [
+       2.22,
+       3.0,
+       7.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.2,
+     2.8,
+     1.0,
+     0
+    ],
+    [
+     2.22,
+     7.2,
+     2.8,
+     1.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.22,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 2.22,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#d6f23a",
+     "w": 190,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.5,
+     "t1": 2.22,
+     "at": [
+      5.0,
+      11.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "NEXT SET",
+     "color": "#7dff9a",
+     "w": 420,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.8,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.4,
+     "dy": 0
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   1.3,
+   "thud"
+  ],
+  [
+   2.0,
+   "pop"
+  ],
+  [
+   2.7,
+   "thud"
+  ],
+  [
+   3.69,
+   "chime"
+  ],
+  [
+   6.63,
+   "thud"
+  ],
+  [
+   6.03,
+   "chime"
+  ],
+  [
+   9.82,
+   "pop"
+  ],
+  [
+   11.52,
+   "ding"
+  ],
+  [
+   12.04,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Tom keeps missing returns. Can they swap sides?"
+  ],
+  [
+   3.79,
+   "At three all, Priya asks to swap."
+  ],
+  [
+   6.13,
+   "Too late. The receiving order is fixed for the whole set."
+  ],
+  [
+   9.92,
+   "They can swap when the next set starts."
+  ],
+  [
+   12.14,
+   "Choose your return side with care. It lasts the set."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.37,
+   "words": [
+    "TOM",
+    "KEEPS",
+    "MISSING"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.37,
+   "t1": 1.98,
+   "words": [
+    "RETURNS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.98,
+   "t1": 2.93,
+   "words": [
+    "CAN",
+    "THEY",
+    "SWAP"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.93,
+   "t1": 3.41,
+   "words": [
+    "SIDES?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.79,
+   "t1": 4.61,
+   "words": [
+    "AT",
+    "THREE",
+    "ALL,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.61,
+   "t1": 5.44,
+   "words": [
+    "PRIYA",
+    "ASKS",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.44,
+   "t1": 5.79,
+   "words": [
+    "SWAP."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.13,
+   "t1": 6.72,
+   "words": [
+    "TOO",
+    "LATE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.72,
+   "t1": 7.89,
+   "words": [
+    "THE",
+    "RECEIVING",
+    "ORDER"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.89,
+   "t1": 8.65,
+   "words": [
+    "IS",
+    "FIXED",
+    "FOR"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.65,
+   "t1": 9.53,
+   "words": [
+    "THE",
+    "WHOLE",
+    "SET."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.92,
+   "t1": 10.58,
+   "words": [
+    "THEY",
+    "CAN",
+    "SWAP"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.58,
+   "t1": 11.24,
+   "words": [
+    "WHEN",
+    "THE",
+    "NEXT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.24,
+   "t1": 11.81,
+   "words": [
+    "SET",
+    "STARTS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.14,
+   "t1": 13.28,
+   "words": [
+    "CHOOSE",
+    "YOUR",
+    "RETURN"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.28,
+   "t1": 14.23,
+   "words": [
+    "SIDE",
+    "WITH",
+    "CARE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.23,
+   "t1": 15.01,
+   "words": [
+    "IT",
+    "LASTS",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.01,
+   "t1": 15.31,
+   "words": [
+    "SET."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ],
+ "end": {
+  "t0": 12.04,
+  "lines": [
+   {
+    "parts": [
+     [
+      "FIXED FOR THE SET.",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "SWAP AT THE NEXT ONE.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 84
+   },
+   {
+    "parts": [
+     [
+      "FIP AND LTA RULE 8",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1060,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 50
+   }
+  ]
+ }
+}

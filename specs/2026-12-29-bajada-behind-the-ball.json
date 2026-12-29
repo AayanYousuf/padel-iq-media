@@ -1,0 +1,894 @@
+{
+ "id": "bajada-behind-the-ball",
+ "engine": "engine2d.html",
+ "format": "board",
+ "duration": 16.6,
+ "fps": 30,
+ "music": "bright",
+ "seed": 2904,
+ "source": "The Padel School, where to hit the bajada (the majority of players wait for the ball to come off the glass and end up contacting behind them, it is extremely difficult to be aggressive if the ball is behind you, get your body behind it); The Padel School, padel match analysis (bajada: get behind the ball and make contact in front of your body); LTA Padel, how to play off the back glass (use the glass to attack, for example a bajada, have the racket ready early, control over power: take some pace off)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     4.0,
+     15.2
+    ],
+    [
+     2.71,
+     4.0,
+     15.2
+    ],
+    [
+     2.76,
+     4.0,
+     15.2
+    ],
+    [
+     3.21,
+     4.0,
+     15.2
+    ],
+    [
+     4.31,
+     4.4,
+     18.9
+    ],
+    [
+     10.54,
+     4.4,
+     18.9
+    ],
+    [
+     10.59,
+     3.8,
+     16.8
+    ],
+    [
+     12.34,
+     3.6,
+     18.2
+    ],
+    [
+     16.6,
+     3.6,
+     18.2
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     13.0
+    ],
+    [
+     16.6,
+     7.0,
+     13.0
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     4.2,
+     4.6
+    ],
+    [
+     16.6,
+     4.2,
+     4.6
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.0,
+     4.8
+    ],
+    [
+     16.6,
+     7.0,
+     4.8
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   4.2,
+   4.6,
+   1.0,
+   0
+  ],
+  [
+   0.3,
+   4.2,
+   4.6,
+   1.0,
+   5.5
+  ],
+  [
+   1.4,
+   4.4,
+   16.8,
+   0,
+   0
+  ],
+  [
+   1.5,
+   4.4,
+   16.8,
+   0,
+   0.5
+  ],
+  [
+   2.0,
+   4.4,
+   19.9,
+   1.0,
+   0
+  ],
+  [
+   2.05,
+   4.4,
+   19.9,
+   1.0,
+   0.1
+  ],
+  [
+   2.6,
+   4.4,
+   17.4,
+   0.6,
+   0
+  ],
+  [
+   2.71,
+   4.4,
+   17.4,
+   0.6,
+   0
+  ],
+  [
+   2.75,
+   4.2,
+   4.6,
+   1.0,
+   0
+  ],
+  [
+   2.91,
+   4.2,
+   4.6,
+   1.0,
+   5.5
+  ],
+  [
+   4.01,
+   4.4,
+   16.9,
+   0,
+   0
+  ],
+  [
+   4.11,
+   4.4,
+   16.9,
+   0,
+   0.5
+  ],
+  [
+   4.61,
+   4.4,
+   19.9,
+   1.2,
+   0
+  ],
+  [
+   4.66,
+   4.4,
+   19.9,
+   1.2,
+   0.1
+  ],
+  [
+   5.84,
+   4.4,
+   17.9,
+   1.0,
+   0
+  ],
+  [
+   5.89,
+   4.4,
+   17.9,
+   1.0,
+   4.0
+  ],
+  [
+   6.84,
+   7.0,
+   2.2,
+   0,
+   0
+  ],
+  [
+   10.54,
+   7.0,
+   2.2,
+   0,
+   0
+  ],
+  [
+   10.58,
+   4.2,
+   4.6,
+   1.0,
+   0
+  ],
+  [
+   10.74,
+   4.2,
+   4.6,
+   1.0,
+   5.5
+  ],
+  [
+   11.64,
+   3.6,
+   18.4,
+   0,
+   0
+  ],
+  [
+   11.74,
+   3.6,
+   18.4,
+   0,
+   0.5
+  ],
+  [
+   12.14,
+   3.6,
+   19.9,
+   1.0,
+   0
+  ],
+  [
+   12.19,
+   3.6,
+   19.9,
+   1.0,
+   0.1
+  ],
+  [
+   12.94,
+   3.6,
+   18.2,
+   1.0,
+   0
+  ],
+  [
+   12.99,
+   3.6,
+   18.2,
+   1.0,
+   6.0
+  ],
+  [
+   14.34,
+   5.0,
+   3.0,
+   0,
+   0
+  ],
+  [
+   16.6,
+   5.0,
+   3.0,
+   0,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0.1,
+   "t1": 2.71,
+   "text": "WAITING = TOO LATE",
+   "color": "bad",
+   "w": 560
+  },
+  {
+   "t0": 2.81,
+   "t1": 14.97,
+   "text": "BAJADA: THREE STEPS",
+   "color": "warn",
+   "w": 600
+  }
+ ],
+ "paths": [
+  {
+   "t0": 1.5,
+   "t1": 2.0,
+   "t2": 2.71,
+   "pts": [
+    [
+     4.4,
+     16.8
+    ],
+    [
+     4.4,
+     18.4
+    ],
+    [
+     4.4,
+     19.9
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 2.05,
+   "t1": 2.6,
+   "t2": 2.71,
+   "pts": [
+    [
+     4.4,
+     19.9
+    ],
+    [
+     4.4,
+     18.6
+    ],
+    [
+     4.4,
+     17.4
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 5.89,
+   "t1": 6.84,
+   "t2": 10.54,
+   "pts": [
+    [
+     4.4,
+     17.9
+    ],
+    [
+     5.8,
+     10.0
+    ],
+    [
+     7.0,
+     2.2
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 12.99,
+   "t1": 14.34,
+   "t2": 14.97,
+   "pts": [
+    [
+     3.6,
+     18.2
+    ],
+    [
+     4.3,
+     10.0
+    ],
+    [
+     5.0,
+     3.0
+    ]
+   ],
+   "color": "warn",
+   "solid": false
+  }
+ ],
+ "zones": [
+  {
+   "t0": 3.41,
+   "t1": 10.54,
+   "pts": [
+    [
+     3.4,
+     18.4
+    ],
+    [
+     5.4,
+     18.4
+    ],
+    [
+     5.4,
+     19.9
+    ],
+    [
+     3.4,
+     19.9
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "cones": [
+  {
+   "t0": 5.89,
+   "t1": 7.74,
+   "from": [
+    4.4,
+    17.9
+   ],
+   "to": [
+    7.0,
+    3.0
+   ],
+   "spread": 16,
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.81,
+   "t1": 14.97,
+   "at": [
+    5,
+    6.2
+   ],
+   "text": "#1 BODY BEHIND THE BALL",
+   "color": "good",
+   "w": 820
+  },
+  {
+   "t0": 5.34,
+   "t1": 14.97,
+   "at": [
+    5,
+    7.9
+   ],
+   "text": "#2 HIT IT IN FRONT",
+   "color": "good",
+   "w": 700
+  },
+  {
+   "t0": 10.64,
+   "t1": 14.97,
+   "at": [
+    5,
+    9.5
+   ],
+   "text": "#3 NO TIME? PACE OFF",
+   "color": "warn",
+   "w": 760
+  }
+ ],
+ "marks": [
+  {
+   "t": 2.5,
+   "t1": 2.71,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 5.94,
+   "t1": 10.54,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.4,
+   "t1": 1.5,
+   "at": "n1",
+   "text": "Wait for it.",
+   "kind": "think",
+   "w": 440,
+   "dy": 130
+  },
+  {
+   "t0": 2.1,
+   "t1": 2.71,
+   "at": "n1",
+   "text": "Behind me!",
+   "kind": "say",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 10.94,
+   "t1": 12.84,
+   "at": "n1",
+   "text": "Safe. Pace off.",
+   "kind": "think",
+   "w": 520,
+   "dy": 130
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0.05,
+   "t1": 2.66,
+   "parts": [
+    [
+     "BAJADA?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 640,
+   "size": 130
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.66,
+   "parts": [
+    [
+     "DON'T WAIT",
+     "#fff"
+    ]
+   ],
+   "y": 780,
+   "size": 110
+  },
+  {
+   "t0": 0.3,
+   "t1": 2.66,
+   "parts": [
+    [
+     "FOR THE BALL.",
+     "#fff"
+    ]
+   ],
+   "y": 910,
+   "size": 104
+  }
+ ],
+ "flashes": [
+  2.75,
+  10.58
+ ],
+ "end": {
+  "t0": 14.97,
+  "lines": [
+   {
+    "parts": [
+     [
+      "BEHIND THE BALL.",
+      "#fff"
+     ]
+    ],
+    "y": 780,
+    "size": 92
+   },
+   {
+    "parts": [
+     [
+      "HIT IT IN FRONT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 910,
+    "size": 98
+   },
+   {
+    "parts": [
+     [
+      "NO TIME? PACE OFF, PLAY SAFE",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1040,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   1.4,
+   "thud"
+  ],
+  [
+   2.0,
+   "thud"
+  ],
+  [
+   2.75,
+   "whoosh"
+  ],
+  [
+   4.01,
+   "thud"
+  ],
+  [
+   4.61,
+   "thud"
+  ],
+  [
+   5.84,
+   "pop"
+  ],
+  [
+   6.84,
+   "ding"
+  ],
+  [
+   10.58,
+   "whoosh"
+  ],
+  [
+   11.64,
+   "thud"
+  ],
+  [
+   12.94,
+   "pop"
+  ],
+  [
+   14.97,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Bajada? Do not wait for the ball."
+  ],
+  [
+   2.81,
+   "One. Get your body behind it."
+  ],
+  [
+   5.34,
+   "Two. Hit it in front of you. Behind you, it is very hard to attack."
+  ],
+  [
+   10.64,
+   "Three. Cannot get there? Take pace off and play it safe."
+  ],
+  [
+   15.07,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.69,
+   "words": [
+    "BAJADA?"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 0.69,
+   "t1": 1.51,
+   "words": [
+    "DO",
+    "NOT",
+    "WAIT"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 1.51,
+   "t1": 2.45,
+   "words": [
+    "FOR",
+    "THE",
+    "BALL."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 2.81,
+   "t1": 3.17,
+   "words": [
+    "ONE."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 3.17,
+   "t1": 4.2,
+   "words": [
+    "GET",
+    "YOUR",
+    "BODY"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 4.2,
+   "t1": 5.0,
+   "words": [
+    "BEHIND",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 5.34,
+   "t1": 5.7,
+   "words": [
+    "TWO."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 5.7,
+   "t1": 6.41,
+   "words": [
+    "HIT",
+    "IT",
+    "IN"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 6.41,
+   "t1": 7.42,
+   "words": [
+    "FRONT",
+    "OF",
+    "YOU."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 7.42,
+   "t1": 8.27,
+   "words": [
+    "BEHIND",
+    "YOU,"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 8.27,
+   "t1": 9.06,
+   "words": [
+    "IT",
+    "IS",
+    "VERY"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 9.06,
+   "t1": 10.21,
+   "words": [
+    "HARD",
+    "TO",
+    "ATTACK."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 10.64,
+   "t1": 11.13,
+   "words": [
+    "THREE."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 11.13,
+   "t1": 12.41,
+   "words": [
+    "CANNOT",
+    "GET",
+    "THERE?"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 12.41,
+   "t1": 13.4,
+   "words": [
+    "TAKE",
+    "PACE",
+    "OFF"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 13.4,
+   "t1": 14.24,
+   "words": [
+    "AND",
+    "PLAY",
+    "IT"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 14.24,
+   "t1": 14.67,
+   "words": [
+    "SAFE."
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 15.07,
+   "t1": 15.57,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1290
+  },
+  {
+   "t0": 15.57,
+   "t1": 16.12,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 60,
+   "y": 1290
+  }
+ ]
+}
