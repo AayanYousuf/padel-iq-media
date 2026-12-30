@@ -1,0 +1,10 @@
+{
+ "note": "All 15 posts scheduled via Buffer on 2026-12-30 (assets uploaded with upload_asset from raw URLs, one asset per video reused across the three channels).",
+ "slots": {
+  "poach-call-it": "08:00",
+  "stairs-to-the-net": "10:30",
+  "tom-priya-too-early": "13:00",
+  "rob-forgot-ends": "16:00",
+  "feet-reset-or-rush": "19:00"
+ }
+}

@@ -98,3 +98,7 @@ Note: ROB REPORT #2 posted (13:00), part of the 2026-12-07 experiment; no new ex
 
 ## 2026-12-07
 EXPERIMENT: new recurring series title `ROB REPORT #1` (Reckless Rob comic, tag pill, 'Tag the Rob in your group'). Judge over 2 to 4 weeks against other comics. Also first use of a spoken A or B answer-last quiz inside the narrated story look (bandeja or vibora). No metrics yet, weekly review on Sundays.
+
+## 2026-12-30
+EXPERIMENT: second "one picture" board, an invented analogy named on screen (THE STAIRS, `stairs-to-the-net`, 10:30) for advancing to the net in stages. Compare watch time and saves with plain tactics boards and with THE REVOLVING DOOR (2026-12-14) over 2 to 4 weeks. Also first poaching video (call it first, `poach-call-it`, 08:00).
+Note: 15 posts accepted for 08:00, 10:30, 13:00, 16:00 and 19:00 (looks 4, 7, 8, 6 and 2, none repeating yesterday's look in the same slot). ROB REPORT #18 posted (16:00). 19:00 quiz `feet-reset-or-rush` answered last (A or B). Not a Sunday, so no weekly review. Buffer still shows a limit of 10 scheduled posts but has not enforced it. Research note: several coaching pages returned little text, so sources are Padel Rules, Padel Mad, Padel Coach Finder, Padel Encyclopedia and Americano Padel plus FIP and LTA rulebooks.

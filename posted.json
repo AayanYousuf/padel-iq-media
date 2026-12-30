@@ -1272,6 +1272,61 @@
    "source": "FIP Rules of Padel, rule 8 (the receiving order is fixed for each set); LTA Padel, Rules of Padel, rule 8 (receiving order is set for each set); The Padel School, essential padel return rules (you stay on your chosen return side for the whole set and can switch sides with your partner when the next set starts)",
    "hook": "Tom keeps missing returns. Can they swap sides?",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-30",
+   "id": "poach-call-it",
+   "look": "4 3D explainer with subtitles (voiced, driven)",
+   "topic": "poaching: call it before you move, take a weak ball through the middle, partner slides, no call and both swing loses the point",
+   "slot": "08:00",
+   "source": "Padel Rules (padel-rules.pages.dev), net play strategy; Padel Mad, padel court positioning guide; Padel Coach Finder, padel tactics guide; FIP and LTA Rules of Padel, rule 13 (both partners hitting loses the point)",
+   "hook": "Padel poaching? Call it first.",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-30",
+   "id": "stairs-to-the-net",
+   "look": "7 top-down tactics board (voiced, bright)",
+   "topic": "advance in stages: deep lob, service line together, net only on a short ball, stay back after a weak shot (EXPERIMENT: one picture, THE STAIRS)",
+   "slot": "10:30",
+   "source": "Padel Mad, court positioning guide; Padel Coach Finder, padel tactics guide; Padel Encyclopedia, beginner strategy",
+   "hook": "Stop sprinting to the net. Take the stairs.",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-30",
+   "id": "tom-priya-too-early",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: hitting the ball before it has crossed the net loses the point (FIP and LTA rule 13)",
+   "slot": "13:00",
+   "source": "FIP Rules of Padel, rule 13 (hitting the ball before it has gone over the net loses the point); LTA Padel, Rules of Padel, rule 13",
+   "hook": "A short ball dies at the net. Whose point?",
+   "format": "story",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-30",
+   "id": "rob-forgot-ends",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "rule: forgot to change ends, correct it when noticed and points stand (ROB REPORT #18, FIP and LTA rule 5)",
+   "slot": "16:00",
+   "source": "FIP Rules of Padel, rule 5 (change ends after the 1st, 3rd and every odd game; a missed change is corrected when found and earlier points stand); LTA Padel, Rules of Padel, rule 5",
+   "hook": "Rob forgot to change ends. Replay the points?",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-30",
+   "id": "feet-reset-or-rush",
+   "look": "2 3D quiz A or B (voiced, driven)",
+   "topic": "low ball at your feet: below net height survive first, reset with a high lob, do not rush the net",
+   "slot": "19:00",
+   "source": "Padel Coach Finder, padel tactics guide; Americano Padel, padel tactics guide; Padel Encyclopedia, beginner strategy",
+   "hook": "A low ball lands at your feet. Rush the net?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }
