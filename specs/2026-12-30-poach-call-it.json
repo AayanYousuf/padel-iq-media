@@ -1,0 +1,1136 @@
+{
+ "id": "poach-call-it",
+ "engine": "engine.html",
+ "format": "explainer",
+ "duration": 16.62,
+ "fps": 30,
+ "music": "driven",
+ "seed": 3001,
+ "source": "Padel Rules (padel-rules.pages.dev), net play strategy (you may cross to volley a weak floating ball through the middle, call it before you move, your partner covers the side you left, only one of you may hit it); Padel Mad, padel court positioning guide (the server's partner poaches if the return goes through the middle and signals whether they will poach or hold); Padel Coach Finder, padel tactics guide (the net player poaches to the open court); FIP and LTA Rules of Padel, rule 13 (both partners hitting the ball loses the point)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.0,
+      12.8
+     ],
+     [
+      1,
+      3.0,
+      12.8
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      12.8
+     ],
+     [
+      1,
+      7.0,
+      12.8
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      4.0
+     ],
+     [
+      1,
+      3.2,
+      4.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      4.0
+     ],
+     [
+      1,
+      6.8,
+      4.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.2,
+    4.0,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 2.58,
+   "parts": [
+    [
+     "POACHING?",
+     "#fff"
+    ]
+   ],
+   "y": 650,
+   "size": 124
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.58,
+   "parts": [
+    [
+     "CALL IT",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 124
+  },
+  {
+   "t0": 0.3,
+   "t1": 2.58,
+   "parts": [
+    [
+     "FIRST.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 930,
+   "size": 124
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 2.6799999999999997,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       3.0,
+       12.8
+      ],
+      [
+       2.68,
+       3.0,
+       12.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       7.0,
+       12.8
+      ],
+      [
+       2.68,
+       7.0,
+       12.8
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.2,
+       4.0
+      ],
+      [
+       2.68,
+       3.2,
+       4.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       4.0
+      ],
+      [
+       2.68,
+       6.8,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     3.2,
+     4.0,
+     1.0,
+     0
+    ],
+    [
+     0.27,
+     3.2,
+     4.0,
+     1.0,
+     2.4
+    ],
+    [
+     1.88,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ],
+    [
+     2.68,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.6799999999999997,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 2.6799999999999997,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#7fd4ff",
+     "w": 200,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 2.6799999999999997,
+   "t1": 4.83,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       3.0,
+       12.8
+      ],
+      [
+       2.15,
+       3.0,
+       12.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       7.0,
+       12.8
+      ],
+      [
+       1.72,
+       5.9,
+       12.6
+      ],
+      [
+       2.15,
+       5.9,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.2,
+       4.0
+      ],
+      [
+       2.15,
+       3.2,
+       4.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       4.0
+      ],
+      [
+       2.15,
+       6.8,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ],
+    [
+     1.08,
+     5.0,
+     12.5,
+     1.0,
+     0
+    ],
+    [
+     2.15,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "WEAK AND THROUGH THE MIDDLE",
+    "color": "#7dff9a",
+    "w": 820
+   },
+   "zones": [
+    {
+     "t0": 0.2,
+     "t1": 2.1500000000000004,
+     "pts": [
+      [
+       3.8,
+       10.4
+      ],
+      [
+       6.2,
+       10.4
+      ],
+      [
+       6.2,
+       15.0
+      ],
+      [
+       3.8,
+       15.0
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 2.1500000000000004,
+     "at": [
+      5.0,
+      15.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "MIDDLE",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "t0": 4.83,
+   "t1": 7.33,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       3.0,
+       12.8
+      ],
+      [
+       1.75,
+       4.8,
+       12.8
+      ],
+      [
+       2.5,
+       4.8,
+       12.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       5.9,
+       12.6
+      ],
+      [
+       1.25,
+       5.4,
+       12.4
+      ],
+      [
+       2.5,
+       5.4,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.2,
+       4.0
+      ],
+      [
+       2.5,
+       3.2,
+       4.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       4.0
+      ],
+      [
+       2.5,
+       6.8,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ],
+    [
+     1.12,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ],
+    [
+     1.25,
+     5.0,
+     12.4,
+     0.9,
+     0.3
+    ],
+    [
+     2.25,
+     4.6,
+     3.4,
+     0.0,
+     0
+    ],
+    [
+     2.5,
+     4.6,
+     3.4,
+     0.0,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "CALL IT FIRST",
+    "color": "#d6f23a",
+    "w": 560
+   },
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.5,
+     "at": "n2",
+     "dz": 3.0,
+     "dy": -10,
+     "text": "MINE!",
+     "color": "#d6f23a",
+     "w": 240,
+     "h": 72,
+     "size": 44
+    },
+    {
+     "t0": 0.5,
+     "t1": 2.5,
+     "at": "n1",
+     "dz": 3.0,
+     "dy": -10,
+     "text": "COVERING",
+     "color": "#7dff9a",
+     "w": 360,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "links": [
+    {
+     "t0": 0.6,
+     "t1": 2.5,
+     "a": "n1",
+     "b": "n2",
+     "color": "#7dff9a"
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.0,
+     "at": [
+      4.6,
+      3.4
+     ],
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 0,
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "t0": 7.33,
+   "t1": 11.21,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       3.0,
+       12.8
+      ],
+      [
+       1.94,
+       4.5,
+       12.6
+      ],
+      [
+       3.88,
+       4.5,
+       12.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       7.0,
+       12.8
+      ],
+      [
+       1.94,
+       5.5,
+       12.6
+      ],
+      [
+       3.88,
+       5.5,
+       12.6
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.2,
+       4.0
+      ],
+      [
+       3.88,
+       3.2,
+       4.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       4.0
+      ],
+      [
+       3.88,
+       6.8,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ],
+    [
+     3.88,
+     5.0,
+     12.4,
+     0.9,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "NO CALL",
+    "color": "#ff4d4d",
+    "w": 420
+   },
+   "labels": [
+    {
+     "t0": 0.5,
+     "t1": 3.880000000000001,
+     "at": [
+      5.0,
+      15.4
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "BOTH SWING",
+     "color": "#ff4d4d",
+     "w": 420,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "links": [
+    {
+     "t0": 0.4,
+     "t1": 3.880000000000001,
+     "a": "n1",
+     "b": "n2",
+     "color": "#ff4d4d"
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.9400000000000004,
+     "at": [
+      5.0,
+      12.4
+     ],
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 0.5,
+     "dy": 0
+    }
+   ],
+   "stamp": {
+    "t": 2.134000000000001,
+    "text": "POINT LOST",
+    "color": "#ff4d4d",
+    "y": 1230,
+    "size": 100
+   }
+  },
+  {
+   "t0": 11.21,
+   "t1": 16.62,
+   "accent": "#d6f23a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       4.8,
+       12.8
+      ],
+      [
+       5.41,
+       4.8,
+       12.8
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       5.4,
+       12.4
+      ],
+      [
+       5.41,
+       5.4,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.2,
+       4.0
+      ],
+      [
+       5.41,
+       3.2,
+       4.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       4.0
+      ],
+      [
+       5.41,
+       6.8,
+       4.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     4.6,
+     3.4,
+     0.0,
+     0
+    ],
+    [
+     5.41,
+     4.6,
+     3.4,
+     0.0,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.2,
+     "t1": 5.41,
+     "at": [
+      5.0,
+      15.6
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "CALL. TAKE. SLIDE.",
+     "color": "#d6f23a",
+     "w": 560,
+     "h": 72,
+     "size": 40
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   1.7,
+   "thud"
+  ],
+  [
+   2.78,
+   "chime"
+  ],
+  [
+   4.93,
+   "pop"
+  ],
+  [
+   6.33,
+   "ding"
+  ],
+  [
+   7.43,
+   "pop"
+  ],
+  [
+   8.43,
+   "thud"
+  ],
+  [
+   11.31,
+   "chime"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Poaching? Call it before you move."
+  ],
+  [
+   2.78,
+   "Poach a weak ball floating through the middle."
+  ],
+  [
+   4.93,
+   "Say mine, so your partner covers your side."
+  ],
+  [
+   7.43,
+   "No call? You both swing. Point lost."
+  ],
+  [
+   11.31,
+   "Call it. Take it. Partner slides."
+  ],
+  [
+   15.04,
+   "Send this to your partner."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.82,
+   "words": [
+    "POACHING?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 0.82,
+   "t1": 1.81,
+   "words": [
+    "CALL",
+    "IT",
+    "BEFORE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.81,
+   "t1": 2.48,
+   "words": [
+    "YOU",
+    "MOVE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.78,
+   "t1": 3.29,
+   "words": [
+    "POACH",
+    "A",
+    "WEAK"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.29,
+   "t1": 4.16,
+   "words": [
+    "BALL",
+    "FLOATING",
+    "THROUGH"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.16,
+   "t1": 4.63,
+   "words": [
+    "THE",
+    "MIDDLE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.93,
+   "t1": 5.43,
+   "words": [
+    "SAY",
+    "MINE,"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.43,
+   "t1": 6.24,
+   "words": [
+    "SO",
+    "YOUR",
+    "PARTNER"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 6.24,
+   "t1": 7.14,
+   "words": [
+    "COVERS",
+    "YOUR",
+    "SIDE."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.43,
+   "t1": 8.3,
+   "words": [
+    "NO",
+    "CALL?"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.3,
+   "t1": 9.85,
+   "words": [
+    "YOU",
+    "BOTH",
+    "SWING."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.85,
+   "t1": 11.01,
+   "words": [
+    "POINT",
+    "LOST."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.31,
+   "t1": 12.22,
+   "words": [
+    "CALL",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.22,
+   "t1": 13.13,
+   "words": [
+    "TAKE",
+    "IT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 13.13,
+   "t1": 14.74,
+   "words": [
+    "PARTNER",
+    "SLIDES."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.04,
+   "t1": 15.56,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 15.56,
+   "t1": 16.12,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ],
+ "end": {
+  "t0": 11.21,
+  "lines": [
+   {
+    "parts": [
+     [
+      "CALL IT.",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "TAKE IT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 104
+   },
+   {
+    "parts": [
+     [
+      "PARTNER SLIDES.",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1050,
+    "size": 72
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ }
+}
