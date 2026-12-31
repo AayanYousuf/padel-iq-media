@@ -1,0 +1,10 @@
+{
+ "note": "All 15 posts scheduled via Buffer on 2026-12-31 (assets uploaded with upload_asset from raw URLs, one asset per video reused across the three channels).",
+ "slots": {
+  "vibora-not-flat-out": "08:00",
+  "double-glass-dont-turn": "10:30",
+  "volley-the-serve": "13:00",
+  "squeeze-the-handle": "16:00",
+  "tom-priya-super-tie-break": "19:00"
+ }
+}

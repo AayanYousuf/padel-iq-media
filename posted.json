@@ -1327,6 +1327,61 @@
    "hook": "A low ball lands at your feet. Rush the net?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2026-12-31",
+   "id": "vibora-not-flat-out",
+   "look": "7 top-down tactics board (voiced, bright)",
+   "topic": "vibora: do not hit it flat out, slice it a little slower, aim deep at the side glass corner, the low ball makes them play up",
+   "slot": "08:00",
+   "source": "The Padel School, improve your vibora with these tips; Padel Rules, the vibora technique",
+   "hook": "Stop hitting every vibora flat out.",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-31",
+   "id": "double-glass-dont-turn",
+   "look": "4 3D explainer with subtitles (voiced, driven)",
+   "topic": "double glass (back glass then side glass): do not turn the moment it hits the back glass, let it pass, turn side on, hit in front with room from the glass, hit forward",
+   "slot": "10:30",
+   "source": "The Padel School, double glass without turn; Tennis Warehouse Learning Center, using the walls in padel",
+   "hook": "Back glass, then side glass. Turn now?",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-31",
+   "id": "volley-the-serve",
+   "look": "3 3D myth versus fact (voiced, chill)",
+   "topic": "rule: the serve must bounce before the receiver hits it, even if they stand outside the box (LTA rule 8)",
+   "slot": "13:00",
+   "source": "LTA Padel, Rules of Padel, rule 8; Padel Rules, 13 common padel mistakes",
+   "hook": "The serve comes over. Can you volley it?",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-31",
+   "id": "squeeze-the-handle",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "grip: continental grip, relaxed until contact, firm up at contact only, loosen between points",
+   "slot": "16:00",
+   "source": "The Padel School, find your padel grip; Padel Rules, padel grip technique",
+   "hook": "POV: you squeeze the handle for the whole rally.",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2026-12-31",
+   "id": "tom-priya-super-tie-break",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: super tie-break replaces the third set at one set all, first to 10, win by 2",
+   "slot": "19:00",
+   "source": "LTA Padel, Rules of Padel, rule 1 alternative scoring; Padel Rules, alternative scoring; PadelPoint, tie-break versus super tie-break",
+   "hook": "One set each. Is there a third set?",
+   "format": "story",
+   "scheduled": true
   }
  ]
 }
