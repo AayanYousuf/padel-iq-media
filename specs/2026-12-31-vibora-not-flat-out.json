@@ -1,0 +1,732 @@
+{
+ "id": "vibora-not-flat-out",
+ "engine": "engine2d.html",
+ "format": "board",
+ "music": "bright",
+ "seed": 3101,
+ "source": "The Padel School, improve your vibora with these tips (slice towards the corner, slightly slower with the right speed and spin still works, the low ball forces the opponent to play up and leaves you an easier ball at the net); Padel Rules, the vibora technique (aim for the side glass corner so the ball stays low, hitting it as hard as possible is the most common mistake, control the pace)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.8,
+     12.6
+    ],
+    [
+     15.350000000000001,
+     3.8,
+     12.6
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     12.4
+    ],
+    [
+     15.350000000000001,
+     7.0,
+     12.4
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.4,
+     3.4
+    ],
+    [
+     15.350000000000001,
+     3.4,
+     3.4
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     3.0
+    ],
+    [
+     1.1,
+     5.6,
+     2.8
+    ],
+    [
+     2.27,
+     5.6,
+     2.8
+    ],
+    [
+     4.81,
+     6.8,
+     3.0
+    ],
+    [
+     5.81,
+     8.6,
+     2.2
+    ],
+    [
+     15.350000000000001,
+     8.6,
+     2.2
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.8,
+   12.6,
+   2.0,
+   0
+  ],
+  [
+   0.4,
+   3.8,
+   12.6,
+   2.0,
+   0.9
+  ],
+  [
+   1.1,
+   5.6,
+   2.6,
+   0.0,
+   0
+  ],
+  [
+   1.15,
+   5.6,
+   2.6,
+   0.0,
+   0.0
+  ],
+  [
+   1.9,
+   5.5,
+   3.0,
+   1.4,
+   0
+  ],
+  [
+   2.27,
+   5.5,
+   3.0,
+   1.4,
+   0
+  ],
+  [
+   2.32,
+   3.8,
+   12.6,
+   2.0,
+   0
+  ],
+  [
+   4.81,
+   3.8,
+   12.6,
+   2.0,
+   0
+  ],
+  [
+   5.01,
+   3.8,
+   12.6,
+   2.0,
+   0.5
+  ],
+  [
+   5.76,
+   8.8,
+   1.6,
+   0.0,
+   0
+  ],
+  [
+   5.81,
+   8.8,
+   1.6,
+   0.0,
+   0.0
+  ],
+  [
+   6.609999999999999,
+   8.6,
+   2.4,
+   0.5,
+   0
+  ],
+  [
+   6.81,
+   8.6,
+   2.4,
+   0.5,
+   1.8
+  ],
+  [
+   7.91,
+   6.2,
+   11.8,
+   0.4,
+   0
+  ],
+  [
+   11.95,
+   6.2,
+   11.8,
+   0.4,
+   0
+  ],
+  [
+   12.0,
+   3.8,
+   12.6,
+   1.6,
+   0
+  ],
+  [
+   15.350000000000001,
+   3.8,
+   12.6,
+   1.6,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0.1,
+   "t1": 2.17,
+   "text": "FLAT OUT = SITS UP",
+   "color": "bad",
+   "w": 640
+  },
+  {
+   "t0": 2.37,
+   "t1": 11.85,
+   "text": "SPIN AND DEPTH",
+   "color": "good",
+   "w": 640
+  }
+ ],
+ "paths": [
+  {
+   "t0": 0.45,
+   "t1": 1.1,
+   "t2": 2.17,
+   "pts": [
+    [
+     3.8,
+     12.6
+    ],
+    [
+     4.7,
+     7.5
+    ],
+    [
+     5.6,
+     2.6
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 5.01,
+   "t1": 5.76,
+   "t2": 11.85,
+   "pts": [
+    [
+     3.8,
+     12.6
+    ],
+    [
+     6.4,
+     7.0
+    ],
+    [
+     8.8,
+     1.6
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  },
+  {
+   "t0": 6.81,
+   "t1": 7.81,
+   "t2": 11.85,
+   "pts": [
+    [
+     8.6,
+     2.4
+    ],
+    [
+     7.6,
+     7.0
+    ],
+    [
+     6.2,
+     11.8
+    ]
+   ],
+   "color": "warn",
+   "solid": false
+  }
+ ],
+ "zones": [
+  {
+   "t0": 5.109999999999999,
+   "t1": 11.85,
+   "pts": [
+    [
+     7.8,
+     0.4
+    ],
+    [
+     9.6,
+     0.4
+    ],
+    [
+     9.6,
+     3.8
+    ],
+    [
+     7.8,
+     3.8
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.37,
+   "t1": 11.85,
+   "at": [
+    5,
+    6.6
+   ],
+   "text": "#1 SLICE, A LITTLE SLOWER",
+   "color": "good",
+   "w": 900
+  },
+  {
+   "t0": 5.31,
+   "t1": 11.85,
+   "at": [
+    5,
+    8.1
+   ],
+   "text": "#2 DEEP, SIDE GLASS CORNER",
+   "color": "good",
+   "w": 900
+  },
+  {
+   "t0": 8.27,
+   "t1": 11.85,
+   "at": [
+    5,
+    9.6
+   ],
+   "text": "#3 LOW BALL, THEY PLAY UP",
+   "color": "good",
+   "w": 900
+  }
+ ],
+ "marks": [
+  {
+   "t": 1.9,
+   "t1": 2.17,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 8.01,
+   "t1": 11.85,
+   "at": "n2",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.2,
+   "t1": 1.0,
+   "at": "n1",
+   "text": "Full power!",
+   "kind": "think",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 1.9,
+   "t1": 2.17,
+   "at": "f2",
+   "text": "Free ball!",
+   "kind": "say",
+   "w": 420,
+   "dy": -130
+  },
+  {
+   "t0": 8.01,
+   "t1": 11.85,
+   "at": "n2",
+   "text": "Mine.",
+   "kind": "say",
+   "w": 300,
+   "dy": 130
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0.05,
+   "t1": 2.15,
+   "parts": [
+    [
+     "STOP HITTING",
+     "#d6f23a"
+    ]
+   ],
+   "y": 640,
+   "size": 100
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.15,
+   "parts": [
+    [
+     "EVERY VIBORA",
+     "#fff"
+    ]
+   ],
+   "y": 770,
+   "size": 100
+  },
+  {
+   "t0": 0.3,
+   "t1": 2.15,
+   "parts": [
+    [
+     "FLAT OUT.",
+     "#fff"
+    ]
+   ],
+   "y": 900,
+   "size": 110
+  }
+ ],
+ "flashes": [
+  2.27,
+  11.95
+ ],
+ "end": {
+  "t0": 11.95,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SPIN AND DEPTH",
+      "#fff"
+     ]
+    ],
+    "y": 780,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "BEAT SPEED.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 910,
+    "size": 104
+   },
+   {
+    "parts": [
+     [
+      "SLICE, SIDE GLASS CORNER, LOW",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1040,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.4,
+   "whoosh"
+  ],
+  [
+   1.1,
+   "thud"
+  ],
+  [
+   2.27,
+   "whoosh"
+  ],
+  [
+   5.76,
+   "thud"
+  ],
+  [
+   2.37,
+   "tick"
+  ],
+  [
+   5.31,
+   "tick"
+  ],
+  [
+   8.27,
+   "tick"
+  ],
+  [
+   7.91,
+   "ding"
+  ],
+  [
+   12.05,
+   "chime"
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.15,
+   "words": [
+    "STOP",
+    "HITTING",
+    "EVERY"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 1.15,
+   "t1": 2.04,
+   "words": [
+    "VIBORA",
+    "FLAT",
+    "OUT."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 2.37,
+   "t1": 3.59,
+   "words": [
+    "ONE.",
+    "SLICE",
+    "IT,"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 3.59,
+   "t1": 4.98,
+   "words": [
+    "A",
+    "LITTLE",
+    "SLOWER."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 5.31,
+   "t1": 6.24,
+   "words": [
+    "TWO.",
+    "AIM",
+    "DEEP"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 6.24,
+   "t1": 7.02,
+   "words": [
+    "AT",
+    "THE",
+    "SIDE"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 7.02,
+   "t1": 7.94,
+   "words": [
+    "GLASS",
+    "CORNER."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 8.27,
+   "t1": 9.02,
+   "words": [
+    "THREE.",
+    "A",
+    "LOW"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 9.02,
+   "t1": 9.96,
+   "words": [
+    "BALL",
+    "MAKES",
+    "THEM"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 9.96,
+   "t1": 10.72,
+   "words": [
+    "PLAY",
+    "UP,",
+    "AND"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 10.72,
+   "t1": 11.47,
+   "words": [
+    "YOU",
+    "KEEP",
+    "THE"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 11.47,
+   "t1": 11.72,
+   "words": [
+    "NET."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 12.05,
+   "t1": 12.8,
+   "words": [
+    "SPIN",
+    "AND",
+    "DEPTH"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 12.8,
+   "t1": 13.39,
+   "words": [
+    "BEAT",
+    "SPEED."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 13.72,
+   "t1": 14.22,
+   "words": [
+    "SEND",
+    "THIS",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 14.22,
+   "t1": 14.77,
+   "words": [
+    "YOUR",
+    "PARTNER."
+   ],
+   "size": 60,
+   "y": 1400
+  }
+ ],
+ "duration": 15.35,
+ "voice": [
+  [
+   0.15,
+   "Stop hitting every vibora flat out."
+  ],
+  [
+   2.37,
+   "One. Slice it, a little slower."
+  ],
+  [
+   5.31,
+   "Two. Aim deep at the side glass corner."
+  ],
+  [
+   8.27,
+   "Three. A low ball makes them play up, and you keep the net."
+  ],
+  [
+   12.05,
+   "Spin and depth beat speed."
+  ],
+  [
+   13.72,
+   "Send this to your partner."
+  ]
+ ],
+ "fps": 30
+}
