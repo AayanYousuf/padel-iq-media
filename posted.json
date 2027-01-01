@@ -1382,6 +1382,61 @@
    "hook": "One set each. Is there a third set?",
    "format": "story",
    "scheduled": true
+  },
+  {
+   "date": "2027-01-01",
+   "id": "bandeja-sits-up",
+   "look": "1 3D rally with shot labels (voiced, driven)",
+   "topic": "bandeja bounces high: contact in front at forehead height, high elbow, brush down, not behind you and not too hard",
+   "slot": "08:00",
+   "source": "The Padel School, is your bandeja too bouncy; LTA Ely Padel Club, keep the ball low with the bandeja",
+   "hook": "Why does your bandeja sit up?",
+   "format": "rally",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-01",
+   "id": "backhand-volley-punch",
+   "look": "7 top-down tactics board (voiced, bright)",
+   "topic": "backhand volley: turn shoulders and racket to back shoulder, step across, short punch in front with a slightly open face",
+   "slot": "10:30",
+   "source": "The Padel School, backhand volley; Padel Browser, how to hit a volley; LTA Padel, volley tips",
+   "hook": "Stop swinging your backhand volley.",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-01",
+   "id": "rob-tennis-swing",
+   "look": "6 top-down comic (voiced, bright)",
+   "topic": "tennis swing in padel: short backswing, racket early, hit in front, light brush so it dips (ROB REPORT #19)",
+   "slot": "13:00",
+   "source": "LTA Padel, forehands and backhands; Head, beginner's guide to padel shots; The Padel School, which padel forehand should you use",
+   "hook": "Reckless Rob plays padel like it is tennis.",
+   "format": "comic",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-01",
+   "id": "tom-priya-outside-ball",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: a loose ball from another court is a let, call it at once or lose the right, the point is replayed (LTA rule 10)",
+   "slot": "16:00",
+   "source": "LTA Padel, Rules of Padel, rule 10; Padel Rules, padel let rule explained",
+   "hook": "A ball rolls in from the next court. Replay?",
+   "format": "story",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-01",
+   "id": "above-head-volley-or-overhead",
+   "look": "2 3D quiz A or B (voiced, driven)",
+   "topic": "ball above head height at the net: play the overhead, volley at shoulder height or lower",
+   "slot": "19:00",
+   "source": "The Padel School, how to attack backhand volleys; Padel Browser, how to hit a volley in padel",
+   "hook": "The ball is above your head at the net. Volley it?",
+   "format": "quiz",
+   "scheduled": true
   }
  ]
 }
