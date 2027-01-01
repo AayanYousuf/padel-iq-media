@@ -1,0 +1,653 @@
+{
+ "id": "backhand-volley-punch",
+ "engine": "engine2d.html",
+ "format": "board",
+ "music": "bright",
+ "seed": 3202,
+ "duration": 17.29,
+ "fps": 30,
+ "source": "The Padel School, backhand volley (split step, turn the shoulders and take the racket to the back shoulder, step across, short swing, slightly open face, contact in the middle of the strings); Padel Browser, how to hit a volley (contact early and in front, short compact punch, the ball's pace supplies the power, open the face slightly for underspin); LTA Padel, volley tips (contact in front of the body, short sharp compact motion, step into the shot with the opposite foot)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     6.2,
+     12.2
+    ],
+    [
+     5.57,
+     6.2,
+     12.2
+    ],
+    [
+     6.27,
+     5.6,
+     12.0
+    ],
+    [
+     17.29,
+     5.6,
+     12.0
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.0,
+     12.8
+    ],
+    [
+     17.29,
+     3.0,
+     12.8
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.6,
+     4.2
+    ],
+    [
+     17.29,
+     6.6,
+     4.2
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.4,
+     3.6
+    ],
+    [
+     17.29,
+     3.4,
+     3.6
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   6.6,
+   4.2,
+   1.1,
+   0
+  ],
+  [
+   0.35,
+   6.6,
+   4.2,
+   1.1,
+   0.8
+  ],
+  [
+   1.45,
+   6.2,
+   11.6,
+   1.0,
+   0
+  ],
+  [
+   1.55,
+   6.2,
+   11.6,
+   1.0,
+   2.6
+  ],
+  [
+   2.55,
+   3.6,
+   3.4,
+   0.3,
+   0
+  ],
+  [
+   2.6,
+   3.6,
+   3.4,
+   0.3,
+   0
+  ],
+  [
+   2.7,
+   6.6,
+   4.2,
+   1.1,
+   0
+  ],
+  [
+   7.92,
+   6.6,
+   4.2,
+   1.1,
+   0.8
+  ],
+  [
+   8.92,
+   5.7,
+   11.6,
+   1.0,
+   0
+  ],
+  [
+   9.02,
+   5.7,
+   11.6,
+   1.0,
+   0.6
+  ],
+  [
+   9.92,
+   8.6,
+   1.8,
+   0.0,
+   0
+  ],
+  [
+   17.29,
+   8.6,
+   1.8,
+   0.0,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0.1,
+   "t1": 2.55,
+   "text": "BIG SWING = LATE",
+   "color": "bad",
+   "w": 640
+  },
+  {
+   "t0": 1.9299999999999997,
+   "t1": 16.09,
+   "text": "SHORT PUNCH",
+   "color": "good",
+   "w": 640
+  }
+ ],
+ "paths": [
+  {
+   "t0": 1.55,
+   "t1": 2.55,
+   "t2": 2.55,
+   "pts": [
+    [
+     6.2,
+     11.6
+    ],
+    [
+     4.6,
+     7.5
+    ],
+    [
+     3.6,
+     3.4
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 9.02,
+   "t1": 9.92,
+   "t2": 16.09,
+   "pts": [
+    [
+     5.7,
+     11.6
+    ],
+    [
+     7.3,
+     7.0
+    ],
+    [
+     8.6,
+     1.8
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 9.02,
+   "t1": 16.09,
+   "pts": [
+    [
+     7.6,
+     0.4
+    ],
+    [
+     9.6,
+     0.4
+    ],
+    [
+     9.6,
+     3.6
+    ],
+    [
+     7.6,
+     3.6
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.03,
+   "t1": 16.09,
+   "at": [
+    5,
+    6.4
+   ],
+   "text": "#1 TURN, RACKET BACK",
+   "color": "good",
+   "w": 900
+  },
+  {
+   "t0": 5.67,
+   "t1": 16.09,
+   "at": [
+    5,
+    7.9
+   ],
+   "text": "#2 STEP ACROSS, HIT IN FRONT",
+   "color": "good",
+   "w": 900
+  },
+  {
+   "t0": 8.92,
+   "t1": 16.09,
+   "at": [
+    5,
+    9.4
+   ],
+   "text": "#3 SHORT PUNCH, FACE OPEN",
+   "color": "good",
+   "w": 900
+  }
+ ],
+ "marks": [
+  {
+   "t": 1.7,
+   "t1": 2.55,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 9.32,
+   "t1": 16.09,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.3,
+   "t1": 1.5,
+   "at": "n1",
+   "text": "Big swing!",
+   "kind": "think",
+   "w": 420,
+   "dy": 130
+  },
+  {
+   "t0": 1.9,
+   "t1": 2.55,
+   "at": "f1",
+   "text": "Free ball!",
+   "kind": "say",
+   "w": 420,
+   "dy": -130
+  },
+  {
+   "t0": 9.22,
+   "t1": 12.27,
+   "at": "n1",
+   "text": "Mine.",
+   "kind": "say",
+   "w": 300,
+   "dy": 130
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0.05,
+   "t1": 1.88,
+   "parts": [
+    [
+     "STOP SWINGING",
+     "#d6f23a"
+    ]
+   ],
+   "y": 640,
+   "size": 100
+  },
+  {
+   "t0": 0.2,
+   "t1": 1.88,
+   "parts": [
+    [
+     "YOUR BACKHAND",
+     "#fff"
+    ]
+   ],
+   "y": 770,
+   "size": 100
+  },
+  {
+   "t0": 0.3,
+   "t1": 1.88,
+   "parts": [
+    [
+     "VOLLEY.",
+     "#fff"
+    ]
+   ],
+   "y": 900,
+   "size": 110
+  }
+ ],
+ "flashes": [
+  2.65,
+  16.29
+ ],
+ "end": {
+  "t0": 15.450000000000001,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SHORT BEATS BIG.",
+      "#fff"
+     ]
+    ],
+    "y": 780,
+    "size": 96
+   },
+   {
+    "parts": [
+     [
+      "TURN. STEP. PUNCH.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 910,
+    "size": 88
+   },
+   {
+    "parts": [
+     [
+      "EARLY, IN FRONT, FACE SLIGHTLY OPEN",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1040,
+    "size": 34
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.35,
+   "whoosh"
+  ],
+  [
+   1.55,
+   "thud"
+  ],
+  [
+   2.55,
+   "thud"
+  ],
+  [
+   2.03,
+   "tick"
+  ],
+  [
+   5.67,
+   "tick"
+  ],
+  [
+   8.92,
+   "tick"
+  ],
+  [
+   9.02,
+   "pop"
+  ],
+  [
+   9.92,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Stop swinging your backhand volley."
+  ],
+  [
+   2.03,
+   "One. Turn your shoulders, racket to your back shoulder."
+  ],
+  [
+   5.67,
+   "Two. Step across, and hit in front of you."
+  ],
+  [
+   8.92,
+   "Three. A short punch, face slightly open."
+  ],
+  [
+   12.27,
+   "The ball brings the pace. You bring the position."
+  ],
+  [
+   15.55,
+   "Short beats big."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.04,
+   "words": [
+    "STOP",
+    "SWINGING",
+    "YOUR"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 1.04,
+   "t1": 1.83,
+   "words": [
+    "BACKHAND",
+    "VOLLEY."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 2.03,
+   "t1": 2.94,
+   "words": [
+    "ONE.",
+    "TURN",
+    "YOUR"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 2.94,
+   "t1": 4.24,
+   "words": [
+    "SHOULDERS,",
+    "RACKET",
+    "TO"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 4.24,
+   "t1": 5.47,
+   "words": [
+    "YOUR",
+    "BACK",
+    "SHOULDER."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 5.67,
+   "t1": 6.97,
+   "words": [
+    "TWO.",
+    "STEP",
+    "ACROSS,"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 6.97,
+   "t1": 7.73,
+   "words": [
+    "AND",
+    "HIT",
+    "IN"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 7.73,
+   "t1": 8.72,
+   "words": [
+    "FRONT",
+    "OF",
+    "YOU."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 8.92,
+   "t1": 10.05,
+   "words": [
+    "THREE.",
+    "A",
+    "SHORT"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 10.05,
+   "t1": 10.94,
+   "words": [
+    "PUNCH,",
+    "FACE"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 10.94,
+   "t1": 12.07,
+   "words": [
+    "SLIGHTLY",
+    "OPEN."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 12.27,
+   "t1": 13.25,
+   "words": [
+    "THE",
+    "BALL",
+    "BRINGS"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 13.25,
+   "t1": 14.1,
+   "words": [
+    "THE",
+    "PACE.",
+    "YOU"
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 14.1,
+   "t1": 15.35,
+   "words": [
+    "BRING",
+    "THE",
+    "POSITION."
+   ],
+   "size": 60,
+   "y": 1400
+  },
+  {
+   "t0": 15.55,
+   "t1": 16.44,
+   "words": [
+    "SHORT",
+    "BEATS",
+    "BIG."
+   ],
+   "size": 60,
+   "y": 1400
+  }
+ ]
+}

@@ -1,0 +1,833 @@
+{
+ "id": "bandeja-sits-up",
+ "engine": "engine.html",
+ "format": "rally",
+ "duration": 17.94,
+ "fps": 30,
+ "music": "driven",
+ "seed": 3201,
+ "source": "The Padel School, is your bandeja too bouncy (contact behind the body, too high or too hard makes it bounce; meet it in front at forehead or eye level, high elbow, swing high to low, slightly open face); LTA Ely Padel Club, how to keep the ball low with a bandeja (move back early, contact in front at forehead or eye level, brush down rather than slap, recover to the net)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      4.0,
+      15.6
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      13.0
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      8.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      8.4
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.6,
+    8.4,
+    1.1,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0,
+   "t1": 1.94,
+   "parts": [
+    [
+     "YOUR BANDEJA",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 110
+  },
+  {
+   "t0": 0.15,
+   "t1": 1.94,
+   "parts": [
+    [
+     "SITS UP?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 790,
+   "size": 150
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 1.99,
+   "t1": 4.11,
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       4.0,
+       17.2
+      ],
+      [
+       2.12,
+       4.0,
+       17.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       7.0,
+       13.0
+      ],
+      [
+       2.12,
+       7.0,
+       13.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.6,
+       8.4
+      ],
+      [
+       2.12,
+       3.6,
+       8.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       8.4
+      ],
+      [
+       2.12,
+       6.8,
+       8.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     3.6,
+     8.4,
+     1.1,
+     4.2
+    ],
+    [
+     0.9,
+     4.0,
+     17.0,
+     1.0,
+     0
+    ],
+    [
+     0.95,
+     4.0,
+     17.0,
+     1.0,
+     0.9
+    ],
+    [
+     1.55,
+     8.4,
+     2.6,
+     0.0,
+     0
+    ],
+    [
+     1.6,
+     8.4,
+     2.6,
+     0.0,
+     2.4
+    ],
+    [
+     2.3,
+     8.6,
+     5.4,
+     0.6,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "THE MISTAKE",
+    "color": "#ff4d4d",
+    "w": 400
+   },
+   "accent": "#ff4d4d",
+   "zones": [
+    {
+     "t0": 1.5,
+     "t1": 99,
+     "pts": [
+      [
+       6.8,
+       1.0
+      ],
+      [
+       9.6,
+       1.0
+      ],
+      [
+       9.6,
+       5.0
+      ],
+      [
+       6.8,
+       5.0
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.9,
+     "t1": 2.12,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "BEHIND YOU",
+     "color": "#ff4d4d",
+     "w": 330,
+     "h": 72,
+     "size": 42
+    },
+    {
+     "t0": 1.7,
+     "t1": 2.12,
+     "at": [
+      8.2,
+      4.0
+     ],
+     "dz": 0,
+     "dy": 0,
+     "text": "SITS UP",
+     "color": "#ff4d4d",
+     "w": 260,
+     "h": 72,
+     "size": 42
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.7,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.8,
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "t0": 4.11,
+   "t1": 13.6,
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       4.0,
+       15.8
+      ],
+      [
+       2.2,
+       4.0,
+       17.6
+      ],
+      [
+       9.49,
+       4.0,
+       17.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0.0,
+       7.0,
+       13.0
+      ],
+      [
+       9.49,
+       7.0,
+       13.0
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       3.6,
+       8.4
+      ],
+      [
+       9.49,
+       3.6,
+       8.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0.0,
+       6.8,
+       8.4
+      ],
+      [
+       9.49,
+       6.8,
+       8.4
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0.0,
+     3.6,
+     8.4,
+     1.1,
+     6.2
+    ],
+    [
+     3.3,
+     4.0,
+     17.3,
+     1.5,
+     0
+    ],
+    [
+     3.35,
+     4.0,
+     17.3,
+     1.5,
+     0.7
+    ],
+    [
+     4.0,
+     8.4,
+     2.4,
+     0.0,
+     0
+    ],
+    [
+     4.05,
+     8.4,
+     2.4,
+     0.0,
+     0.45
+    ],
+    [
+     4.9,
+     8.6,
+     0.8,
+     0.3,
+     0
+    ]
+   ],
+   "tag": {
+    "text": "THE FIX",
+    "color": "#7dff9a",
+    "w": 340
+   },
+   "accent": "#7dff9a",
+   "zones": [
+    {
+     "t0": 4.0,
+     "t1": 99,
+     "pts": [
+      [
+       6.8,
+       0.6
+      ],
+      [
+       9.6,
+       0.6
+      ],
+      [
+       9.6,
+       3.4
+      ],
+      [
+       6.8,
+       3.4
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.04999999999999982,
+     "t1": 3.5199999999999996,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "1 STEP BACK",
+     "color": "#7dff9a",
+     "w": 360,
+     "h": 72,
+     "size": 42
+    },
+    {
+     "t0": 3.5199999999999996,
+     "t1": 6.96,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "2 FOREHEAD",
+     "color": "#7dff9a",
+     "w": 360,
+     "h": 72,
+     "size": 42
+    },
+    {
+     "t0": 6.96,
+     "t1": 9.489999999999998,
+     "at": "n1",
+     "dz": 2.4,
+     "dy": -10,
+     "text": "3 BRUSH DOWN",
+     "color": "#7dff9a",
+     "w": 380,
+     "h": 72,
+     "size": 42
+    }
+   ],
+   "marks": [
+    {
+     "t": 4.2,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.8,
+     "dy": 0
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.04999999999999982,
+     "parts": [
+      [
+       "STEP BACK, ",
+       "#d6f23a"
+      ],
+      [
+       "BALL IN FRONT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 3.5199999999999996,
+     "parts": [
+      [
+       "FOREHEAD HEIGHT, ",
+       "#d6f23a"
+      ],
+      [
+       "HIGH ELBOW",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 6.96,
+     "parts": [
+      [
+       "BRUSH DOWN ",
+       "#d6f23a"
+      ],
+      [
+       "THROUGH IT",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 4.1,
+    "text": "LOW",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 150
+   }
+  }
+ ],
+ "end": {
+  "t0": 13.6,
+  "lines": [
+   {
+    "parts": [
+     [
+      "IN FRONT.",
+      "#fff"
+     ]
+    ],
+    "y": 780,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "BRUSH. ",
+      "#d6f23a"
+     ],
+     [
+      "DON'T SLAP.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 920,
+    "size": 84
+   },
+   {
+    "parts": [
+     [
+      "LOW BANDEJA, KEEP THE NET",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1050,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   2.94,
+   "thud"
+  ],
+  [
+   3.54,
+   "thud"
+  ],
+  [
+   4.21,
+   "whoosh"
+  ],
+  [
+   7.41,
+   "pop"
+  ],
+  [
+   8.11,
+   "thud"
+  ],
+  [
+   13.7,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Why does your bandeja sit up?"
+  ],
+  [
+   1.99,
+   "You hit it behind you, and too hard."
+  ],
+  [
+   4.16,
+   "One. Step back, so the ball stays in front."
+  ],
+  [
+   7.63,
+   "Two. Meet it at forehead height, elbow high."
+  ],
+  [
+   11.07,
+   "Three. Brush down through the ball."
+  ],
+  [
+   13.7,
+   "A low bandeja keeps the net. Then go back up."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.91,
+   "words": [
+    "WHY",
+    "DOES",
+    "YOUR"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 0.91,
+   "t1": 1.79,
+   "words": [
+    "BANDEJA",
+    "SIT",
+    "UP?"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 1.99,
+   "t1": 2.57,
+   "words": [
+    "YOU",
+    "HIT",
+    "IT"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 2.57,
+   "t1": 3.44,
+   "words": [
+    "BEHIND",
+    "YOU,",
+    "AND"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 3.44,
+   "t1": 3.96,
+   "words": [
+    "TOO",
+    "HARD."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 4.16,
+   "t1": 5.36,
+   "words": [
+    "ONE.",
+    "STEP",
+    "BACK,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 5.36,
+   "t1": 6.23,
+   "words": [
+    "SO",
+    "THE",
+    "BALL"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 6.23,
+   "t1": 7.43,
+   "words": [
+    "STAYS",
+    "IN",
+    "FRONT."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 7.63,
+   "t1": 8.56,
+   "words": [
+    "TWO.",
+    "MEET",
+    "IT"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 8.56,
+   "t1": 10.02,
+   "words": [
+    "AT",
+    "FOREHEAD",
+    "HEIGHT,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.02,
+   "t1": 10.87,
+   "words": [
+    "ELBOW",
+    "HIGH."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 11.07,
+   "t1": 12.29,
+   "words": [
+    "THREE.",
+    "BRUSH",
+    "DOWN"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 12.29,
+   "t1": 13.5,
+   "words": [
+    "THROUGH",
+    "THE",
+    "BALL."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 13.7,
+   "t1": 14.75,
+   "words": [
+    "A",
+    "LOW",
+    "BANDEJA"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 14.75,
+   "t1": 15.88,
+   "words": [
+    "KEEPS",
+    "THE",
+    "NET."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 15.88,
+   "t1": 16.44,
+   "words": [
+    "THEN",
+    "GO"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 16.44,
+   "t1": 17.09,
+   "words": [
+    "BACK",
+    "UP."
+   ],
+   "size": 64,
+   "y": 1290
+  }
+ ]
+}

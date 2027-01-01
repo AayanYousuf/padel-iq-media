@@ -1,0 +1,626 @@
+{
+ "id": "rob-tennis-swing",
+ "engine": "engine2d.html",
+ "format": "comic",
+ "duration": 16.49,
+ "fps": 30,
+ "music": "bright",
+ "seed": 3203,
+ "source": "LTA Padel, how to play padel forehands and backhands (get the racket back as soon as you see the ball, short backswing because padel needs less power than tennis, hit the ball out in front of the body, push through the back of the ball); Head, beginner's guide to padel shots (generate less spin than in tennis so the ball dips to the opponents' feet and does not bounce off the glass); The Padel School, which padel forehand should you use (short backswing, small brush over the ball)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     3.6,
+     15.4
+    ],
+    [
+     16.49,
+     3.6,
+     15.4
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.0,
+     16.4
+    ],
+    [
+     16.49,
+     7.0,
+     16.4
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     3.4,
+     4.0
+    ],
+    [
+     16.49,
+     3.4,
+     4.0
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     6.8,
+     3.4
+    ],
+    [
+     16.49,
+     6.8,
+     3.4
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   3.4,
+   4.0,
+   1.0,
+   0
+  ],
+  [
+   2.64,
+   3.4,
+   4.0,
+   1.0,
+   0
+  ],
+  [
+   2.84,
+   3.4,
+   4.0,
+   1.0,
+   1.4
+  ],
+  [
+   4.94,
+   3.6,
+   15.0,
+   0.4,
+   0
+  ],
+  [
+   5.24,
+   3.6,
+   15.6,
+   0.5,
+   0
+  ],
+  [
+   5.34,
+   3.6,
+   15.6,
+   0.5,
+   3.0
+  ],
+  [
+   6.44,
+   3.0,
+   19.6,
+   0.2,
+   0
+  ],
+  [
+   6.31,
+   3.0,
+   19.6,
+   0.2,
+   0
+  ],
+  [
+   6.409999999999999,
+   3.4,
+   4.0,
+   1.0,
+   0
+  ],
+  [
+   8.76,
+   3.4,
+   4.0,
+   1.0,
+   0
+  ],
+  [
+   8.91,
+   3.4,
+   4.0,
+   1.0,
+   1.4
+  ],
+  [
+   9.81,
+   3.6,
+   14.8,
+   0.8,
+   0
+  ],
+  [
+   9.96,
+   3.6,
+   14.8,
+   0.8,
+   0.6
+  ],
+  [
+   10.860000000000001,
+   7.4,
+   2.0,
+   0.2,
+   0
+  ],
+  [
+   16.49,
+   7.4,
+   2.0,
+   0.2,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0,
+   "t1": 14.589999999999998,
+   "text": "ROB REPORT #19",
+   "color": "lime",
+   "w": 400
+  }
+ ],
+ "paths": [
+  {
+   "t0": 5.34,
+   "t1": 6.44,
+   "t2": 6.31,
+   "pts": [
+    [
+     3.6,
+     15.6
+    ],
+    [
+     3.4,
+     17.5
+    ],
+    [
+     3.0,
+     19.6
+    ]
+   ],
+   "color": "bad",
+   "solid": true
+  },
+  {
+   "t0": 9.96,
+   "t1": 10.860000000000001,
+   "t2": 14.589999999999998,
+   "pts": [
+    [
+     3.6,
+     14.8
+    ],
+    [
+     6.0,
+     8.0
+    ],
+    [
+     7.4,
+     2.0
+    ]
+   ],
+   "color": "good",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 6.46,
+   "t1": 14.589999999999998,
+   "pts": [
+    [
+     0.6,
+     0.6
+    ],
+    [
+     9.4,
+     0.6
+    ],
+    [
+     9.4,
+     5.4
+    ],
+    [
+     0.6,
+     5.4
+    ]
+   ],
+   "color": "good"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 2.94,
+   "t1": 6.31,
+   "at": [
+    5,
+    7.4
+   ],
+   "text": "HUGE BACKSWING: LATE",
+   "color": "bad",
+   "w": 900
+  },
+  {
+   "t0": 6.46,
+   "t1": 10.700000000000001,
+   "at": [
+    5,
+    7.4
+   ],
+   "text": "SHORT BACKSWING",
+   "color": "good",
+   "w": 820
+  },
+  {
+   "t0": 10.8,
+   "t1": 14.589999999999998,
+   "at": [
+    5,
+    7.4
+   ],
+   "text": "LIGHT BRUSH: IT DIPS",
+   "color": "good",
+   "w": 900
+  }
+ ],
+ "marks": [
+  {
+   "t": 5.54,
+   "t1": 6.31,
+   "at": "n1",
+   "kind": "cross",
+   "color": "bad"
+  },
+  {
+   "t": 10.16,
+   "t1": 14.589999999999998,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 0.05,
+   "t1": 2.39,
+   "at": [
+    5,
+    7.0
+   ],
+   "text": "ROB REPORT #19\nTHE TENNIS SWING",
+   "kind": "sticker",
+   "size": 72,
+   "w": 720,
+   "color": "lime"
+  },
+  {
+   "t0": 3.34,
+   "t1": 5.24,
+   "at": "n1",
+   "text": "Full swing!",
+   "kind": "think",
+   "w": 440,
+   "dy": 130
+  },
+  {
+   "t0": 5.54,
+   "t1": 6.31,
+   "at": "n2",
+   "text": "Late again.",
+   "kind": "say",
+   "w": 440,
+   "dy": 130
+  },
+  {
+   "t0": 8.860000000000001,
+   "t1": 10.56,
+   "at": "n1",
+   "text": "Early. In front.",
+   "kind": "say",
+   "w": 520,
+   "dy": 130
+  }
+ ],
+ "flashes": [
+  6.31,
+  14.639999999999999
+ ],
+ "end": {
+  "t0": 13.040000000000001,
+  "lines": [
+   {
+    "parts": [
+     [
+      "PADEL IS NOT TENNIS.",
+      "#fff"
+     ]
+    ],
+    "y": 830,
+    "size": 78
+   },
+   {
+    "parts": [
+     [
+      "SHORT BACKSWING.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 960,
+    "size": 80
+   },
+   {
+    "parts": [
+     [
+      "RACKET EARLY, HIT IN FRONT",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1080,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "TAG THE ROB IN YOUR GROUP",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.1,
+   "pop"
+  ],
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   2.84,
+   "whoosh"
+  ],
+  [
+   5.24,
+   "thud"
+  ],
+  [
+   6.46,
+   "chime"
+  ],
+  [
+   9.96,
+   "pop"
+  ],
+  [
+   10.860000000000001,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Reckless Rob plays padel like it is tennis."
+  ],
+  [
+   2.54,
+   "A huge backswing. The ball arrives, and Rob is late."
+  ],
+  [
+   6.46,
+   "In padel, keep the backswing short."
+  ],
+  [
+   8.56,
+   "Racket back early, and hit out in front."
+  ],
+  [
+   10.8,
+   "Brush the spin lightly, so the ball dips."
+  ],
+  [
+   13.14,
+   "Rob. Tag the Rob in your group."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.11,
+   "words": [
+    "RECKLESS",
+    "ROB",
+    "PLAYS"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.11,
+   "t1": 1.81,
+   "words": [
+    "PADEL",
+    "LIKE",
+    "IT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 1.81,
+   "t1": 2.34,
+   "words": [
+    "IS",
+    "TENNIS."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 2.54,
+   "t1": 3.83,
+   "words": [
+    "A",
+    "HUGE",
+    "BACKSWING."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 3.83,
+   "t1": 5.12,
+   "words": [
+    "THE",
+    "BALL",
+    "ARRIVES,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.12,
+   "t1": 5.65,
+   "words": [
+    "AND",
+    "ROB"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 5.65,
+   "t1": 6.26,
+   "words": [
+    "IS",
+    "LATE."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 6.46,
+   "t1": 7.24,
+   "words": [
+    "IN",
+    "PADEL,",
+    "KEEP"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 7.24,
+   "t1": 8.36,
+   "words": [
+    "THE",
+    "BACKSWING",
+    "SHORT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 8.56,
+   "t1": 9.53,
+   "words": [
+    "RACKET",
+    "BACK",
+    "EARLY,"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 9.53,
+   "t1": 10.12,
+   "words": [
+    "AND",
+    "HIT",
+    "OUT"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.12,
+   "t1": 10.6,
+   "words": [
+    "IN",
+    "FRONT."
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 10.8,
+   "t1": 11.57,
+   "words": [
+    "BRUSH",
+    "THE",
+    "SPIN"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 11.57,
+   "t1": 12.39,
+   "words": [
+    "LIGHTLY,",
+    "SO",
+    "THE"
+   ],
+   "size": 56,
+   "y": 900
+  },
+  {
+   "t0": 12.39,
+   "t1": 12.94,
+   "words": [
+    "BALL",
+    "DIPS."
+   ],
+   "size": 56,
+   "y": 900
+  }
+ ]
+}
