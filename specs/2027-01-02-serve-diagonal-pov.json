@@ -1,0 +1,698 @@
+{
+ "id": "serve-diagonal-pov",
+ "engine": "engine.html",
+ "format": "meme",
+ "duration": 15.83,
+ "fps": 30,
+ "music": "bright",
+ "seed": 3304,
+ "source": "LTA Padel, Rules of Padel, rule 6 e and rule 7 c (the serve goes diagonally over the net into the receiver's service box and must bounce within its lines; the lines count as good; a ball bouncing outside the box is a fault); Playtomic, basic padel rules for beginners (the serve must land in the opponent's diagonal service box; a fault gives a second serve; if that also fails the point goes to the opponents)",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      17.6
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.0,
+      12.4
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      2.6,
+      2.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      7.4,
+      4.6
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    7.0,
+    17.6,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0.0,
+   "t1": 2.12,
+   "parts": [
+    [
+     "POV:",
+     "#d6f23a"
+    ]
+   ],
+   "y": 560,
+   "size": 150
+  },
+  {
+   "t0": 0.05,
+   "t1": 2.12,
+   "parts": [
+    [
+     "YOU SERVE",
+     "#fff"
+    ]
+   ],
+   "y": 740,
+   "size": 100
+  },
+  {
+   "t0": 0.1,
+   "t1": 2.12,
+   "parts": [
+    [
+     "STRAIGHT AHEAD.",
+     "#d6f23a"
+    ]
+   ],
+   "y": 870,
+   "size": 100
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.12,
+   "t1": 6.7,
+   "tag": {
+    "text": "WRONG BOX",
+    "color": "#ff4d4d",
+    "w": 330
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       17.6
+      ],
+      [
+       4.58,
+       7.0,
+       17.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       12.4
+      ],
+      [
+       4.58,
+       3.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       2.6,
+       2.0
+      ],
+      [
+       4.58,
+       2.6,
+       2.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.4,
+       4.6
+      ],
+      [
+       4.58,
+       7.4,
+       4.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.5,
+     7.0,
+     17.6,
+     1.0,
+     1.6
+    ],
+    [
+     1.6,
+     7.0,
+     6.0,
+     0.2,
+     0
+    ],
+    [
+     4.58,
+     7.0,
+     6.0,
+     0.2,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.4,
+     "t1": 4.58,
+     "pts": [
+      [
+       5.0,
+       3.05
+      ],
+      [
+       10,
+       3.05
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       5.0,
+       10
+      ]
+     ],
+     "color": "#ff4d4d"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 4.58,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "SERVER",
+     "color": "#d6f23a",
+     "w": 260,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.9,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 2.0,
+    "text": "FAULT",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 130
+   }
+  },
+  {
+   "t0": 6.7,
+   "t1": 11.21,
+   "tag": {
+    "text": "DIAGONAL",
+    "color": "#7dff9a",
+    "w": 330
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       17.6
+      ],
+      [
+       4.51,
+       7.0,
+       17.6
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       12.4
+      ],
+      [
+       4.51,
+       3.0,
+       12.4
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       2.6,
+       2.0
+      ],
+      [
+       4.51,
+       2.6,
+       2.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       7.4,
+       4.6
+      ],
+      [
+       4.51,
+       7.4,
+       4.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     7.0,
+     17.6,
+     1.0,
+     0
+    ],
+    [
+     0.5,
+     7.0,
+     17.6,
+     1.0,
+     1.6
+    ],
+    [
+     1.6,
+     2.6,
+     6.0,
+     0.2,
+     0
+    ],
+    [
+     1.7,
+     2.6,
+     6.0,
+     0.2,
+     0.6
+    ],
+    [
+     2.6,
+     3.0,
+     1.8,
+     0.4,
+     0
+    ],
+    [
+     4.51,
+     3.0,
+     1.8,
+     0.2,
+     0
+    ]
+   ],
+   "zones": [
+    {
+     "t0": 1.4,
+     "t1": 4.51,
+     "pts": [
+      [
+       0,
+       3.05
+      ],
+      [
+       5.0,
+       3.05
+      ],
+      [
+       5.0,
+       10
+      ],
+      [
+       0,
+       10
+      ]
+     ],
+     "color": "#7dff9a"
+    }
+   ],
+   "labels": [
+    {
+     "t0": 0.3,
+     "t1": 4.51,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "SERVER",
+     "color": "#d6f23a",
+     "w": 260,
+     "h": 72,
+     "size": 40
+    }
+   ],
+   "marks": [
+    {
+     "t": 1.9,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "stamp": {
+    "t": 2.0,
+    "text": "GOOD SERVE",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 130
+   }
+  }
+ ],
+ "end": {
+  "t0": 11.21,
+  "lines": [
+   {
+    "parts": [
+     [
+      "SERVE DIAGONAL.",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 92
+   },
+   {
+    "parts": [
+     [
+      "EVERY TIME.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "TWO FAULTS LOSE THE POINT",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1050,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "TAG THE PARTNER WHO FORGETS",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 40
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "whoosh"
+  ],
+  [
+   2.62,
+   "pop"
+  ],
+  [
+   4.12,
+   "thud"
+  ],
+  [
+   6.7,
+   "chime"
+  ],
+  [
+   7.2,
+   "pop"
+  ],
+  [
+   8.7,
+   "ding"
+  ],
+  [
+   11.21,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "POV: you serve straight ahead."
+  ],
+  [
+   2.27,
+   "Wrong box. That is a fault."
+  ],
+  [
+   4.9,
+   "Two faults, and the point is theirs."
+  ],
+  [
+   7.0,
+   "Serve diagonally into the opposite box. The lines count as good."
+  ],
+  [
+   11.31,
+   "Diagonal, every time. Tag the partner who forgets."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 1.03,
+   "words": [
+    "POV:",
+    "YOU",
+    "SERVE"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 1.03,
+   "t1": 1.97,
+   "words": [
+    "STRAIGHT",
+    "AHEAD."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 2.27,
+   "t1": 3.6,
+   "words": [
+    "WRONG",
+    "BOX.",
+    "THAT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 3.6,
+   "t1": 4.6,
+   "words": [
+    "IS",
+    "A",
+    "FAULT."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 4.9,
+   "t1": 5.68,
+   "words": [
+    "TWO",
+    "FAULTS,",
+    "AND"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 5.68,
+   "t1": 6.7,
+   "words": [
+    "THE",
+    "POINT",
+    "IS",
+    "THEIRS."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 7.0,
+   "t1": 8.36,
+   "words": [
+    "SERVE",
+    "DIAGONALLY",
+    "INTO"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 8.36,
+   "t1": 9.47,
+   "words": [
+    "THE",
+    "OPPOSITE",
+    "BOX."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 9.47,
+   "t1": 10.45,
+   "words": [
+    "THE",
+    "LINES",
+    "COUNT"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 10.45,
+   "t1": 11.01,
+   "words": [
+    "AS",
+    "GOOD."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 11.31,
+   "t1": 12.87,
+   "words": [
+    "DIAGONAL,",
+    "EVERY",
+    "TIME."
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 12.87,
+   "t1": 14.01,
+   "words": [
+    "TAG",
+    "THE",
+    "PARTNER"
+   ],
+   "size": 60,
+   "y": 1440
+  },
+  {
+   "t0": 14.01,
+   "t1": 14.93,
+   "words": [
+    "WHO",
+    "FORGETS."
+   ],
+   "size": 60,
+   "y": 1440
+  }
+ ]
+}

@@ -1,0 +1,838 @@
+{
+ "id": "tom-priya-new-balls",
+ "engine": "engine.html",
+ "format": "story",
+ "duration": 16.59,
+ "fps": 30,
+ "music": "chill",
+ "seed": 3305,
+ "source": "LTA Padel, Rules of Padel, rule 17 (balls are changed either after an agreed odd number of games, with the warm up counted as two games and a tie break as one, or at the beginning of a set; never at the start of a tie break; the organisers announce the ball policy in advance); Padel Rules, change of balls (scheduled changes follow the policy announced before the match, the warm up counts as two games, the tie break as one, a change due at the start of a tie break moves to the second game of the next set). Club play: agree the policy before you start",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.0,
+      14.4
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      7.0,
+      14.2
+     ]
+    ],
+    "skin": 2
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.2,
+      5.0
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      5.0
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.2,
+    5.0,
+    0.8,
+    0
+   ]
+  ]
+ },
+ "chips": [
+  {
+   "t0": 0,
+   "t1": 7.28,
+   "title": "GAME 5",
+   "sub": "NEW BALLS?",
+   "color": "#ffb347"
+  },
+  {
+   "t0": 7.28,
+   "t1": 9.72,
+   "title": "NOT MID MATCH",
+   "sub": "POLICY IS SET",
+   "color": "#ff4d4d"
+  },
+  {
+   "t0": 9.72,
+   "t1": 16.59,
+   "title": "ODD GAMES OR NEW SET",
+   "sub": "AGREE IT FIRST",
+   "color": "#7dff9a"
+  }
+ ],
+ "texts": [
+  {
+   "t0": 0.05,
+   "t1": 2.17,
+   "parts": [
+    [
+     "NEW BALLS",
+     "#fff"
+    ]
+   ],
+   "y": 700,
+   "size": 110
+  },
+  {
+   "t0": 0.2,
+   "t1": 2.17,
+   "parts": [
+    [
+     "ON DEMAND?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 840,
+   "size": 120
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 7.28,
+   "accent": "#ffb347",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.4
+      ],
+      [
+       7.28,
+       3.0,
+       14.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       14.2
+      ],
+      [
+       7.28,
+       7.0,
+       14.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       5.0
+      ],
+      [
+       7.28,
+       3.2,
+       5.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       5.0
+      ],
+      [
+       7.28,
+       6.8,
+       5.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     5.0,
+     0.8,
+     0
+    ],
+    [
+     7.28,
+     3.2,
+     5.0,
+     0.8,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 7.28,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 7.28,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#7fd4ff",
+     "w": 200,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 2.32,
+     "t1": 7.28,
+     "at": "n2",
+     "dz": 3.0,
+     "dy": -10,
+     "text": "FLAT BALLS?",
+     "color": "#ffb347",
+     "w": 380,
+     "h": 72,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "t0": 7.28,
+   "t1": 9.72,
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.4
+      ],
+      [
+       2.44,
+       3.0,
+       14.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       14.2
+      ],
+      [
+       2.44,
+       7.0,
+       14.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       5.0
+      ],
+      [
+       2.44,
+       3.2,
+       5.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       5.0
+      ],
+      [
+       2.44,
+       6.8,
+       5.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     5.0,
+     0.8,
+     0
+    ],
+    [
+     2.44,
+     3.2,
+     5.0,
+     0.8,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 2.44,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 2.44,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#7fd4ff",
+     "w": 200,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.3,
+     "t1": 2.44,
+     "at": "n2",
+     "dz": 3.0,
+     "dy": -10,
+     "text": "NOT NOW",
+     "color": "#ff4d4d",
+     "w": 260,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "stamp": {
+    "t": 0.5,
+    "text": "POLICY FIRST",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 100
+   },
+   "marks": [
+    {
+     "t": 0.4,
+     "at": "n2",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 4.8,
+     "dy": 0
+    }
+   ]
+  },
+  {
+   "t0": 9.72,
+   "t1": 16.59,
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.0,
+       14.4
+      ],
+      [
+       6.87,
+       3.0,
+       14.4
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       7.0,
+       14.2
+      ],
+      [
+       6.87,
+       7.0,
+       14.2
+      ]
+     ],
+     "skin": 2
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.2,
+       5.0
+      ],
+      [
+       6.87,
+       3.2,
+       5.0
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       5.0
+      ],
+      [
+       6.87,
+       6.8,
+       5.0
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.2,
+     5.0,
+     0.8,
+     0
+    ],
+    [
+     6.87,
+     3.2,
+     5.0,
+     0.8,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 0.1,
+     "t1": 6.87,
+     "at": "n1",
+     "dz": 0,
+     "dy": 55,
+     "text": "TOM",
+     "color": "#d6f23a",
+     "w": 160,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.1,
+     "t1": 6.87,
+     "at": "n2",
+     "dz": 0,
+     "dy": 55,
+     "text": "PRIYA",
+     "color": "#7fd4ff",
+     "w": 200,
+     "h": 72,
+     "size": 40
+    },
+    {
+     "t0": 0.3,
+     "t1": 6.87,
+     "at": "n1",
+     "dz": 3.0,
+     "dy": -10,
+     "text": "AGREED",
+     "color": "#7dff9a",
+     "w": 260,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "stamp": {
+    "t": 0.4,
+    "text": "AGREE IT FIRST",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 90
+   },
+   "marks": [
+    {
+     "t": 1.0,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 4.8,
+     "dy": 0
+    }
+   ]
+  }
+ ],
+ "end": {
+  "t0": 13.07,
+  "lines": [
+   {
+    "parts": [
+     [
+      "NEW BALLS:",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "AGREE THE POLICY FIRST.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 80
+   },
+   {
+    "parts": [
+     [
+      "LTA RULES OF PADEL, RULE 17",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1050,
+    "size": 38
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "tick"
+  ],
+  [
+   2.32,
+   "pop"
+  ],
+  [
+   7.28,
+   "thud"
+  ],
+  [
+   9.72,
+   "chime"
+  ],
+  [
+   13.07,
+   "ding"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Can Priya demand new balls mid match?"
+  ],
+  [
+   2.32,
+   "Game five. She says the balls feel flat."
+  ],
+  [
+   5.67,
+   "She wants new ones right now."
+  ],
+  [
+   7.43,
+   "But the ball policy is set before the match."
+  ],
+  [
+   9.82,
+   "A change comes after an odd number of games, or at a new set."
+  ],
+  [
+   13.17,
+   "So agree the policy first, not halfway through."
+  ]
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 0.99,
+   "words": [
+    "CAN",
+    "PRIYA",
+    "DEMAND"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 0.99,
+   "t1": 2.02,
+   "words": [
+    "NEW",
+    "BALLS",
+    "MID",
+    "MATCH?"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 2.32,
+   "t1": 3.44,
+   "words": [
+    "GAME",
+    "FIVE.",
+    "SHE"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 3.44,
+   "t1": 4.55,
+   "words": [
+    "SAYS",
+    "THE",
+    "BALLS"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 4.55,
+   "t1": 5.37,
+   "words": [
+    "FEEL",
+    "FLAT."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 5.67,
+   "t1": 6.35,
+   "words": [
+    "SHE",
+    "WANTS",
+    "NEW"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 6.35,
+   "t1": 7.13,
+   "words": [
+    "ONES",
+    "RIGHT",
+    "NOW."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 7.43,
+   "t1": 8.03,
+   "words": [
+    "BUT",
+    "THE",
+    "BALL"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 8.03,
+   "t1": 8.68,
+   "words": [
+    "POLICY",
+    "IS",
+    "SET"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 8.68,
+   "t1": 9.52,
+   "words": [
+    "BEFORE",
+    "THE",
+    "MATCH."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 9.82,
+   "t1": 10.56,
+   "words": [
+    "A",
+    "CHANGE",
+    "COMES"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 10.56,
+   "t1": 11.2,
+   "words": [
+    "AFTER",
+    "AN",
+    "ODD"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 11.2,
+   "t1": 12.03,
+   "words": [
+    "NUMBER",
+    "OF",
+    "GAMES,"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 12.03,
+   "t1": 12.43,
+   "words": [
+    "OR",
+    "AT",
+    "A"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 12.43,
+   "t1": 12.87,
+   "words": [
+    "NEW",
+    "SET."
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 13.17,
+   "t1": 13.85,
+   "words": [
+    "SO",
+    "AGREE",
+    "THE"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 13.85,
+   "t1": 14.8,
+   "words": [
+    "POLICY",
+    "FIRST,",
+    "NOT"
+   ],
+   "size": 64,
+   "y": 1290
+  },
+  {
+   "t0": 14.8,
+   "t1": 15.69,
+   "words": [
+    "HALFWAY",
+    "THROUGH."
+   ],
+   "size": 64,
+   "y": 1290
+  }
+ ]
+}

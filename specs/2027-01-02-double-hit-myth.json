@@ -1,0 +1,631 @@
+{
+ "id": "double-hit-myth",
+ "format": "myth",
+ "duration": 15.19,
+ "fps": 30,
+ "music": "chill",
+ "seed": 3302,
+ "source": "LTA Padel, Rules of Padel, rule 13 g (a point is lost if a player hits the ball twice, a double hit); Padel Shop, all padel rules explained (a player may not hit the ball twice in a single stroke; an accidental double contact within one motion, such as frame then strings, is generally allowed). Framed as a default: two separate hits lose the point",
+ "base": {
+  "players": [
+   {
+    "id": "n1",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      3.4,
+      13.2
+     ]
+    ],
+    "skin": 1,
+    "ring": true
+   },
+   {
+    "id": "n2",
+    "team": "near",
+    "keys": [
+     [
+      0,
+      6.8,
+      11.8
+     ]
+    ],
+    "skin": 2,
+    "ring": true
+   },
+   {
+    "id": "f1",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      3.6,
+      3.4
+     ]
+    ],
+    "skin": 0
+   },
+   {
+    "id": "f2",
+    "team": "far",
+    "keys": [
+     [
+      0,
+      6.8,
+      3.6
+     ]
+    ],
+    "skin": 3
+   }
+  ],
+  "ball": [
+   [
+    0,
+    3.6,
+    3.4,
+    1.0,
+    0
+   ]
+  ]
+ },
+ "texts": [
+  {
+   "t0": 0.05,
+   "t1": 2.36,
+   "parts": [
+    [
+     "CLIPPED IT?",
+     "#fff"
+    ]
+   ],
+   "y": 610,
+   "size": 130
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.36,
+   "parts": [
+    [
+     "HIT IT ",
+     "#fff"
+    ],
+    [
+     "AGAIN?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 770,
+   "size": 130
+  }
+ ],
+ "scenes": [
+  {
+   "t0": 2.36,
+   "t1": 4.68,
+   "tag": {
+    "text": "MYTH",
+    "color": "#ff4d4d",
+    "w": 260
+   },
+   "accent": "#ff4d4d",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.4,
+       13.2
+      ],
+      [
+       2.32,
+       3.4,
+       13.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       11.8
+      ],
+      [
+       2.32,
+       6.8,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       3.4
+      ],
+      [
+       2.32,
+       3.6,
+       3.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.6
+      ],
+      [
+       2.32,
+       6.8,
+       3.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.6,
+     3.4,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.6,
+     3.4,
+     1.0,
+     0.5
+    ],
+    [
+     1.2,
+     3.4,
+     13.2,
+     0.9,
+     0
+    ],
+    [
+     1.6,
+     3.4,
+     13.2,
+     0.9,
+     0.8
+    ],
+    [
+     1.95,
+     3.5,
+     13.0,
+     1.6,
+     0
+    ],
+    [
+     2.2,
+     3.5,
+     13.0,
+     1.6,
+     0.2
+    ],
+    [
+     2.45,
+     3.6,
+     13.0,
+     1.3,
+     0
+    ],
+    [
+     2.5,
+     3.6,
+     13.0,
+     1.3,
+     0.6
+    ],
+    [
+     3.5,
+     6.8,
+     4.2,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.6,
+     "t1": 2.6,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "HIT 1",
+     "color": "#ff4d4d",
+     "w": 230,
+     "h": 72,
+     "size": 46
+    },
+    {
+     "t0": 2.3,
+     "t1": 3.6,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "HIT 2",
+     "color": "#ff4d4d",
+     "w": 230,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "marks": [
+    {
+     "t": 3.0,
+     "at": "n1",
+     "kind": "cross",
+     "color": "#ff4d4d",
+     "dz": 3.0
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.6,
+     "parts": [
+      [
+       "TWO TOUCHES ",
+       "#ff4d4d"
+      ],
+      [
+       "TO SAVE IT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2.0,
+     "parts": [
+      [
+       "TWO HITS ",
+       "#ff4d4d"
+      ],
+      [
+       "ONE STROKE",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.2,
+     "parts": [
+      [
+       "POINT ",
+       "#ff4d4d"
+      ],
+      [
+       "LOST",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.9,
+    "text": "DOUBLE HIT",
+    "color": "#ff4d4d",
+    "y": 640,
+    "size": 120
+   }
+  },
+  {
+   "t0": 4.68,
+   "t1": 11.04,
+   "tag": {
+    "text": "FACT",
+    "color": "#7dff9a",
+    "w": 260
+   },
+   "accent": "#7dff9a",
+   "players": [
+    {
+     "id": "n1",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       3.4,
+       13.2
+      ],
+      [
+       6.359999999999999,
+       3.4,
+       13.2
+      ]
+     ],
+     "skin": 1,
+     "ring": true
+    },
+    {
+     "id": "n2",
+     "team": "near",
+     "keys": [
+      [
+       0,
+       6.8,
+       11.8
+      ],
+      [
+       6.359999999999999,
+       6.8,
+       11.8
+      ]
+     ],
+     "skin": 2,
+     "ring": true
+    },
+    {
+     "id": "f1",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       3.6,
+       3.4
+      ],
+      [
+       6.359999999999999,
+       3.6,
+       3.4
+      ]
+     ],
+     "skin": 0
+    },
+    {
+     "id": "f2",
+     "team": "far",
+     "keys": [
+      [
+       0,
+       6.8,
+       3.6
+      ],
+      [
+       6.359999999999999,
+       6.8,
+       3.6
+      ]
+     ],
+     "skin": 3
+    }
+   ],
+   "ball": [
+    [
+     0,
+     3.6,
+     3.4,
+     1.0,
+     0
+    ],
+    [
+     0.3,
+     3.6,
+     3.4,
+     1.0,
+     0.5
+    ],
+    [
+     1.2,
+     3.4,
+     13.2,
+     0.9,
+     0
+    ],
+    [
+     1.6,
+     3.4,
+     13.2,
+     0.9,
+     0.6
+    ],
+    [
+     2.6,
+     7.0,
+     4.0,
+     0.3,
+     0
+    ]
+   ],
+   "labels": [
+    {
+     "t0": 1.6,
+     "t1": 3.4,
+     "at": "n1",
+     "dz": 2.2,
+     "dy": -10,
+     "text": "ONE HIT",
+     "color": "#7dff9a",
+     "w": 280,
+     "h": 72,
+     "size": 46
+    }
+   ],
+   "marks": [
+    {
+     "t": 2.4,
+     "at": "n1",
+     "kind": "check",
+     "color": "#7dff9a",
+     "dz": 3.0
+    }
+   ],
+   "caps": [
+    {
+     "i": 0,
+     "t": 0.6,
+     "parts": [
+      [
+       "ONE STROKE, ",
+       "#7dff9a"
+      ],
+      [
+       "ONE HIT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 1,
+     "t": 2.0,
+     "parts": [
+      [
+       "A DOUBLE HIT ",
+       "#7dff9a"
+      ],
+      [
+       "LOSES IT",
+       "#fff"
+      ]
+     ]
+    },
+    {
+     "i": 2,
+     "t": 3.2,
+     "parts": [
+      [
+       "SO COMMIT TO ",
+       "#7dff9a"
+      ],
+      [
+       "ONE SWING",
+       "#fff"
+      ]
+     ]
+    }
+   ],
+   "stamp": {
+    "t": 3.6,
+    "text": "POINT ALIVE",
+    "color": "#7dff9a",
+    "y": 640,
+    "size": 120
+   }
+  }
+ ],
+ "end": {
+  "t0": 11.04,
+  "lines": [
+   {
+    "parts": [
+     [
+      "ONE SWING,",
+      "#fff"
+     ]
+    ],
+    "y": 850,
+    "size": 100
+   },
+   {
+    "parts": [
+     [
+      "ONE HIT.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 980,
+    "size": 110
+   },
+   {
+    "parts": [
+     [
+      "A DEFAULT: ONE STROKE, ONE HIT",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1110,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "LTA RULES OF PADEL, RULE 13",
+      "#7dff9a"
+     ]
+    ],
+    "y": 1190,
+    "size": 38
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.2,
+   "whoosh"
+  ],
+  [
+   3.96,
+   "pop"
+  ],
+  [
+   4.66,
+   "pop"
+  ],
+  [
+   6.26,
+   "thud"
+  ],
+  [
+   4.68,
+   "chime"
+  ],
+  [
+   6.38,
+   "pop"
+  ],
+  [
+   8.28,
+   "ding"
+  ],
+  [
+   11.04,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Clipped it? Just hit it again?"
+  ],
+  [
+   2.51,
+   "The myth: a second touch saves the point."
+  ],
+  [
+   4.88,
+   "The fact: one stroke, one hit. A double hit loses the point."
+  ],
+  [
+   9.28,
+   "So commit to one clean stroke."
+  ],
+  [
+   11.14,
+   "One swing, one hit. Send this to your partner."
+  ]
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "id": "australian-formation",
+ "engine": "engine2d.html",
+ "format": "board",
+ "music": "bright",
+ "seed": 3303,
+ "duration": 17.23,
+ "fps": 30,
+ "source": "The Padel School, serve formation where to stand (Australian formation: the server starts next to the T and moves across to cover the return, the partner starts on the same side and covers the centre; recreational players do not need it, use it when a player has a clear side preference); Padel Rules, padel formations (the partner moves to the same side, the server slides across to cover the open side, the returner has to choose quickly, use it sparingly or opponents adapt); Padel World Press, advantages and disadvantages of the Australian serve (partner covers the middle while the server moves to the net, the server must reach the net quickly)",
+ "players": [
+  {
+   "id": "n1",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     5.6,
+     19.4
+    ],
+    [
+     5.16,
+     5.6,
+     19.4
+    ],
+    [
+     5.66,
+     5.8,
+     17.6
+    ],
+    [
+     6.960000000000001,
+     2.6,
+     12.6
+    ],
+    [
+     17.23,
+     2.6,
+     12.6
+    ]
+   ],
+   "skin": 1,
+   "ring": true
+  },
+  {
+   "id": "n2",
+   "team": "near",
+   "keys": [
+    [
+     0,
+     7.6,
+     11.4
+    ],
+    [
+     9.11,
+     7.6,
+     11.4
+    ],
+    [
+     10.01,
+     6.3,
+     11.4
+    ],
+    [
+     17.23,
+     6.3,
+     11.4
+    ]
+   ],
+   "skin": 2
+  },
+  {
+   "id": "f1",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     2.6,
+     2.2
+    ],
+    [
+     17.23,
+     2.6,
+     2.2
+    ]
+   ],
+   "skin": 0
+  },
+  {
+   "id": "f2",
+   "team": "far",
+   "keys": [
+    [
+     0,
+     7.4,
+     4.2
+    ],
+    [
+     17.23,
+     7.4,
+     4.2
+    ]
+   ],
+   "skin": 3
+  }
+ ],
+ "ball": [
+  [
+   0,
+   5.6,
+   19.4,
+   0.8,
+   0
+  ],
+  [
+   5.16,
+   5.6,
+   19.4,
+   1.0,
+   0
+  ],
+  [
+   5.21,
+   5.6,
+   19.4,
+   1.0,
+   0.6
+  ],
+  [
+   6.26,
+   2.6,
+   6.2,
+   0.1,
+   0
+  ],
+  [
+   6.279999999999999,
+   2.6,
+   6.2,
+   0.1,
+   0.5
+  ],
+  [
+   7.06,
+   2.6,
+   2.6,
+   0.8,
+   0
+  ],
+  [
+   7.079999999999999,
+   2.6,
+   2.6,
+   0.8,
+   0.4
+  ],
+  [
+   8.16,
+   7.1,
+   11.2,
+   0.9,
+   0
+  ],
+  [
+   17.23,
+   7.1,
+   11.2,
+   0.9,
+   0
+  ]
+ ],
+ "tags": [
+  {
+   "t0": 0.1,
+   "t1": 12.51,
+   "text": "AUSTRALIAN",
+   "color": "lime",
+   "w": 420
+  }
+ ],
+ "paths": [
+  {
+   "t0": 5.36,
+   "t1": 6.26,
+   "t2": 12.51,
+   "pts": [
+    [
+     5.6,
+     19.4
+    ],
+    [
+     4.2,
+     12.8
+    ],
+    [
+     2.6,
+     6.2
+    ]
+   ],
+   "color": "sky",
+   "solid": true
+  },
+  {
+   "t0": 5.66,
+   "t1": 6.96,
+   "t2": 12.51,
+   "pts": [
+    [
+     5.8,
+     17.6
+    ],
+    [
+     4.4,
+     15.0
+    ],
+    [
+     2.6,
+     12.6
+    ]
+   ],
+   "color": "good",
+   "solid": false
+  },
+  {
+   "t0": 7.06,
+   "t1": 8.16,
+   "t2": 12.51,
+   "pts": [
+    [
+     2.6,
+     2.6
+    ],
+    [
+     5.0,
+     7.0
+    ],
+    [
+     7.1,
+     11.2
+    ]
+   ],
+   "color": "warn",
+   "solid": true
+  }
+ ],
+ "zones": [
+  {
+   "t0": 5.56,
+   "t1": 12.51,
+   "pts": [
+    [
+     0.3,
+     10.6
+    ],
+    [
+     4.6,
+     10.6
+    ],
+    [
+     4.6,
+     14.0
+    ],
+    [
+     0.3,
+     14.0
+    ]
+   ],
+   "color": "good"
+  },
+  {
+   "t0": 9.41,
+   "t1": 12.51,
+   "pts": [
+    [
+     4.8,
+     10.6
+    ],
+    [
+     8.0,
+     10.6
+    ],
+    [
+     8.0,
+     13.4
+    ],
+    [
+     4.8,
+     13.4
+    ]
+   ],
+   "color": "warn"
+  }
+ ],
+ "pills": [
+  {
+   "t0": 3.45,
+   "t1": 12.51,
+   "at": [
+    5,
+    6.4
+   ],
+   "text": "#1 PARTNER ON THE SAME SIDE",
+   "color": "good",
+   "w": 900
+  },
+  {
+   "t0": 5.96,
+   "t1": 12.51,
+   "at": [
+    5,
+    7.9
+   ],
+   "text": "#2 SERVER SLIDES ACROSS",
+   "color": "good",
+   "w": 900
+  },
+  {
+   "t0": 9.11,
+   "t1": 12.51,
+   "at": [
+    5,
+    9.4
+   ],
+   "text": "#3 PARTNER COVERS THE MIDDLE",
+   "color": "good",
+   "w": 900
+  }
+ ],
+ "marks": [
+  {
+   "t": 7.06,
+   "t1": 12.51,
+   "at": "n1",
+   "kind": "check",
+   "color": "good"
+  }
+ ],
+ "bubbles": [
+  {
+   "t0": 6.86,
+   "t1": 8.36,
+   "at": "f1",
+   "text": "Hmm, where?",
+   "kind": "think",
+   "w": 460,
+   "dy": 130
+  }
+ ],
+ "flashes": [
+  12.51
+ ],
+ "texts": [
+  {
+   "t0": 0.05,
+   "t1": 3.3,
+   "parts": [
+    [
+     "BOTH ON THE",
+     "#fff"
+    ]
+   ],
+   "y": 640,
+   "size": 110
+  },
+  {
+   "t0": 0.25,
+   "t1": 3.3,
+   "parts": [
+    [
+     "SAME SIDE?",
+     "#d6f23a"
+    ]
+   ],
+   "y": 780,
+   "size": 130
+  }
+ ],
+ "end": {
+  "t0": 12.51,
+  "lines": [
+   {
+    "parts": [
+     [
+      "THE AUSTRALIAN:",
+      "#fff"
+     ]
+    ],
+    "y": 800,
+    "size": 90
+   },
+   {
+    "parts": [
+     [
+      "USE IT SPARINGLY.",
+      "#d6f23a"
+     ]
+    ],
+    "y": 930,
+    "size": 90
+   },
+   {
+    "parts": [
+     [
+      "SO THEY CANNOT ADAPT",
+      "#ffb347"
+     ]
+    ],
+    "y": 1050,
+    "size": 40
+   },
+   {
+    "parts": [
+     [
+      "SEND THIS TO YOUR PARTNER",
+      "#8fa3d6"
+     ]
+    ],
+    "y": 1230,
+    "size": 44
+   }
+  ]
+ },
+ "sfx": [
+  [
+   0.3,
+   "pop"
+  ],
+  [
+   3.45,
+   "pop"
+  ],
+  [
+   5.36,
+   "whoosh"
+  ],
+  [
+   6.26,
+   "thud"
+  ],
+  [
+   7.06,
+   "thud"
+  ],
+  [
+   9.11,
+   "pop"
+  ],
+  [
+   8.16,
+   "chime"
+  ],
+  [
+   12.51,
+   "whoosh"
+  ]
+ ],
+ "voice": [
+  [
+   0.15,
+   "Both on the same side? That is the Australian."
+  ],
+  [
+   3.45,
+   "The server's partner stands on the server's side."
+  ],
+  [
+   5.96,
+   "The server serves, then slides across to the open side."
+  ],
+  [
+   9.11,
+   "The partner covers the middle. The returner has to think."
+  ],
+  [
+   12.61,
+   "Use it sparingly, or they adapt. Send this to your partner."
+  ]
+ ]
+}
