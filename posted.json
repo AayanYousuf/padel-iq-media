@@ -1437,6 +1437,61 @@
    "hook": "The ball is above your head at the net. Volley it?",
    "format": "quiz",
    "scheduled": true
+  },
+  {
+   "date": "2027-01-02",
+   "id": "change-the-speed",
+   "look": "4 3D explainer with subtitles (voiced, driven)",
+   "topic": "pace: vary the speed, two firm balls then one slow high ball, with control",
+   "slot": "08:00",
+   "source": "Ely Padel Club (LTA ClubSpark), Change the Speed; HEAD, padel tactics to improve your game; PadelPoint, predictable padel play",
+   "hook": "Same speed every ball? They will be ready.",
+   "format": "explainer",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-02",
+   "id": "double-hit-myth",
+   "look": "3 3D myth versus fact (voiced, chill)",
+   "topic": "rule: a double hit loses the point, one stroke one hit (default; accidental frame and strings contact in one motion is generally allowed)",
+   "slot": "10:30",
+   "source": "LTA Padel, Rules of Padel, rule 13 g; Padel Shop, all padel rules explained",
+   "hook": "Clipped it? Hit it again?",
+   "format": "myth",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-02",
+   "id": "australian-formation",
+   "look": "7 top-down tactics board (voiced, bright)",
+   "topic": "Australian serve formation: partner on the server's side, server slides across, partner covers the middle, use sparingly",
+   "slot": "13:00",
+   "source": "The Padel School, serve formation; Padel Rules, padel formations; Padel World Press, Australian serve",
+   "hook": "Both on the same side?",
+   "format": "board",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-02",
+   "id": "serve-diagonal-pov",
+   "look": "5 meme POV (voiced, bright)",
+   "topic": "serve rule: the serve must land in the diagonal box, lines are good, two faults lose the point",
+   "slot": "16:00",
+   "source": "LTA Padel, Rules of Padel, rules 6 and 7; Playtomic, basic padel rules",
+   "hook": "POV: you serve straight ahead.",
+   "format": "meme",
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-02",
+   "id": "tom-priya-new-balls",
+   "look": "8 narrated story, Tom and Priya (voiced, chill)",
+   "topic": "rule: ball changes follow a policy set before the match, after an odd number of games or at a new set (LTA rule 17)",
+   "slot": "19:00",
+   "source": "LTA Padel, Rules of Padel, rule 17; Padel Rules, change of balls",
+   "hook": "Can Priya demand new balls mid match?",
+   "format": "story",
+   "scheduled": true
   }
  ]
 }
